@@ -1,17 +1,17 @@
 {
- "from": "2026-11-21T20:27+00:00",
- "to": "2026-11-28T20:27+00:00",
+ "from": "2026-11-21T21:26+00:00",
+ "to": "2026-11-28T21:26+00:00",
  "refreshes": 190,
- "collected": 169,
+ "collected": 168,
  "published": 30,
  "filtered_out": {
-  "off_topic": 67,
+  "off_topic": 66,
   "too_old": 69,
   "opinion": 3
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 6
+   "stale": 7
   }
  },
  "topics": {
