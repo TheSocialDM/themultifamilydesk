@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:30:19.069154+00:00",
+ "updated": "2026-11-28T18:29:33.933749+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -203,6 +203,24 @@
    ],
    "topics": [
     "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Washington Senate Consolidates Land Use Committees Under Pro-Housing Chair",
+   "link": "https://www.theurbanist.org/washington-senate-pro-housing-chair/",
+   "source": "The Urbanist",
+   "date": "2026-11-28",
+   "access": "Free",
+   "filters": [
+    "Housing"
+   ],
+   "topics": [
+    "Housing",
+    "Policy"
    ],
    "geo": [],
    "note": null,
