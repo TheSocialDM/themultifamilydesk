@@ -8,7 +8,7 @@ Nov 22 to Nov 29, 2026 · 189 refreshes
 - Filtered: 3 opinion or column
 
 **Source problems:**
-- Multifamily Dive: stale in 23 of 189 refreshes
+- Multifamily Dive: stale in 24 of 189 refreshes
 
 **Topics this week:** Multifamily 23, Housing 10, Capital Markets 8, Supply 7, Rates 5, Rents 3, Arizona 2, Operations 2
 
