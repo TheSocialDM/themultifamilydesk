@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:15:05.580805+00:00",
+ "updated": "2026-11-29T10:14:18.581579+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -30,27 +30,6 @@
    "also": []
   },
   {
-   "title": "A Brooklyn apartment building sat vacant for years. A revolving loan program aims to bring it back to life.",
-   "link": "https://www.multifamilydive.com/news/nyc-housing-funded-revolving-housing-loan-mamdani/875531/",
-   "source": "Multifamily Dive",
-   "date": "2026-11-23",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets",
-    "Housing"
-   ],
-   "topics": [
-    "Multifamily",
-    "Rates",
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -67,6 +46,27 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "A Brooklyn apartment building sat vacant for years. A revolving loan program aims to bring it back to life.",
+   "link": "https://www.multifamilydive.com/news/nyc-housing-funded-revolving-housing-loan-mamdani/875531/",
+   "source": "Multifamily Dive",
+   "date": "2026-11-23",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets",
+    "Housing"
+   ],
+   "topics": [
+    "Multifamily",
+    "Rates",
+    "Capital Markets"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
