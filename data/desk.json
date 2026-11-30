@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:42:42.607827+00:00",
+ "updated": "2026-11-30T19:41:49.517848+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -72,26 +72,6 @@
    "also": []
   },
   {
-   "title": "U.S. Apartment Buyers Want 8% Off Deals They Already Signed. Most Sellers Are Saying No",
-   "link": "https://www.bisnow.com/news/national/capital-markets/us-apartment-buyers-want-8-percent-off-deals-they-already-signed-most-sellers-are-saying-no",
-   "source": "Bisnow",
-   "date": "2026-11-24",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "topics": [
-    "Multifamily",
-    "Rates",
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Jackson Street Housing Project Could Leave King County on Hook for Millions",
    "link": "https://www.theurbanist.org/jackson-street-housing-project-could-leave-king-county-on-hook-for-millions/",
    "source": "The Urbanist",
@@ -107,6 +87,26 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "U.S. Apartment Buyers Want 8% Off Deals They Already Signed. Most Sellers Are Saying No",
+   "link": "https://www.bisnow.com/news/national/capital-markets/us-apartment-buyers-want-8-percent-off-deals-they-already-signed-most-sellers-are-saying-no",
+   "source": "Bisnow",
+   "date": "2026-11-24",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Rates",
+    "Capital Markets"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
