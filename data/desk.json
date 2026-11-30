@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:41:49.517848+00:00",
+ "updated": "2026-11-30T20:41:04.320403+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -46,6 +46,25 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Troubled Multifamily Loans Spur Largest Bank Failure Since 2024",
+   "link": "https://www.bisnow.com/news/national/capital-markets/united-fidelity-bank-fails-after-apartment-loan-book-sours",
+   "source": "Bisnow",
+   "date": "2026-11-30",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
@@ -284,23 +303,6 @@
    ],
    "topics": [
     "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Trepp: 20% Of The CMBS Loans Modified Since 2022 Are Delinquent Again",
-   "link": "https://www.bisnow.com/news/national/capital-markets/trepp-20-of-the-cmbs-loans-modified-since-2022-are-delinquent-again",
-   "source": "Bisnow",
-   "date": "2026-11-20",
-   "access": "Free",
-   "filters": [
-    "Capital Markets"
-   ],
-   "topics": [
-    "Capital Markets"
    ],
    "geo": [],
    "note": null,
