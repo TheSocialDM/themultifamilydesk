@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T12:48:35+00:00",
+ "checked": "2026-11-30T13:47:25+00:00",
  "series": [
   {
    "id": "DGS10",
@@ -34,14 +34,13 @@
    "id": "SOFR",
    "label": "SOFR",
    "freq": "Daily",
-   "date": "2026-11-25",
+   "date": "2026-11-27",
    "source": "FRED, St. Louis Fed",
-   "value": 3.95,
-   "display": "3.95%",
-   "change": 1,
-   "change_text": "+1 bp",
+   "value": 3.98,
+   "display": "3.98%",
+   "change": 3,
+   "change_text": "+3 bp",
    "spark": [
-    3.92,
     3.89,
     3.88,
     3.89,
@@ -54,7 +53,8 @@
     3.92,
     3.92,
     3.94,
-    3.95
+    3.95,
+    3.98
    ]
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "label": "Floating rate loans",
-   "text": "SOFR was little changed at 3.95%, so the base rate on floating rate loans held roughly flat."
+   "text": "SOFR was little changed at 3.98%, so the base rate on floating rate loans held roughly flat."
   },
   {
    "label": "Renter demand",
