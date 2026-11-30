@@ -1,7 +1,7 @@
 {
- "from": "2026-11-23T14:46+00:00",
- "to": "2026-11-30T14:46+00:00",
- "refreshes": 190,
+ "from": "2026-11-23T15:21+00:00",
+ "to": "2026-11-30T15:21+00:00",
+ "refreshes": 191,
  "collected": 167,
  "published": 29,
  "filtered_out": {
@@ -11,7 +11,7 @@
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 54
+   "stale": 55
   }
  },
  "topics": {
