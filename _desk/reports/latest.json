@@ -1,7 +1,7 @@
 {
- "from": "2026-11-23T02:57+00:00",
- "to": "2026-11-30T02:57+00:00",
- "refreshes": 190,
+ "from": "2026-11-23T03:25+00:00",
+ "to": "2026-11-30T03:25+00:00",
+ "refreshes": 191,
  "collected": 166,
  "published": 29,
  "filtered_out": {
@@ -11,7 +11,7 @@
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 41
+   "stale": 42
   }
  },
  "topics": {
@@ -21,8 +21,8 @@
   "Capital Markets": 7,
   "Rates": 4,
   "Rents": 3,
-  "Operations": 2,
   "Arizona": 2,
+  "Operations": 2,
   "Seattle": 2,
   "Policy": 2,
   "Employment": 1,
