@@ -1,6 +1,6 @@
 {
- "from": "2026-11-24T08:29+00:00",
- "to": "2026-12-01T08:29+00:00",
+ "from": "2026-11-24T09:28+00:00",
+ "to": "2026-12-01T09:28+00:00",
  "refreshes": 190,
  "collected": 167,
  "published": 30,
@@ -21,8 +21,8 @@
   "Capital Markets": 7,
   "Rents": 3,
   "Rates": 3,
-  "Arizona": 2,
   "Operations": 2,
+  "Arizona": 2,
   "Seattle": 2,
   "Employment": 1,
   "REITs": 1,
