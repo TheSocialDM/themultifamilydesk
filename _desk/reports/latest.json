@@ -1,11 +1,11 @@
 {
- "from": "2026-11-24T21:17+00:00",
- "to": "2026-12-01T21:17+00:00",
+ "from": "2026-11-24T22:16+00:00",
+ "to": "2026-12-01T22:16+00:00",
  "refreshes": 189,
- "collected": 164,
- "published": 31,
+ "collected": 158,
+ "published": 27,
  "filtered_out": {
-  "off_topic": 67,
+  "off_topic": 65,
   "too_old": 63,
   "opinion": 3
  },
@@ -15,10 +15,10 @@
   }
  },
  "topics": {
-  "Multifamily": 24,
-  "Housing": 12,
-  "Supply": 8,
+  "Multifamily": 20,
+  "Housing": 11,
   "Capital Markets": 7,
+  "Supply": 6,
   "Rents": 3,
   "Rates": 3,
   "Arizona": 2,
