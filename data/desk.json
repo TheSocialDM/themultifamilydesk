@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:34:09.920955+00:00",
+ "updated": "2026-12-01T04:33:23.501900+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -145,6 +145,25 @@
    "also": []
   },
   {
+   "title": "Multifamily Debt Brokerage Meridian Capital Group Hit With Ransomware Hack",
+   "link": "https://www.bisnow.com/news/national/multifamily/multifamily-debt-brokerage-meridian-capital-group-hit-with-ransomware-hack",
+   "source": "Bisnow",
+   "date": "2026-11-25",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "3 apartment projects start construction",
    "link": "https://www.multifamilydive.com/news/apartment-projects-start-construction/875332/",
    "source": "Multifamily Dive",
@@ -158,25 +177,6 @@
     "Multifamily",
     "Supply",
     "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Multifamily Debt Brokerage Meridian Capital Group Hit With Ransomware Hack",
-   "link": "https://www.bisnow.com/news/national/multifamily/multifamily-debt-brokerage-meridian-capital-group-hit-with-ransomware-hack",
-   "source": "Bisnow",
-   "date": "2026-11-25",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "topics": [
-    "Multifamily",
-    "Capital Markets"
    ],
    "geo": [],
    "note": null,
