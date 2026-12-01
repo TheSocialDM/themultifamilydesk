@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:37:55.885838+00:00",
+ "updated": "2026-12-01T00:37:15.132957+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -70,27 +70,6 @@
    "also": []
   },
   {
-   "title": "A Brooklyn apartment building sat vacant for years. A revolving loan program aims to bring it back to life.",
-   "link": "https://www.multifamilydive.com/news/nyc-housing-funded-revolving-housing-loan-mamdani/875531/",
-   "source": "Multifamily Dive",
-   "date": "2026-11-23",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets",
-    "Housing"
-   ],
-   "topics": [
-    "Multifamily",
-    "Rates",
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Jackson Street Housing Project Could Leave King County on Hook for Millions",
    "link": "https://www.theurbanist.org/jackson-street-housing-project-could-leave-king-county-on-hook-for-millions/",
    "source": "The Urbanist",
@@ -124,6 +103,41 @@
     "Multifamily",
     "Rates",
     "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "How 2 cities are using nonprofits to rethink affordable housing development",
+   "link": "https://www.multifamilydive.com/news/affordable-housing-development-nonprofit-cities-chicago-chattanooga/875862/",
+   "source": "Multifamily Dive",
+   "date": "2026-11-30",
+   "access": "Free",
+   "filters": [
+    "Housing"
+   ],
+   "topics": [
+    "Supply",
+    "Housing"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Apartment fee crackdowns put budgets, pricing under scrutiny",
+   "link": "https://www.multifamilydive.com/news/apartment-fee-crackdowns-operator-strategy/875860/",
+   "source": "Multifamily Dive",
+   "date": "2026-11-30",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
    ],
    "geo": [],
    "note": null,
@@ -291,29 +305,12 @@
    "note": null,
    "note_status": null,
    "also": []
-  },
-  {
-   "title": "Beyond the Rent: In an era of tech outages, here\u2019s how apartment firms can prepare their networks",
-   "link": "https://www.multifamilydive.com/news/tech-outages-cybersecurity-chris-krebs/875382/",
-   "source": "Multifamily Dive",
-   "date": "2026-11-20",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
   }
  ],
  "sources": [
   {
    "name": "Multifamily Dive",
-   "state": "stale",
+   "state": "healthy",
    "access": "Free"
   },
   {
