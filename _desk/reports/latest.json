@@ -1,6 +1,6 @@
 {
- "from": "2026-11-24T22:16+00:00",
- "to": "2026-12-01T22:16+00:00",
+ "from": "2026-11-24T23:15+00:00",
+ "to": "2026-12-01T23:15+00:00",
  "refreshes": 189,
  "collected": 158,
  "published": 27,
@@ -21,8 +21,8 @@
   "Supply": 6,
   "Rents": 3,
   "Rates": 3,
-  "Arizona": 2,
   "Operations": 2,
+  "Arizona": 2,
   "Seattle": 2,
   "Employment": 1,
   "REITs": 1,
