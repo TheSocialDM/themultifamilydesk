@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:50:48.532016+00:00",
+ "updated": "2026-12-01T07:30:28.289678+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -203,23 +203,6 @@
    "also": []
   },
   {
-   "title": "Apartment sales plummeted 43% in October",
-   "link": "https://www.multifamilydive.com/news/apartment-sales-multifamily-prices-treasury-rates/875764/",
-   "source": "Multifamily Dive",
-   "date": "2026-11-25",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Washington Senate Consolidates Land Use Committees Under Pro-Housing Chair",
    "link": "https://www.theurbanist.org/washington-senate-pro-housing-chair/",
    "source": "The Urbanist",
@@ -231,6 +214,23 @@
    "topics": [
     "Housing",
     "Policy"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Apartment sales plummeted 43% in October",
+   "link": "https://www.multifamilydive.com/news/apartment-sales-multifamily-prices-treasury-rates/875764/",
+   "source": "Multifamily Dive",
+   "date": "2026-11-25",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
    ],
    "geo": [],
    "note": null,
