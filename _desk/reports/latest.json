@@ -1,11 +1,11 @@
 {
- "from": "2026-11-25T15:59+00:00",
- "to": "2026-12-02T15:59+00:00",
+ "from": "2026-11-25T16:58+00:00",
+ "to": "2026-12-02T16:58+00:00",
  "refreshes": 188,
- "collected": 161,
- "published": 28,
+ "collected": 157,
+ "published": 27,
  "filtered_out": {
-  "off_topic": 66,
+  "off_topic": 63,
   "too_old": 64,
   "opinion": 3
  },
@@ -16,16 +16,16 @@
  },
  "topics": {
   "Multifamily": 21,
-  "Housing": 11,
+  "Housing": 10,
   "Capital Markets": 7,
-  "Supply": 6,
+  "Supply": 5,
   "Rents": 3,
   "Rates": 3,
-  "Arizona": 2,
   "Operations": 2,
-  "Seattle": 2,
+  "Arizona": 2,
   "Employment": 1,
   "REITs": 1,
+  "Seattle": 1,
   "Policy": 1
  },
  "for_melanie": [
@@ -51,13 +51,6 @@
    "link": "https://www.theurbanist.org/jackson-street-housing-project-could-leave-king-county-on-hook-for-millions/"
   },
   {
-   "why": "Seattle and Washington",
-   "title": "Seattle Social Housing Developer Drops Design Director",
-   "source": "The Urbanist",
-   "date": "2026-11-15",
-   "link": "https://www.theurbanist.org/seattle-social-housing-developer-drops-design-director/"
-  },
-  {
    "why": "Rents and renewals",
    "title": "National Multifamily Market Report – October 2026",
    "source": "Yardi Matrix",
@@ -70,6 +63,13 @@
    "source": "Yardi Matrix",
    "date": "2026-11-06",
    "link": "https://www.yardimatrix.com/blog/pittsburgh-multifamily-market-report/"
+  },
+  {
+   "why": "Occupancy and concessions",
+   "title": "Orange County Multifamily Market Report – October 2026",
+   "source": "Yardi Matrix",
+   "date": "2026-11-03",
+   "link": "https://www.yardimatrix.com/blog/orange-county-multifamily-market-report/"
   }
  ],
  "coverage_gaps": []
