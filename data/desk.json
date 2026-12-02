@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:15:17.432292+00:00",
+ "updated": "2026-12-02T00:14:29.234381+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -104,6 +104,23 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Blackfin, IEC and Inland make late-November apartment acquisitions",
+   "link": "https://www.multifamilydive.com/news/10-year-treasury-november-aprtment-transactions/876046/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-01",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
@@ -258,23 +275,6 @@
    "link": "https://www.bisnow.com/news/national/retail/simon-sues-to-evict-jose-andres-restaurant-over-2m-in-unpaid-rent",
    "source": "Bisnow",
    "date": "2026-11-25",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "How 2 apartment powerhouses are setting their tech strategy",
-   "link": "https://www.multifamilydive.com/news/optech-morgan-willow-bridge-artifical-intellience-/875487/",
-   "source": "Multifamily Dive",
-   "date": "2026-11-23",
    "access": "Free",
    "filters": [
     "Multifamily"
