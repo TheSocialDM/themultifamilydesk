@@ -1,18 +1,17 @@
 {
- "checked": "2026-12-02T20:54:40+00:00",
+ "checked": "2026-12-02T21:53:40+00:00",
  "series": [
   {
    "id": "DGS10",
    "label": "10 year Treasury",
    "freq": "Daily",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "source": "FRED, St. Louis Fed",
-   "value": 4.93,
-   "display": "4.93%",
-   "change": -1,
-   "change_text": "\u22121 bp",
+   "value": 5.06,
+   "display": "5.06%",
+   "change": 13,
+   "change_text": "+13 bp",
    "spark": [
-    4.88,
     4.98,
     5.1,
     5.15,
@@ -25,10 +24,11 @@
     4.91,
     4.85,
     4.94,
-    4.93
+    4.93,
+    5.06
    ],
-   "streak_above5": 0,
-   "streak_since": null
+   "streak_above5": 1,
+   "streak_since": "2026-12-01"
   },
   {
    "id": "SOFR",
@@ -121,11 +121,11 @@
  "read": [
   {
    "label": "Debt costs",
-   "text": "The 10 year Treasury was little changed at 4.93%. Permanent loan rates are priced as a spread over this benchmark, and cap rates tend to follow it over time."
+   "text": "The 10 year Treasury rose 13 basis points from the prior reading to 5.06%. Permanent loan rates are priced as a spread over this benchmark, and cap rates tend to follow it over time, so a sustained level above 5% weighs on values and refinancing for loans coming due."
   },
   {
    "label": "Valuations",
-   "text": "Apartment cap rates have sat close to the 10 year Treasury for 17 straight quarters, the longest run in IPA data back to 1990 (IPA, Q3 2026). With little spread left, values depend more on rent and income growth than on falling rates."
+   "text": "Apartment cap rates have sat close to the 10 year Treasury for 17 straight quarters, the longest run in IPA data back to 1990 (IPA, Q3 2026). With the 10 year above 5% and little spread left, values depend more on rent and income growth than on falling rates."
   },
   {
    "label": "Floating rate loans",
@@ -149,13 +149,13 @@
   },
   {
    "label": "What to watch",
-   "text": "Whether the 10 year stays below 5%, the next weekly mortgage rate on Thursday, and the next CPI rent reading."
+   "text": "Whether the 10 year holds above 5%, the next weekly mortgage rate on Thursday, and the next CPI rent reading."
   }
  ],
  "read_marketing": [
   {
    "label": "Owner budgets",
-   "text": "With the 10 year Treasury at 4.93%, owners are paying more for debt, so marketing budgets get a harder look. The plans that hold up show which leases each dollar produced."
+   "text": "With the 10 year Treasury at 5.06%, owners are paying more for debt, so marketing budgets get a harder look. The plans that hold up show which leases each dollar produced."
   },
   {
    "label": "Renter demand",
