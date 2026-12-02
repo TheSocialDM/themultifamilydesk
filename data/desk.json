@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:52:41.406007+00:00",
+ "updated": "2026-12-02T23:51:54.835036+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -9,6 +9,26 @@
   "Seattle"
  ],
  "items": [
+  {
+   "title": "Madison Capital Targets Housing Builds With $500M Opportunity Zone Fund",
+   "link": "https://www.bisnow.com/news/national/multifamily/madison-capital-launches-500m-multifamily-qoz-fund",
+   "source": "Bisnow",
+   "date": "2026-12-02",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing"
+   ],
+   "topics": [
+    "Multifamily",
+    "Supply",
+    "Housing"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
   {
    "title": "National Multifamily Market Report \u2013 October 2026",
    "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/",
