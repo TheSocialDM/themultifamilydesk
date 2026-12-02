@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T14:01:09+00:00",
+ "checked": "2026-12-02T15:00:15+00:00",
  "series": [
   {
    "id": "DGS10",
@@ -82,8 +82,7 @@
     7.11,
     7.28,
     7.21
-   ],
-   "held": "fetch failed: HTTP Error 404: Not Found"
+   ]
   },
   {
    "id": "RRVRUSQ156N",
@@ -118,9 +117,7 @@
    "change_text": "month over month"
   }
  ],
- "problems": [
-  "MORTGAGE30US: fetch failed: HTTP Error 404: Not Found"
- ],
+ "problems": [],
  "read": [
   {
    "label": "Debt costs",
@@ -133,6 +130,10 @@
   {
    "label": "Floating rate loans",
    "text": "SOFR was little changed at 4.02%, so the base rate on floating rate loans held roughly flat."
+  },
+  {
+   "label": "Renter demand",
+   "text": "The 30 year mortgage rate eased 7 basis points to 7.21%. Rates at this level keep homeownership costly for many renters, which tends to support renewals."
   },
   {
    "label": "Vacancy",
@@ -155,6 +156,10 @@
   {
    "label": "Owner budgets",
    "text": "With the 10 year Treasury at 4.93%, owners are paying more for debt, so marketing budgets get a harder look. The plans that hold up show which leases each dollar produced."
+  },
+  {
+   "label": "Renter demand",
+   "text": "At 7.21%, the 30 year mortgage keeps buying out of reach for many renters. Renewals and referrals carry more weight, so the resident experience is part of the marketing plan."
   },
   {
    "label": "Leasing competition",
