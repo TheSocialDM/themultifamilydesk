@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:56:27.573605+00:00",
+ "updated": "2026-12-02T19:55:42.837345+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -84,26 +84,6 @@
     "Capital Markets"
    ],
    "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Jackson Street Housing Project Could Leave King County on Hook for Millions",
-   "link": "https://www.theurbanist.org/jackson-street-housing-project-could-leave-king-county-on-hook-for-millions/",
-   "source": "The Urbanist",
-   "date": "2026-11-20",
-   "access": "Free",
-   "filters": [
-    "Housing",
-    "Seattle"
-   ],
-   "topics": [
-    "Housing"
-   ],
-   "geo": [
-    "Seattle"
-   ],
    "note": null,
    "note_status": null,
    "also": []
@@ -200,25 +180,6 @@
    "also": []
   },
   {
-   "title": "Recent federal policy moves that impact multifamily",
-   "link": "https://www.multifamilydive.com/news/federal-policy-moves-multifamily/875358/",
-   "source": "Multifamily Dive",
-   "date": "2026-11-24",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Housing"
-   ],
-   "topics": [
-    "Multifamily",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Washington Senate Consolidates Land Use Committees Under Pro-Housing Chair",
    "link": "https://www.theurbanist.org/washington-senate-pro-housing-chair/",
    "source": "The Urbanist",
@@ -258,23 +219,6 @@
    "link": "https://www.bisnow.com/news/national/retail/simon-sues-to-evict-jose-andres-restaurant-over-2m-in-unpaid-rent",
    "source": "Bisnow",
    "date": "2026-11-25",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "3 ways apartment firms can manage AI risk",
-   "link": "https://www.multifamilydive.com/news/artifiicial-intelligence-cybersecurity-property-management/875663/",
-   "source": "Multifamily Dive",
-   "date": "2026-11-24",
    "access": "Free",
    "filters": [
     "Multifamily"
