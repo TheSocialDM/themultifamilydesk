@@ -39,7 +39,33 @@ def fetch(sid):
     return rows
 
 
-TREASURY = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv"
+TREASURY_URLS = [
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/{ym}?type=daily_treasury_yield_curve&field_tdr_date_value_month={ym}&page&_format=csv",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&_format=csv",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month={ym}",
+]
+
+
+def _parse(text):
+    out = {}
+    if text.lstrip().startswith("<"):
+        import re
+        for e in re.findall(r"<m:properties>(.*?)</m:properties>", text, re.S):
+            d = re.search(r"NEW_DATE[^>]*>([0-9-]{10})", e); v = re.search(r"BC_10YEAR[^>]*>([0-9.]+)<", e)
+            if d and v:
+                out[d.group(1)] = float(v.group(1))
+        return out
+    rd = list(csv.reader(io.StringIO(text)))
+    head = [h.strip().strip('"').lower() for h in rd[0]]
+    i = head.index("10 yr")
+    for row in rd[1:]:
+        if len(row) <= i or not row[i].strip():
+            continue
+        d = row[0].strip()
+        if "/" in d:
+            m, dd, yy = d.split("/"); d = f"{yy}-{int(m):02d}-{int(dd):02d}"
+        out[d] = float(row[i])
+    return out
 
 
 def treasury_10y():
@@ -47,23 +73,21 @@ def treasury_10y():
     evening of each business day). FRED DGS10 is this same series, posted a day later.
     Returns [(iso_date, value)], empty on any problem so FRED stays in charge."""
     out = {}
-    for y in sorted({dt.date.today().year, (dt.date.today() - dt.timedelta(days=20)).year}):
-        try:
-            req = urllib.request.Request(TREASURY.format(y=y), headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                text = r.read().decode("utf-8-sig")
-            rd = list(csv.reader(io.StringIO(text)))
-            head = [h.strip().strip('"').lower() for h in rd[0]]
-            i = head.index("10 yr")
-            for row in rd[1:]:
-                if len(row) <= i or not row[i].strip():
-                    continue
-                d = row[0].strip()
-                if "/" in d:
-                    m, dd, yy = d.split("/"); d = f"{yy}-{int(m):02d}-{int(dd):02d}"
-                out[d] = float(row[i])
-        except Exception as e:
-            print(f"treasury {y}: {e}")
+    today = dt.date.today()
+    months = sorted({today.strftime("%Y%m"), (today.replace(day=1) - dt.timedelta(days=1)).strftime("%Y%m")})
+    for url in TREASURY_URLS:
+        got = {}
+        for ym in months:
+            try:
+                req = urllib.request.Request(url.format(ym=ym, y=ym[:4]), headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    got.update(_parse(r.read().decode("utf-8-sig")))
+            except Exception as e:
+                print(f"treasury {url[:90]} {ym}: {e}")
+        if got:
+            out = got
+            print(f"treasury ok: {len(got)} closes, newest {max(got)}")
+            break
     return sorted(out.items())
 
 
