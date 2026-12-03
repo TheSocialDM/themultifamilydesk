@@ -1,13 +1,13 @@
 {
- "from": "2026-11-25T23:51+00:00",
- "to": "2026-12-02T23:51+00:00",
+ "from": "2026-11-26T00:50+00:00",
+ "to": "2026-12-03T00:50+00:00",
  "refreshes": 187,
- "collected": 163,
+ "collected": 161,
  "published": 27,
  "filtered_out": {
   "off_topic": 69,
-  "too_old": 64,
-  "opinion": 3
+  "too_old": 63,
+  "opinion": 2
  },
  "source_issues": {
   "Multifamily Dive": {
@@ -20,8 +20,8 @@
   "Capital Markets": 7,
   "Supply": 6,
   "Rents": 3,
-  "Arizona": 2,
   "Operations": 2,
+  "Arizona": 2,
   "Rates": 2,
   "Employment": 1,
   "Seattle": 1,
