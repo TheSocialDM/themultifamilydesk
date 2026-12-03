@@ -38,7 +38,7 @@
       if (foot) {
         var extra = lab === "SOFR" ? " · the rate that replaced LIBOR" : "";
         if (lab === "10 year Treasury" && s.streak_above5 >= 2) extra = " · " + s.streak_above5 + " straight closes above 5%";
-        foot.textContent = s.freq + " · " + fmtDate(s.date, s.freq) + (s.held ? " · update delayed, last good reading" : extra);
+        foot.textContent = (s.freq === "Daily" ? "Daily close" : s.freq) + " · " + fmtDate(s.date, s.freq) + (s.held ? " · update delayed, last good reading" : extra);
       }
     });
     // Ticker: update the rate entries in place.
