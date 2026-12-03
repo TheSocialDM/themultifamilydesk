@@ -68,6 +68,15 @@
       var set = function (id, v) { var e = document.getElementById(id); if (e) e.textContent = v; };
       set("cap-q", L.cap_quarters); set("cap-since", L.cap_since); set("cap-period", L.cap_period);
       var a = document.getElementById("cap-link"); if (a && L.cap_link) a.href = L.cap_link;
+      // Hand kept local readings (Yardi, Kidder Mathews) in the ticker, each with its own month.
+      var sg = function (n) { return (n > 0 ? "+" : n < 0 ? "\u2212" : "") + Math.abs(n).toFixed(1) + "%"; };
+      document.querySelectorAll(".tick > span").forEach(function (sp) {
+        var b = sp.querySelector("span"), meta = sp.querySelectorAll("span")[1];
+        if (!b || !meta || !b.nextSibling) return;
+        var k = b.textContent.trim();
+        if (k === "U.S. asking rents" && L.us_asking != null) { b.nextSibling.textContent = "  " + sg(L.us_asking) + "  "; meta.textContent = "year over year · " + L.us_asking_period; }
+        if (k === "Phoenix renewals" && L.phx_renewal != null) { b.nextSibling.textContent = "  " + sg(L.phx_renewal) + "  "; meta.textContent = "vs " + sg(L.us_renewal) + " U.S. · " + L.phx_period; }
+      });
     }
     // The Desk's Read: plain language meaning of each move, rebuilt from the same checked data.
     var rd = document.querySelector("#desk-read .rdg");

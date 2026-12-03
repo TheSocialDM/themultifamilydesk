@@ -39,6 +39,49 @@ def fetch(sid):
     return rows
 
 
+TREASURY = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv"
+
+
+def treasury_10y():
+    """Same day 10 year close from the U.S. Treasury daily par yield curve (posted the
+    evening of each business day). FRED DGS10 is this same series, posted a day later.
+    Returns [(iso_date, value)], empty on any problem so FRED stays in charge."""
+    out = {}
+    for y in sorted({dt.date.today().year, (dt.date.today() - dt.timedelta(days=20)).year}):
+        try:
+            req = urllib.request.Request(TREASURY.format(y=y), headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                text = r.read().decode("utf-8-sig")
+            rd = list(csv.reader(io.StringIO(text)))
+            head = [h.strip().strip('"').lower() for h in rd[0]]
+            i = head.index("10 yr")
+            for row in rd[1:]:
+                if len(row) <= i or not row[i].strip():
+                    continue
+                d = row[0].strip()
+                if "/" in d:
+                    m, dd, yy = d.split("/"); d = f"{yy}-{int(m):02d}-{int(dd):02d}"
+                out[d] = float(row[i])
+        except Exception as e:
+            print(f"treasury {y}: {e}")
+    return sorted(out.items())
+
+
+def merge_treasury(rows):
+    """Add Treasury closes newer than FRED's latest. Only trusted when Treasury agrees
+    with FRED on the dates they share, so a bad read never reaches the page."""
+    t = treasury_10y()
+    if not t or not rows:
+        return rows, False
+    fred = dict(rows)
+    shared = [(d, v) for d, v in t if d in fred]
+    if len(shared) < 3 or any(abs(fred[d] - v) > 0.011 for d, v in shared[-5:]):
+        print("treasury: does not match FRED, ignored")
+        return rows, False
+    newer = [(d, v) for d, v in t if d > rows[-1][0]]
+    return rows + newer, bool(newer)
+
+
 def check(sid, cfg, rows):
     if len(rows) < 3:
         return "too few observations"
@@ -89,6 +132,8 @@ def build(sid, cfg, rows):
 # Local readings shown in the Pillar markets tile (not on FRED). Update here when a newer release is out.
 LOCAL = {
     "phx_renewal": -2.4, "us_renewal": 1.7, "phx_period": "Sep 2026",
+    # U.S. advertised asking rents, Yardi Matrix National Multifamily Report (Oct 2026: $1,777, +1.4% y/y). Update monthly.
+    "us_asking": 1.4, "us_asking_period": "Oct 2026",
     "sea_vacancy": 6.6, "sea_yoy": -0.4, "sea_period": "Q3 2026",
     # Cap rate spread (IPA State of the Market, Q3 2026, via CRE Daily Oct 23 2026). Quarterly: update when IPA's Q4 report is out.
     "cap_quarters": 17, "cap_since": 1990, "cap_period": "Q3 2026",
@@ -228,6 +273,9 @@ def main():
     for sid, cfg in SERIES.items():
         try:
             rows = fetch(sid)
+            from_treasury = False
+            if sid == "DGS10":
+                rows, from_treasury = merge_treasury(rows)
             err = check(sid, cfg, rows)
         except Exception as e:
             rows, err = [], f"fetch failed: {e}"
@@ -237,11 +285,14 @@ def main():
                 kept = dict(old[sid]); kept["held"] = err
                 out.append(kept)
             continue
-        out.append(build(sid, cfg, rows))
+        item = build(sid, cfg, rows)
+        if sid == "DGS10" and from_treasury:
+            item["source"] = "U.S. Treasury, daily close"
+        out.append(item)
     data = {"checked": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "series": out, "problems": problems,
             "read": desk_read({i["id"]: i for i in out}),
             "read_marketing": marketing_read({i["id"]: i for i in out}),
-            "local": {k: LOCAL[k] for k in ("cap_quarters", "cap_since", "cap_period", "cap_link")}}
+            "local": {k: LOCAL[k] for k in ("cap_quarters", "cap_since", "cap_period", "cap_link", "phx_renewal", "us_renewal", "phx_period", "us_asking", "us_asking_period", "sea_vacancy", "sea_yoy", "sea_period")}}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(data, open(OUT, "w"), indent=1)
     print(json.dumps({"ok": len(out) - len([s for s in out if s.get("held")]), "problems": problems}))

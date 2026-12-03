@@ -178,6 +178,14 @@
   "cap_quarters": 17,
   "cap_since": 1990,
   "cap_period": "Q3 2026",
-  "cap_link": "https://www.credaily.com/briefs/multifamily-recovery-slows-as-apartment-sales-fall-6/"
+  "cap_link": "https://www.credaily.com/briefs/multifamily-recovery-slows-as-apartment-sales-fall-6/",
+  "phx_renewal": -2.4,
+  "us_renewal": 1.7,
+  "phx_period": "Sep 2026",
+  "us_asking": 1.4,
+  "us_asking_period": "Oct 2026",
+  "sea_vacancy": 6.6,
+  "sea_yoy": -0.4,
+  "sea_period": "Q3 2026"
  }
 }
