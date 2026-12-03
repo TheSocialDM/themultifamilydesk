@@ -1,13 +1,14 @@
 {
- "from": "2026-11-26T10:41+00:00",
- "to": "2026-12-03T10:41+00:00",
+ "from": "2026-11-26T11:40+00:00",
+ "to": "2026-12-03T11:40+00:00",
  "refreshes": 187,
- "collected": 163,
- "published": 27,
+ "collected": 172,
+ "published": 28,
  "filtered_out": {
-  "off_topic": 70,
-  "too_old": 63,
-  "opinion": 3
+  "off_topic": 69,
+  "too_old": 65,
+  "opinion": 3,
+  "duplicate": 7
  },
  "source_issues": {
   "Multifamily Dive": {
@@ -15,16 +16,16 @@
   }
  },
  "topics": {
-  "Multifamily": 21,
+  "Multifamily": 22,
   "Housing": 11,
   "Capital Markets": 7,
   "Supply": 6,
-  "Rents": 3,
-  "Operations": 2,
+  "Rents": 4,
   "Arizona": 2,
+  "Operations": 2,
+  "Seattle": 2,
   "Rates": 2,
   "Employment": 1,
-  "Seattle": 1,
   "Policy": 1
  },
  "for_melanie": [
@@ -41,6 +42,13 @@
    "source": "Bisnow Phoenix",
    "date": "2026-10-14",
    "link": "https://www.bisnow.com/news/phoenix/student-housing/phoenix-student-housing-faces-competition-multifamily-oversupply"
+  },
+  {
+   "why": "Seattle and Washington",
+   "title": "Seattle Multifamily Market Report – November 2026",
+   "source": "Yardi Matrix",
+   "date": "2026-12-02",
+   "link": "https://www.yardimatrix.com/blog/seattle-multifamily-market-report/"
   },
   {
    "why": "Seattle and Washington",
@@ -62,13 +70,6 @@
    "source": "Yardi Matrix",
    "date": "2026-11-06",
    "link": "https://www.yardimatrix.com/blog/pittsburgh-multifamily-market-report/"
-  },
-  {
-   "why": "Occupancy and concessions",
-   "title": "Orange County Multifamily Market Report – October 2026",
-   "source": "Yardi Matrix",
-   "date": "2026-11-03",
-   "link": "https://www.yardimatrix.com/blog/orange-county-multifamily-market-report/"
   }
  ],
  "coverage_gaps": []
