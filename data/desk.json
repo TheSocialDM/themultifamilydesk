@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:33:51.426979+00:00",
+ "updated": "2026-12-03T19:33:04.178406+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -26,6 +26,25 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "U.S. Multifamily Rent Growth Returns, Expected To Continue In 2027",
+   "link": "https://www.bisnow.com/news/national/multifamily/rent-growth-apartment-2027",
+   "source": "Bisnow",
+   "date": "2026-12-03",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily",
+    "Rents",
+    "Operations"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []

@@ -1,11 +1,11 @@
 {
- "from": "2026-11-26T18:33+00:00",
- "to": "2026-12-03T18:33+00:00",
+ "from": "2026-11-26T19:33+00:00",
+ "to": "2026-12-03T19:33+00:00",
  "refreshes": 189,
- "collected": 174,
- "published": 28,
+ "collected": 177,
+ "published": 29,
  "filtered_out": {
-  "off_topic": 72,
+  "off_topic": 74,
   "too_old": 64,
   "opinion": 2,
   "duplicate": 8
@@ -16,13 +16,13 @@
   }
  },
  "topics": {
-  "Multifamily": 22,
+  "Multifamily": 23,
   "Housing": 11,
   "Capital Markets": 7,
   "Supply": 6,
-  "Rents": 4,
+  "Rents": 5,
+  "Operations": 3,
   "Arizona": 2,
-  "Operations": 2,
   "Seattle": 2,
   "Rates": 2,
   "Employment": 1,
@@ -59,17 +59,17 @@
   },
   {
    "why": "Rents and renewals",
+   "title": "U.S. Multifamily Rent Growth Returns, Expected To Continue In 2027",
+   "source": "Bisnow",
+   "date": "2026-12-03",
+   "link": "https://www.bisnow.com/news/national/multifamily/rent-growth-apartment-2027"
+  },
+  {
+   "why": "Rents and renewals",
    "title": "National Multifamily Market Report – October 2026",
    "source": "Yardi Matrix",
    "date": "2026-11-26",
    "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/"
-  },
-  {
-   "why": "Rents and renewals",
-   "title": "Pittsburgh Multifamily Market Report – October 2026",
-   "source": "Yardi Matrix",
-   "date": "2026-11-06",
-   "link": "https://www.yardimatrix.com/blog/pittsburgh-multifamily-market-report/"
   }
  ],
  "coverage_gaps": []
