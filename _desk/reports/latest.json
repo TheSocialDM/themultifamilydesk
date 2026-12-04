@@ -1,14 +1,14 @@
 {
- "from": "2026-11-27T14:15+00:00",
- "to": "2026-12-04T14:15+00:00",
- "refreshes": 188,
- "collected": 185,
- "published": 30,
+ "from": "2026-11-27T14:45+00:00",
+ "to": "2026-12-04T14:45+00:00",
+ "refreshes": 189,
+ "collected": 187,
+ "published": 31,
  "filtered_out": {
   "off_topic": 81,
   "too_old": 64,
   "opinion": 2,
-  "duplicate": 8
+  "duplicate": 9
  },
  "source_issues": {
   "Multifamily Dive": {
@@ -17,13 +17,13 @@
  },
  "topics": {
   "Multifamily": 23,
-  "Housing": 11,
+  "Housing": 12,
   "Capital Markets": 8,
   "Supply": 6,
   "Rents": 5,
   "Operations": 3,
+  "Seattle": 3,
   "Arizona": 2,
-  "Seattle": 2,
   "Rates": 2,
   "Employment": 1,
   "Policy": 1
@@ -45,17 +45,17 @@
   },
   {
    "why": "Seattle and Washington",
+   "title": "Housing Accelerator Debate Heats Up at the Seattle City Council",
+   "source": "The Urbanist",
+   "date": "2026-12-04",
+   "link": "https://www.theurbanist.org/housing-accelerator-debate-heats-up-at-the-seattle-city-council/"
+  },
+  {
+   "why": "Seattle and Washington",
    "title": "Seattle Multifamily Market Report – November 2026",
    "source": "Yardi Matrix",
    "date": "2026-12-02",
    "link": "https://www.yardimatrix.com/blog/seattle-multifamily-market-report/"
-  },
-  {
-   "why": "Seattle and Washington",
-   "title": "Jackson Street Housing Project Could Leave King County on Hook for Millions",
-   "source": "The Urbanist",
-   "date": "2026-11-20",
-   "link": "https://www.theurbanist.org/jackson-street-housing-project-could-leave-king-county-on-hook-for-millions/"
   },
   {
    "why": "Rents and renewals",

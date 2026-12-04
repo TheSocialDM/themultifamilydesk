@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:15:04.367117+00:00",
+ "updated": "2026-12-04T14:45:53.153219+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -65,6 +65,26 @@
     "Housing"
    ],
    "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Housing Accelerator Debate Heats Up at the Seattle City Council",
+   "link": "https://www.theurbanist.org/housing-accelerator-debate-heats-up-at-the-seattle-city-council/",
+   "source": "The Urbanist",
+   "date": "2026-12-04",
+   "access": "Free",
+   "filters": [
+    "Housing",
+    "Seattle"
+   ],
+   "topics": [
+    "Housing"
+   ],
+   "geo": [
+    "Seattle"
+   ],
    "note": null,
    "note_status": null,
    "also": []
