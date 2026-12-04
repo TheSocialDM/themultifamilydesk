@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-04T21:08:18+00:00",
+ "checked": "2026-12-04T22:07:38+00:00",
  "series": [
   {
    "id": "DGS10",
    "label": "10 year Treasury",
    "freq": "Daily",
    "date": "2026-12-03",
-   "source": "U.S. Treasury, daily close",
+   "source": "FRED, St. Louis Fed",
    "value": 5.08,
    "display": "5.08%",
    "change": 1,

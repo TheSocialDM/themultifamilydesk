@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:08:17.032561+00:00",
+ "updated": "2026-12-04T22:07:37.362700+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -43,6 +43,25 @@
     "Multifamily",
     "Rents",
     "Operations"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Despite United Fidelity\u2019s problems, multifamily bank loans appear healthy",
+   "link": "https://www.multifamilydive.com/news/united-fidelity-bank-bank-failure-pedcor/876357/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-04",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Capital Markets"
    ],
    "geo": [],
    "note": null,
@@ -111,18 +130,16 @@
    "also": []
   },
   {
-   "title": "Ryan Cos. breaks ground in Austin, plus 2 other multifamily projects to watch",
-   "link": "https://www.multifamilydive.com/news/multifamily-projects-to-watch/875753/",
+   "title": "46 more landlords named in Yardi algorithmic rent-pricing lawsuit",
+   "link": "https://www.multifamilydive.com/news/more-landlords-named-yardi-algorithmic-rent-lawsuit/876423/",
    "source": "Multifamily Dive",
-   "date": "2026-11-30",
+   "date": "2026-12-04",
    "access": "Free",
    "filters": [
-    "Multifamily",
-    "Housing"
+    "Multifamily"
    ],
    "topics": [
-    "Multifamily",
-    "Housing"
+    "Multifamily"
    ],
    "geo": [],
    "note": null,
@@ -130,18 +147,17 @@
    "also": []
   },
   {
-   "title": "Troubled Multifamily Loans Spur Largest Bank Failure Since 2024",
-   "link": "https://www.bisnow.com/news/national/capital-markets/united-fidelity-bank-fails-after-apartment-loan-book-sours",
+   "title": "Senior Housing Players Eye New Construction As Acquisition Prices Rise",
+   "link": "https://www.bisnow.com/news/national/senior-housing/senior-housing-new-construction",
    "source": "Bisnow",
-   "date": "2026-11-30",
+   "date": "2026-12-04",
    "access": "Free",
    "filters": [
-    "Multifamily",
-    "Capital Markets"
+    "Housing"
    ],
    "topics": [
-    "Multifamily",
-    "Capital Markets"
+    "Supply",
+    "Housing"
    ],
    "geo": [],
    "note": null,
@@ -159,24 +175,6 @@
    ],
    "topics": [
     "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "How 2 cities are using nonprofits to rethink affordable housing development",
-   "link": "https://www.multifamilydive.com/news/affordable-housing-development-nonprofit-cities-chicago-chattanooga/875862/",
-   "source": "Multifamily Dive",
-   "date": "2026-11-30",
-   "access": "Free",
-   "filters": [
-    "Housing"
-   ],
-   "topics": [
-    "Supply",
-    "Housing"
    ],
    "geo": [],
    "note": null,
