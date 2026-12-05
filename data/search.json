@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:51:24+00:00",
+ "updated": "2026-12-05T15:50:26+00:00",
  "items": [
   {
    "title": "Bing Tests Expanding Local Pack Maps",
@@ -7,13 +7,6 @@
    "source": "Search Engine Roundtable",
    "date": "2026-12-04",
    "why": "Google is testing where AI Mode appears. Keep your facts current wherever renters start."
-  },
-  {
-   "title": "New Google AI Mode Navigational Site Feature",
-   "link": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
-   "source": "Search Engine Roundtable",
-   "date": "2026-12-04",
-   "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
   },
   {
    "title": "Query Intent Was Never Funnel Stage \u2013 AI Search Makes It Hard To Ignore",
@@ -28,6 +21,13 @@
    "source": "Search Engine Journal",
    "date": "2026-12-04",
    "why": "Check your own Search Console numbers before reacting. A reporting issue can make a normal week look bad."
+  },
+  {
+   "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly",
+   "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-04",
+   "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
   },
   {
    "title": "How to be heard within the AI search conversation",
