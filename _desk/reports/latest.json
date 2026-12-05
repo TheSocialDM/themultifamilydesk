@@ -1,11 +1,11 @@
 {
- "from": "2026-11-28T05:00+00:00",
- "to": "2026-12-05T05:00+00:00",
+ "from": "2026-11-28T05:59+00:00",
+ "to": "2026-12-05T05:59+00:00",
  "refreshes": 189,
- "collected": 195,
+ "collected": 196,
  "published": 34,
  "filtered_out": {
-  "off_topic": 86,
+  "off_topic": 87,
   "too_old": 64,
   "opinion": 2,
   "duplicate": 9
