@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:04:28.993357+00:00",
+ "updated": "2026-12-05T02:03:51.761434+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -69,26 +69,6 @@
    "also": []
   },
   {
-   "title": "Madison Capital Targets Housing Builds With $500M Opportunity Zone Fund",
-   "link": "https://www.bisnow.com/news/national/multifamily/madison-capital-launches-500m-multifamily-qoz-fund",
-   "source": "Bisnow",
-   "date": "2026-12-02",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Housing"
-   ],
-   "topics": [
-    "Multifamily",
-    "Supply",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Housing Accelerator Debate Heats Up at the Seattle City Council",
    "link": "https://www.theurbanist.org/housing-accelerator-debate-heats-up-at-the-seattle-city-council/",
    "source": "The Urbanist",
@@ -104,6 +84,26 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Madison Capital Targets Housing Builds With $500M Opportunity Zone Fund",
+   "link": "https://www.bisnow.com/news/national/multifamily/madison-capital-launches-500m-multifamily-qoz-fund",
+   "source": "Bisnow",
+   "date": "2026-12-02",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing"
+   ],
+   "topics": [
+    "Multifamily",
+    "Supply",
+    "Housing"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
