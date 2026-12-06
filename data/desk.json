@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:30:15.598301+00:00",
+ "updated": "2026-12-06T13:24:57.734080+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -89,26 +89,6 @@
    "also": []
   },
   {
-   "title": "Madison Capital Targets Housing Builds With $500M Opportunity Zone Fund",
-   "link": "https://www.bisnow.com/news/national/multifamily/madison-capital-launches-500m-multifamily-qoz-fund",
-   "source": "Bisnow",
-   "date": "2026-12-02",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Housing"
-   ],
-   "topics": [
-    "Multifamily",
-    "Supply",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -125,6 +105,26 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Madison Capital Targets Housing Builds With $500M Opportunity Zone Fund",
+   "link": "https://www.bisnow.com/news/national/multifamily/madison-capital-launches-500m-multifamily-qoz-fund",
+   "source": "Bisnow",
+   "date": "2026-12-02",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing"
+   ],
+   "topics": [
+    "Multifamily",
+    "Supply",
+    "Housing"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []

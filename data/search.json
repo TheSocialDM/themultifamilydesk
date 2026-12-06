@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:30:24+00:00",
+ "updated": "2026-12-06T13:25:05+00:00",
  "items": [
   {
    "title": "Bing Tests Expanding Local Pack Maps",
@@ -16,18 +16,18 @@
    "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
   },
   {
-   "title": "Microsoft To Fix Bing AI Mode Ad Targeting Issues",
-   "link": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
-   "source": "Search Engine Roundtable",
-   "date": "2026-12-04",
-   "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
-  },
-  {
    "title": "Query Intent Was Never Funnel Stage \u2013 AI Search Makes It Hard To Ignore",
    "link": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
    "source": "Search Engine Journal",
    "date": "2026-12-04",
    "why": "Worth a look for anyone responsible for how renters find a community."
+  },
+  {
+   "title": "Google\u2019s Generative AI Click Reports In GSC: What You Can Do With This Information",
+   "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-04",
+   "why": "Check your own Search Console numbers before reacting. A reporting issue can make a normal week look bad."
   },
   {
    "title": "How to be heard within the AI search conversation",
