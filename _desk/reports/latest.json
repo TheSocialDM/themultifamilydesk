@@ -1,18 +1,18 @@
 {
- "from": "2026-11-30T20:00+00:00",
- "to": "2026-12-07T20:00+00:00",
+ "from": "2026-11-30T20:59+00:00",
+ "to": "2026-12-07T20:59+00:00",
  "refreshes": 188,
  "collected": 197,
  "published": 34,
  "filtered_out": {
-  "off_topic": 85,
-  "too_old": 66,
+  "off_topic": 84,
+  "too_old": 67,
   "opinion": 3,
   "duplicate": 9
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 4
+   "stale": 3
   }
  },
  "topics": {
