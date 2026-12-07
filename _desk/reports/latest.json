@@ -1,31 +1,27 @@
 {
- "from": "2026-11-30T22:57+00:00",
- "to": "2026-12-07T22:57+00:00",
+ "from": "2026-11-30T23:56+00:00",
+ "to": "2026-12-07T23:56+00:00",
  "refreshes": 188,
- "collected": 201,
- "published": 35,
+ "collected": 197,
+ "published": 33,
  "filtered_out": {
-  "off_topic": 86,
+  "off_topic": 84,
   "too_old": 67,
   "opinion": 4,
   "duplicate": 9
  },
- "source_issues": {
-  "Multifamily Dive": {
-   "stale": 1
-  }
- },
+ "source_issues": {},
  "topics": {
-  "Multifamily": 26,
+  "Multifamily": 24,
   "Housing": 14,
   "Supply": 9,
-  "Capital Markets": 8,
+  "Capital Markets": 7,
   "Rents": 5,
   "Operations": 3,
   "Seattle": 3,
   "Arizona": 2,
-  "Rates": 2,
   "Employment": 1,
+  "Rates": 1,
   "Policy": 1
  },
  "for_melanie": [
