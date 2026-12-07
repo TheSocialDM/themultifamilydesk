@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:59:09.636526+00:00",
+ "updated": "2026-12-07T21:58:11.258507+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -68,25 +68,6 @@
    "also": []
   },
   {
-   "title": "Despite United Fidelity\u2019s problems, multifamily bank loans appear healthy",
-   "link": "https://www.multifamilydive.com/news/united-fidelity-bank-bank-failure-pedcor/876357/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-04",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "topics": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Housing Accelerator Debate Heats Up at the Seattle City Council",
    "link": "https://www.theurbanist.org/housing-accelerator-debate-heats-up-at-the-seattle-city-council/",
    "source": "The Urbanist",
@@ -102,6 +83,25 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Despite United Fidelity\u2019s problems, multifamily bank loans appear healthy",
+   "link": "https://www.multifamilydive.com/news/united-fidelity-bank-bank-failure-pedcor/876357/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-04",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
