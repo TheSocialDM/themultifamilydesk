@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T19:01:19+00:00",
+ "checked": "2026-12-07T20:00:16+00:00",
  "series": [
   {
    "id": "DGS10",
@@ -114,13 +114,10 @@
    "source": "FRED, St. Louis Fed",
    "value": 0.2,
    "display": "+0.2%",
-   "change_text": "month over month",
-   "held": "fetch failed: HTTP Error 404: Not Found"
+   "change_text": "month over month"
   }
  ],
- "problems": [
-  "CUSR0000SEHA: fetch failed: HTTP Error 404: Not Found"
- ],
+ "problems": [],
  "read": [
   {
    "label": "Debt costs",
@@ -143,6 +140,10 @@
    "text": "The national rental vacancy rate (Census, all rental housing) rose 0.3 points to 7.6% in Q3. Higher vacancy gives renters more leverage, and concessions are typically most common at properties still leasing up."
   },
   {
+   "label": "Rent inflation",
+   "text": "Rent of primary residence rose 0.2% in October. This measure includes existing leases, so it trails changes in asking rents by several months."
+  },
+  {
    "label": "Phoenix and Seattle",
    "text": "Phoenix renewal rents are down 2.4%, against a 1.7% gain for the U.S. (Yardi, Sep 2026), consistent with ongoing supply pressure. Seattle apartment vacancy fell to 6.6%, down 0.4 points from a year earlier (Kidder Mathews, Q3 2026)."
   },
@@ -163,6 +164,10 @@
   {
    "label": "Leasing competition",
    "text": "National rental vacancy is 7.6%, so renters have options and compare more communities before they tour. The communities that show up first in Google, Maps and AI answers get the first look."
+  },
+  {
+   "label": "Pricing power",
+   "text": "Rent of primary residence rose 0.2% in October, a modest pace. When pricing power is limited, reputation, reviews and presentation carry more of the leasing load."
   },
   {
    "label": "What to watch",
