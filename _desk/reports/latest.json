@@ -1,25 +1,25 @@
 {
- "from": "2026-11-30T10:09+00:00",
- "to": "2026-12-07T10:09+00:00",
+ "from": "2026-11-30T11:08+00:00",
+ "to": "2026-12-07T11:08+00:00",
  "refreshes": 188,
- "collected": 196,
- "published": 34,
+ "collected": 199,
+ "published": 35,
  "filtered_out": {
-  "off_topic": 86,
+  "off_topic": 88,
   "too_old": 64,
   "opinion": 3,
   "duplicate": 9
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 15
+   "stale": 14
   }
  },
  "topics": {
-  "Multifamily": 25,
+  "Multifamily": 26,
   "Housing": 13,
   "Capital Markets": 9,
-  "Supply": 7,
+  "Supply": 8,
   "Rents": 5,
   "Operations": 3,
   "Seattle": 3,
