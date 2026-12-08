@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:54:33.439845+00:00",
+ "updated": "2026-12-08T02:53:40.092969+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -100,6 +100,25 @@
    "topics": [
     "Multifamily",
     "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Congressional Democrats Renew Push To Create $30B Federal Housing Development Authority",
+   "link": "https://www.bisnow.com/news/national/affordable-housing/smith-aoc-renew-30b-push-for-federal-housing-development-authority",
+   "source": "Bisnow",
+   "date": "2026-12-07",
+   "access": "Free",
+   "filters": [
+    "Housing"
+   ],
+   "topics": [
+    "Supply",
+    "Housing",
+    "Policy"
    ],
    "geo": [],
    "note": null,
