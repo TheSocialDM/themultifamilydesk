@@ -1,16 +1,16 @@
 # Market Desk weekly, internal
 Dec 1 to Dec 8, 2026 · 189 refreshes
 
-**Collected:** 205 unique stories  
-**Passed and published:** 35  
-- Filtered: 87 off topic for apartment owners
+**Collected:** 203 unique stories  
+**Passed and published:** 34  
+- Filtered: 86 off topic for apartment owners
 - Filtered: 69 too old
 - Filtered: 10 duplicate
 - Filtered: 4 opinion or column
 
 **Source problems:** none
 
-**Topics this week:** Multifamily 25, Housing 13, Supply 8, Capital Markets 8, Rents 5, Operations 3, Seattle 3, Arizona 2
+**Topics this week:** Multifamily 24, Housing 13, Supply 8, Capital Markets 8, Rents 5, Operations 3, Seattle 3, Arizona 2
 
 **Worth Melanie's attention** (headlines only, no commentary):
 - [Phoenix and Arizona] Phoenix Developers Turn To Vacant Schools For Affordable Housing (Bisnow Phoenix, 2026-11-17) https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing
