@@ -1,18 +1,17 @@
 {
- "checked": "2026-12-08T20:36:33+00:00",
+ "checked": "2026-12-08T21:35:37+00:00",
  "series": [
   {
    "id": "DGS10",
    "label": "10 year Treasury",
    "freq": "Daily",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "source": "U.S. Treasury, daily close",
    "value": 5.01,
    "display": "5.01%",
    "change": 0,
    "change_text": "unchanged",
    "spark": [
-    5.1,
     5.07,
     5.04,
     4.92,
@@ -25,9 +24,10 @@
     5.07,
     5.08,
     5.01,
+    5.01,
     5.01
    ],
-   "streak_above5": 5,
+   "streak_above5": 6,
    "streak_since": "2026-12-01"
   },
   {
@@ -121,7 +121,7 @@
  "read": [
   {
    "label": "Debt costs",
-   "text": "The 10 year Treasury was little changed at 5.01%. That makes 5 straight closes above 5%. Permanent loan rates are priced as a spread over this benchmark, and cap rates tend to follow it over time, so a sustained level above 5% weighs on values and refinancing for loans coming due."
+   "text": "The 10 year Treasury was little changed at 5.01%. That makes 6 straight closes above 5%. Permanent loan rates are priced as a spread over this benchmark, and cap rates tend to follow it over time, so a sustained level above 5% weighs on values and refinancing for loans coming due."
   },
   {
    "label": "Valuations",
