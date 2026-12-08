@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:35:35.599679+00:00",
+ "updated": "2026-12-08T22:34:45.286571+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -147,6 +147,23 @@
    "also": []
   },
   {
+   "title": "Multifamily rents dipped in November with seasonal slowdown: Yardi",
+   "link": "https://www.multifamilydive.com/news/multifamily-rents-november-seasonal-slowdown-yardi/876734/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-08",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Madison Capital Targets Housing Builds With $500M Opportunity Zone Fund",
    "link": "https://www.bisnow.com/news/national/multifamily/madison-capital-launches-500m-multifamily-qoz-fund",
    "source": "Bisnow",
@@ -202,6 +219,23 @@
    "also": []
   },
   {
+   "title": "Starwood Eyes Takeover Of Australian CRE Giant Lendlease",
+   "link": "https://www.bisnow.com/news/national/capital-markets/starwood-eyes-takeover-of-australian-cre-giant-lendlease",
+   "source": "Bisnow",
+   "date": "2026-12-08",
+   "access": "Free",
+   "filters": [
+    "Capital Markets"
+   ],
+   "topics": [
+    "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Senior Housing Players Eye New Construction As Acquisition Prices Rise",
    "link": "https://www.bisnow.com/news/national/senior-housing/senior-housing-new-construction",
    "source": "Bisnow",
@@ -230,24 +264,6 @@
    ],
    "topics": [
     "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Washington Senate Consolidates Land Use Committees Under Pro-Housing Chair",
-   "link": "https://www.theurbanist.org/washington-senate-pro-housing-chair/",
-   "source": "The Urbanist",
-   "date": "2026-11-28",
-   "access": "Free",
-   "filters": [
-    "Housing"
-   ],
-   "topics": [
-    "Housing",
-    "Policy"
    ],
    "geo": [],
    "note": null,
