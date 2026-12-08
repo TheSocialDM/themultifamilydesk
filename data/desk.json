@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:46:55.231370+00:00",
+ "updated": "2026-12-08T10:46:09.600957+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -43,6 +43,23 @@
     "Multifamily",
     "Rents",
     "Operations"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix: Multifamily Market Remains Undaunted After Nov. Rent Drop",
+   "link": "https://www.yardimatrix.com/blog/multifamily-market-remains-undaunted-after-nov-rent-drop/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-08",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
    ],
    "geo": [],
    "note": null,

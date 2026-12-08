@@ -1,9 +1,9 @@
 {
- "from": "2026-12-01T09:46+00:00",
- "to": "2026-12-08T09:46+00:00",
+ "from": "2026-12-01T10:46+00:00",
+ "to": "2026-12-08T10:46+00:00",
  "refreshes": 188,
- "collected": 198,
- "published": 34,
+ "collected": 199,
+ "published": 35,
  "filtered_out": {
   "off_topic": 84,
   "too_old": 67,
@@ -12,7 +12,7 @@
  },
  "source_issues": {},
  "topics": {
-  "Multifamily": 24,
+  "Multifamily": 25,
   "Housing": 15,
   "Supply": 10,
   "Capital Markets": 7,
