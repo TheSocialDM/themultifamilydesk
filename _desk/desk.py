@@ -141,6 +141,16 @@ def score(item, src):
 SEEN = []  # every collected item and what happened to it (internal weekly report)
 
 
+def undash(t):
+    """Swap spaced dashes in headlines: ranges become 'to', pauses become a comma."""
+    num = r"\$?\d[\d.,]*[KMB%]?"
+    def rep(m):
+        b = re.search(r"(\S+)$", m.string[:m.start()]).group(1)
+        a = re.match(r"(\S+)", m.string[m.end():]).group(1)
+        return " to " if re.fullmatch(num, b) and re.fullmatch(num, a) else ", "
+    return re.sub(r"(?<=\S)\s+[\u2013\u2014-]\s+(?=\S)", rep, t)
+
+
 def build_items(raw_feeds, sources):
     items, dropped = [], {"no_link": 0, "too_old": 0, "irrelevant": 0, "duplicate": 0, "opinion": 0}
     cutoff = now_utc() - dt.timedelta(days=MAX_AGE_DAYS)
@@ -158,7 +168,7 @@ def build_items(raw_feeds, sources):
                 dropped["too_old"] += 1; SEEN[-1]["fate"] = "too_old"; continue
             if OPINION.search(title):
                 dropped["opinion"] += 1; SEEN[-1]["fate"] = "opinion"; continue
-            it = {"title": html.unescape(title).strip(), "link": link.strip(), "date": date, "desc": desc or ""}
+            it = {"title": undash(html.unescape(title).strip()), "link": link.strip(), "date": date, "desc": desc or ""}
             s = score(it, src)
             if s is None:
                 dropped["irrelevant"] += 1; SEEN[-1]["fate"] = "off_topic"; continue
