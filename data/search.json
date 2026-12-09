@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:19:49+00:00",
+ "updated": "2026-12-09T15:18:54+00:00",
  "items": [
   {
    "title": "Generative AI performance data and platform properties in the Search Console API",
@@ -7,6 +7,13 @@
    "source": "Google Search Central",
    "date": "2026-12-09",
    "why": "Check your own Search Console numbers before reacting. A reporting issue can make a normal week look bad."
+  },
+  {
+   "title": "OpenAI ChatGPT Hero Ad Units Still Rolling Out",
+   "link": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
+   "source": "Search Engine Roundtable",
+   "date": "2026-12-09",
+   "why": "ChatGPT now answers local questions. Communities with clear, consistent details across the web are easier for it to name."
   },
   {
    "title": "Nano Banana 3 Powering Google Search, AI Mode & Google Lens",
@@ -21,13 +28,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-08",
    "why": "Worth a look for anyone responsible for how renters find a community."
-  },
-  {
-   "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn\u2019t Guarantee Visibility",
-   "link": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-08",
-   "why": "ChatGPT now answers local questions. Communities with clear, consistent details across the web are easier for it to name."
   },
   {
    "title": "How to be heard within the AI search conversation",
