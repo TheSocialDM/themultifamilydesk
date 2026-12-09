@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:22:27.191437+00:00",
+ "updated": "2026-12-09T12:21:27.650732+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -69,25 +69,6 @@
    "also": []
   },
   {
-   "title": "Despite United Fidelity\u2019s problems, multifamily bank loans appear healthy",
-   "link": "https://www.multifamilydive.com/news/united-fidelity-bank-bank-failure-pedcor/876357/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-04",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "topics": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Congressional Democrats Renew Push To Create $30B Federal Housing Development Authority",
    "link": "https://www.bisnow.com/news/national/affordable-housing/smith-aoc-renew-30b-push-for-federal-housing-development-authority",
    "source": "Bisnow",
@@ -100,6 +81,25 @@
     "Supply",
     "Housing",
     "Policy"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Despite United Fidelity\u2019s problems, multifamily bank loans appear healthy",
+   "link": "https://www.multifamilydive.com/news/united-fidelity-bank-bank-failure-pedcor/876357/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-04",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Capital Markets"
    ],
    "geo": [],
    "note": null,
