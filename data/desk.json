@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:13:01.057026+00:00",
+ "updated": "2026-12-09T22:12:13.241208+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -26,6 +26,25 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "As expected, Fed hikes rates by 25 basis points, as multifamily faces higher borrowing costs",
+   "link": "https://www.multifamilydive.com/news/December-federal-reserve-meeting-interest-rates/876859/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-09",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Rates"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
@@ -249,16 +268,16 @@
    "also": []
   },
   {
-   "title": "Private Credit's Test In 2027: Whether To Keep Buying Riskier CRE Debt",
-   "link": "https://www.bisnow.com/news/national/capital-markets/2027-brings-a-test-for-private-credit-whether-to-keep-buying-riskier-cre-debt",
+   "title": "Fed Raises Benchmark Rate Despite Trump's Effort To Influence Vote",
+   "link": "https://www.bisnow.com/news/national/capital-markets/fed-raises-benchmark-rate-despite-president-s-effort-to-tip-the-vote",
    "source": "Bisnow",
-   "date": "2026-12-03",
+   "date": "2026-12-09",
    "access": "Free",
    "filters": [
     "Capital Markets"
    ],
    "topics": [
-    "Capital Markets"
+    "Rates"
    ],
    "geo": [],
    "note": null,
