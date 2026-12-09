@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:20:28.971979+00:00",
+ "updated": "2026-12-09T14:19:42.218464+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -26,6 +26,23 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix: Multifamily Market Remains Undaunted After Nov. Rent Drop",
+   "link": "https://www.yardimatrix.com/blog/multifamily-market-remains-undaunted-after-nov-rent-drop/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-09",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
