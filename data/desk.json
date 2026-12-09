@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:12:13.241208+00:00",
+ "updated": "2026-12-09T23:11:06.190582+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -124,25 +124,6 @@
    "also": []
   },
   {
-   "title": "Despite United Fidelity\u2019s problems, multifamily bank loans appear healthy",
-   "link": "https://www.multifamilydive.com/news/united-fidelity-bank-bank-failure-pedcor/876357/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-04",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "topics": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -159,6 +140,25 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Despite United Fidelity\u2019s problems, multifamily bank loans appear healthy",
+   "link": "https://www.multifamilydive.com/news/united-fidelity-bank-bank-failure-pedcor/876357/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-04",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
