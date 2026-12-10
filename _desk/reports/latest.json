@@ -1,6 +1,6 @@
 {
- "from": "2026-12-03T10:59+00:00",
- "to": "2026-12-10T10:59+00:00",
+ "from": "2026-12-03T11:58+00:00",
+ "to": "2026-12-10T11:58+00:00",
  "refreshes": 190,
  "collected": 199,
  "published": 31,
@@ -18,8 +18,8 @@
   "Supply": 7,
   "Rates": 4,
   "Rents": 3,
-  "Arizona": 2,
   "Operations": 2,
+  "Arizona": 2,
   "Policy": 2,
   "Seattle": 2
  },
