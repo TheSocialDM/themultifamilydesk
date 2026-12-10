@@ -1,14 +1,14 @@
 {
- "from": "2026-12-03T13:57+00:00",
- "to": "2026-12-10T13:57+00:00",
+ "from": "2026-12-03T14:55+00:00",
+ "to": "2026-12-10T14:55+00:00",
  "refreshes": 190,
- "collected": 199,
+ "collected": 195,
  "published": 31,
  "filtered_out": {
-  "off_topic": 90,
-  "too_old": 64,
+  "off_topic": 89,
+  "too_old": 62,
   "opinion": 4,
-  "duplicate": 10
+  "duplicate": 9
  },
  "source_issues": {},
  "topics": {
@@ -18,8 +18,8 @@
   "Supply": 7,
   "Rates": 4,
   "Rents": 3,
-  "Operations": 2,
   "Arizona": 2,
+  "Operations": 2,
   "Policy": 2,
   "Seattle": 2
  },

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T13:57:09+00:00",
+ "checked": "2026-12-10T14:55:59+00:00",
  "series": [
   {
    "id": "DGS10",
@@ -109,7 +109,7 @@
    "id": "CUSR0000SEHA",
    "label": "CPI rent",
    "freq": "Monthly",
-   "date": "2026-10-01",
+   "date": "2026-11-01",
    "source": "FRED, St. Louis Fed",
    "value": 0.2,
    "display": "+0.2%",
@@ -140,7 +140,7 @@
   },
   {
    "label": "Rent inflation",
-   "text": "Rent of primary residence rose 0.2% in October. This measure includes existing leases, so it trails changes in asking rents by several months."
+   "text": "Rent of primary residence rose 0.2% in November. This measure includes existing leases, so it trails changes in asking rents by several months."
   },
   {
    "label": "Phoenix and Seattle",
@@ -166,7 +166,7 @@
   },
   {
    "label": "Pricing power",
-   "text": "Rent of primary residence rose 0.2% in October, a modest pace. When pricing power is limited, reputation, reviews and presentation carry more of the leasing load."
+   "text": "Rent of primary residence rose 0.2% in November, a modest pace. When pricing power is limited, reputation, reviews and presentation carry more of the leasing load."
   },
   {
    "label": "What to watch",
