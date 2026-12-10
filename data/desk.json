@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:49:41.971067+00:00",
+ "updated": "2026-12-10T22:48:31.712528+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -50,23 +50,6 @@
    "also": []
   },
   {
-   "title": "Yardi Matrix: Multifamily Market Remains Undaunted After Nov. Rent Drop",
-   "link": "https://www.yardimatrix.com/blog/multifamily-market-remains-undaunted-after-nov-rent-drop/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-09",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Housing Accelerator Debate Heats Up at the Seattle City Council",
    "link": "https://www.theurbanist.org/housing-accelerator-debate-heats-up-at-the-seattle-city-council/",
    "source": "The Urbanist",
@@ -82,6 +65,23 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix: Multifamily Market Remains Undaunted After Nov. Rent Drop",
+   "link": "https://www.yardimatrix.com/blog/multifamily-market-remains-undaunted-after-nov-rent-drop/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-09",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
