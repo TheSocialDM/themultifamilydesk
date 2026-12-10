@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T16:54:18+00:00",
+ "checked": "2026-12-10T17:53:26+00:00",
  "series": [
   {
    "id": "DGS10",
@@ -61,14 +61,13 @@
    "id": "MORTGAGE30US",
    "label": "30 year mortgage rate",
    "freq": "Weekly",
-   "date": "2026-12-03",
+   "date": "2026-12-10",
    "source": "FRED, St. Louis Fed",
-   "value": 7.21,
-   "display": "7.21%",
-   "change": 0,
-   "change_text": "unchanged",
+   "value": 7.23,
+   "display": "7.23%",
+   "change": 2,
+   "change_text": "+2 bp",
    "spark": [
-    6.71,
     6.76,
     6.95,
     7.03,
@@ -81,7 +80,8 @@
     7.11,
     7.28,
     7.21,
-    7.21
+    7.21,
+    7.23
    ]
   },
   {
@@ -132,7 +132,7 @@
   },
   {
    "label": "Renter demand",
-   "text": "The 30 year mortgage rate held at 7.21%. Rates at this level keep homeownership costly for many renters, which tends to support renewals."
+   "text": "The 30 year mortgage rate rose 2 basis points to 7.23%. Rates at this level keep homeownership costly for many renters, which tends to support renewals."
   },
   {
    "label": "Vacancy",
@@ -158,7 +158,7 @@
   },
   {
    "label": "Renter demand",
-   "text": "At 7.21%, the 30 year mortgage keeps buying out of reach for many renters. Renewals and referrals carry more weight, so the resident experience is part of the marketing plan."
+   "text": "At 7.23%, the 30 year mortgage keeps buying out of reach for many renters. Renewals and referrals carry more weight, so the resident experience is part of the marketing plan."
   },
   {
    "label": "Leasing competition",

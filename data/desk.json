@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:54:15.947991+00:00",
+ "updated": "2026-12-10T17:53:24.571146+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -60,6 +60,24 @@
    ],
    "topics": [
     "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Apartment conversion completions dip, but a surge is brewing: RentCafe",
+   "link": "https://www.multifamilydive.com/news/apartment-conversion-completions-dip-but-a-surge-is-brewing-rentcafe/876789/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-08",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily",
+    "Supply"
    ],
    "geo": [],
    "note": null,
@@ -155,25 +173,6 @@
    ],
    "topics": [
     "Rates",
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Despite United Fidelity\u2019s problems, multifamily bank loans appear healthy",
-   "link": "https://www.multifamilydive.com/news/united-fidelity-bank-bank-failure-pedcor/876357/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-04",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "topics": [
-    "Multifamily",
     "Capital Markets"
    ],
    "geo": [],
