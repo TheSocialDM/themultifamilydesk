@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:49:50.936016+00:00",
+ "updated": "2026-12-10T07:03:36.222790+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -105,25 +105,6 @@
    "also": []
   },
   {
-   "title": "Congressional Democrats Renew Push To Create $30B Federal Housing Development Authority",
-   "link": "https://www.bisnow.com/news/national/affordable-housing/smith-aoc-renew-30b-push-for-federal-housing-development-authority",
-   "source": "Bisnow",
-   "date": "2026-12-07",
-   "access": "Free",
-   "filters": [
-    "Housing"
-   ],
-   "topics": [
-    "Supply",
-    "Housing",
-    "Policy"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -140,6 +121,25 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Congressional Democrats Renew Push To Create $30B Federal Housing Development Authority",
+   "link": "https://www.bisnow.com/news/national/affordable-housing/smith-aoc-renew-30b-push-for-federal-housing-development-authority",
+   "source": "Bisnow",
+   "date": "2026-12-07",
+   "access": "Free",
+   "filters": [
+    "Housing"
+   ],
+   "topics": [
+    "Supply",
+    "Housing",
+    "Policy"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
