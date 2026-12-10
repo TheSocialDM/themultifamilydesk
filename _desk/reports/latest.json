@@ -1,6 +1,6 @@
 {
- "from": "2026-12-03T01:09+00:00",
- "to": "2026-12-10T01:09+00:00",
+ "from": "2026-12-03T02:08+00:00",
+ "to": "2026-12-10T02:08+00:00",
  "refreshes": 190,
  "collected": 207,
  "published": 34,
@@ -14,8 +14,8 @@
  "topics": {
   "Multifamily": 24,
   "Housing": 11,
+  "Capital Markets": 9,
   "Supply": 8,
-  "Capital Markets": 8,
   "Rents": 5,
   "Operations": 3,
   "Rates": 3,

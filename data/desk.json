@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:09:17.898506+00:00",
+ "updated": "2026-12-10T02:08:38.554642+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -164,6 +164,24 @@
    "also": []
   },
   {
+   "title": "Fed Hikes Rates, Members Shift Toward Aggressive Inflation Fight",
+   "link": "https://www.bisnow.com/news/national/capital-markets/fed-raises-benchmark-rate-despite-president-s-effort-to-tip-the-vote",
+   "source": "Bisnow",
+   "date": "2026-12-09",
+   "access": "Free",
+   "filters": [
+    "Capital Markets"
+   ],
+   "topics": [
+    "Rates",
+    "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Multifamily rents dipped in November with seasonal slowdown: Yardi",
    "link": "https://www.multifamilydive.com/news/multifamily-rents-november-seasonal-slowdown-yardi/876734/",
    "source": "Multifamily Dive",
@@ -261,23 +279,6 @@
    "topics": [
     "Supply",
     "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Fed Raises Benchmark Rate Despite Trump's Effort To Influence Vote",
-   "link": "https://www.bisnow.com/news/national/capital-markets/fed-raises-benchmark-rate-despite-president-s-effort-to-tip-the-vote",
-   "source": "Bisnow",
-   "date": "2026-12-09",
-   "access": "Free",
-   "filters": [
-    "Capital Markets"
-   ],
-   "topics": [
-    "Rates"
    ],
    "geo": [],
    "note": null,
