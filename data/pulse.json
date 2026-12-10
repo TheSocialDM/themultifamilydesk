@@ -1,18 +1,17 @@
 {
- "checked": "2026-12-10T19:51:18+00:00",
+ "checked": "2026-12-10T20:50:29+00:00",
  "series": [
   {
    "id": "DGS10",
    "label": "10 year Treasury",
    "freq": "Daily",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "source": "U.S. Treasury, daily close",
-   "value": 4.92,
-   "display": "4.92%",
-   "change": -9,
-   "change_text": "\u22129 bp",
+   "value": 4.93,
+   "display": "4.93%",
+   "change": 1,
+   "change_text": "+1 bp",
    "spark": [
-    5.04,
     4.92,
     4.92,
     4.91,
@@ -25,7 +24,8 @@
     5.01,
     5.01,
     5.01,
-    4.92
+    4.92,
+    4.93
    ],
    "streak_above5": 0,
    "streak_since": null
@@ -120,7 +120,7 @@
  "read": [
   {
    "label": "Debt costs",
-   "text": "The 10 year Treasury fell 9 basis points from the prior reading to 4.92%. Permanent loan rates are priced as a spread over this benchmark, and cap rates tend to follow it over time, so lower long rates ease pressure on values and refinancing."
+   "text": "The 10 year Treasury was little changed at 4.93%. Permanent loan rates are priced as a spread over this benchmark, and cap rates tend to follow it over time."
   },
   {
    "label": "Valuations",
@@ -154,7 +154,7 @@
  "read_marketing": [
   {
    "label": "Owner budgets",
-   "text": "With the 10 year Treasury at 4.92%, owners are paying more for debt, so marketing budgets get a harder look. The plans that hold up show which leases each dollar produced."
+   "text": "With the 10 year Treasury at 4.93%, owners are paying more for debt, so marketing budgets get a harder look. The plans that hold up show which leases each dollar produced."
   },
   {
    "label": "Renter demand",
