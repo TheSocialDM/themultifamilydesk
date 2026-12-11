@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:27:41.893553+00:00",
+ "updated": "2026-12-11T21:27:04.201304+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -26,6 +26,26 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Fed increases pressure on more apartment loans: CRED iQ",
+   "link": "https://www.multifamilydive.com/news/federal-reserve-interest-rate-apartment-distress/877138/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-11",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Rates",
+    "Capital Markets"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
@@ -105,19 +125,18 @@
    "also": []
   },
   {
-   "title": "How 2026 policy decisions are shaping modular multifamily development in 2027",
-   "link": "https://www.multifamilydive.com/spons/how-2026-policy-decisions-are-shaping-modular-multifamily-development-in-20/875812/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-07",
+   "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
+   "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
+   "source": "The Urbanist",
+   "date": "2026-12-11",
    "access": "Free",
    "filters": [
-    "Multifamily"
+    "Seattle"
    ],
-   "topics": [
-    "Multifamily",
-    "Supply"
+   "topics": [],
+   "geo": [
+    "Seattle"
    ],
-   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
@@ -173,6 +192,23 @@
    "topics": [
     "Rates",
     "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture",
+   "link": "https://www.bisnow.com/news/national/multifamily/los-angeles-boston-investment-firms-enter-750m-multifamily-joint-venture",
+   "source": "Bisnow",
+   "date": "2026-12-11",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
    ],
    "geo": [],
    "note": null,

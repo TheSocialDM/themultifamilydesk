@@ -1,27 +1,27 @@
 {
- "from": "2026-12-04T20:27+00:00",
- "to": "2026-12-11T20:27+00:00",
+ "from": "2026-12-04T21:27+00:00",
+ "to": "2026-12-11T21:27+00:00",
  "refreshes": 187,
- "collected": 199,
+ "collected": 197,
  "published": 30,
  "filtered_out": {
-  "too_old": 64,
-  "off_topic": 95,
+  "too_old": 63,
+  "off_topic": 94,
   "opinion": 4,
   "duplicate": 6
  },
  "source_issues": {},
  "topics": {
   "Multifamily": 17,
-  "Housing": 12,
-  "Supply": 8,
+  "Housing": 10,
+  "Supply": 7,
   "Capital Markets": 7,
+  "Rates": 4,
   "Rents": 3,
-  "Rates": 3,
-  "Arizona": 2,
+  "Seattle": 3,
   "Operations": 2,
-  "Policy": 2,
-  "Seattle": 2
+  "Arizona": 2,
+  "Policy": 2
  },
  "for_melanie": [
   {
@@ -40,17 +40,17 @@
   },
   {
    "why": "Seattle and Washington",
+   "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
+   "source": "The Urbanist",
+   "date": "2026-12-11",
+   "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/"
+  },
+  {
+   "why": "Seattle and Washington",
    "title": "Housing Accelerator Debate Heats Up at the Seattle City Council",
    "source": "The Urbanist",
    "date": "2026-12-04",
    "link": "https://www.theurbanist.org/housing-accelerator-debate-heats-up-at-the-seattle-city-council/"
-  },
-  {
-   "why": "Seattle and Washington",
-   "title": "Seattle Multifamily Market Report – November 2026",
-   "source": "Yardi Matrix",
-   "date": "2026-12-02",
-   "link": "https://www.yardimatrix.com/blog/seattle-multifamily-market-report/"
   },
   {
    "why": "Rents and renewals",
@@ -61,10 +61,10 @@
   },
   {
    "why": "Rents and renewals",
-   "title": "National Multifamily Market Report – October 2026",
+   "title": "Seattle Multifamily Market Report – November 2026",
    "source": "Yardi Matrix",
-   "date": "2026-11-26",
-   "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/"
+   "date": "2026-12-02",
+   "link": "https://www.yardimatrix.com/blog/seattle-multifamily-market-report/"
   }
  ],
  "coverage_gaps": []
