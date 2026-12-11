@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T00:04:42+00:00",
+ "updated": "2026-12-11T00:46:45+00:00",
  "items": [
+  {
+   "title": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates",
+   "link": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+   "source": "Search Engine Roundtable",
+   "date": "2026-12-10",
+   "why": "ChatGPT now answers local questions. Communities with clear, consistent details across the web are easier for it to name."
+  },
   {
    "title": "Google Analytics Now Has Search Console Generative AI Metrics",
    "link": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
@@ -35,13 +42,6 @@
    "source": "Google Search Central",
    "date": "2026-12-09",
    "why": "Check your own Search Console numbers before reacting. A reporting issue can make a normal week look bad."
-  },
-  {
-   "title": "How to be heard within the AI search conversation",
-   "link": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
-   "source": "Google Search Central",
-   "date": "2026-12-01",
-   "why": "Worth a look for anyone responsible for how renters find a community."
   }
  ],
  "health": [
