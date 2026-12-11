@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:47:41+00:00",
+ "updated": "2026-12-11T00:04:42+00:00",
  "items": [
   {
    "title": "Google Analytics Now Has Search Console Generative AI Metrics",
@@ -23,6 +23,13 @@
    "why": "Worth a look for anyone responsible for how renters find a community."
   },
   {
+   "title": "Multilingual SEO: 3 Steps to Improve International AI Search Visibility",
+   "link": "https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-10",
+   "why": "Worth a look for anyone responsible for how renters find a community."
+  },
+  {
    "title": "Generative AI performance data and platform properties in the Search Console API",
    "link": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
    "source": "Google Search Central",
@@ -35,13 +42,6 @@
    "source": "Google Search Central",
    "date": "2026-12-01",
    "why": "Worth a look for anyone responsible for how renters find a community."
-  },
-  {
-   "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
-   "link": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
-   "source": "Google Search Central",
-   "date": "2026-12-01",
-   "why": "Check your own Search Console numbers before reacting. A reporting issue can make a normal week look bad."
   }
  ],
  "health": [
