@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:35:19.459142+00:00",
+ "updated": "2026-12-11T13:34:30.795861+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -270,6 +270,23 @@
    "link": "https://www.bisnow.com/news/national/commercial-real-estate/landmark-housing-law-rollout-kicks-off-years-of-federal-rulemaking",
    "source": "Bisnow",
    "date": "2026-12-10",
+   "access": "Free",
+   "filters": [
+    "Housing"
+   ],
+   "topics": [
+    "Housing"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Sun Communities CEO Says Manufactured Housing Delivers Affordable Homes at Scale",
+   "link": "https://www.reit.com/news/video/sun-communities-ceo-says-manufactured-housing-delivers-affordable-homes-scale",
+   "source": "Nareit",
+   "date": "2026-12-11",
    "access": "Free",
    "filters": [
     "Housing"
