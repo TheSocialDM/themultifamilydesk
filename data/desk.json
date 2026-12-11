@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:46:36.006926+00:00",
+ "updated": "2026-12-11T01:45:56.774562+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -278,6 +278,23 @@
    ],
    "topics": [
     "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Landmark Housing Law Rollout Kicks Off Years Of Federal Rulemaking",
+   "link": "https://www.bisnow.com/news/national/commercial-real-estate/landmark-housing-law-rollout-kicks-off-years-of-federal-rulemaking",
+   "source": "Bisnow",
+   "date": "2026-12-10",
+   "access": "Free",
+   "filters": [
+    "Housing"
+   ],
+   "topics": [
+    "Housing"
    ],
    "geo": [],
    "note": null,
