@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:32:33+00:00",
+ "updated": "2026-12-11T16:31:44+00:00",
  "items": [
   {
    "title": "Google Business Profile Vs. ChatGPT Business Hub \u2013 Ratings, Access & Reporting Compared",
@@ -7,6 +7,13 @@
    "source": "Search Engine Journal",
    "date": "2026-12-11",
    "why": "ChatGPT now answers local questions. Communities with clear, consistent details across the web are easier for it to name."
+  },
+  {
+   "title": "Google AI Overviews External Links Drops To 15% After Reaching 70%",
+   "link": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
+   "source": "Search Engine Roundtable",
+   "date": "2026-12-11",
+   "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
   },
   {
    "title": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates",
@@ -28,13 +35,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-10",
    "why": "Gemini powers Google's AI answers, so what it reads about your community shapes what renters see first."
-  },
-  {
-   "title": "The Top GEO Tactics From 2024 Stopped Working \u2013 Keyword Stuffing Now Beats Them",
-   "link": "https://www.searchenginejournal.com/the-top-geo-tactics-from-2024-stopped-working-keyword-stuffing-now-beats-them/600423/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-10",
-   "why": "Worth a look for anyone responsible for how renters find a community."
   },
   {
    "title": "Generative AI performance data and platform properties in the Search Console API",
