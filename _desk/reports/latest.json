@@ -1,6 +1,6 @@
 {
- "from": "2026-12-05T10:14+00:00",
- "to": "2026-12-12T10:14+00:00",
+ "from": "2026-12-05T11:13+00:00",
+ "to": "2026-12-12T11:13+00:00",
  "refreshes": 186,
  "collected": 195,
  "published": 30,
@@ -19,8 +19,8 @@
   "Rates": 4,
   "Rents": 3,
   "Seattle": 3,
-  "Operations": 2,
   "Arizona": 2,
+  "Operations": 2,
   "Policy": 2
  },
  "for_melanie": [
