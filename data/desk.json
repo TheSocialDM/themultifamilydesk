@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:13:24.127994+00:00",
+ "updated": "2026-12-12T12:12:36.170501+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -107,6 +107,23 @@
    "also": []
   },
   {
+   "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
+   "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
+   "source": "The Urbanist",
+   "date": "2026-12-11",
+   "access": "Free",
+   "filters": [
+    "Seattle"
+   ],
+   "topics": [],
+   "geo": [
+    "Seattle"
+   ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Apartment conversion completions dip, but a surge is brewing: RentCafe",
    "link": "https://www.multifamilydive.com/news/apartment-conversion-completions-dip-but-a-surge-is-brewing-rentcafe/876789/",
    "source": "Multifamily Dive",
@@ -120,23 +137,6 @@
     "Supply"
    ],
    "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
-   "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
-   "source": "The Urbanist",
-   "date": "2026-12-11",
-   "access": "Free",
-   "filters": [
-    "Seattle"
-   ],
-   "topics": [],
-   "geo": [
-    "Seattle"
-   ],
    "note": null,
    "note_status": null,
    "also": []
