@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:06:52.238464+00:00",
+ "updated": "2026-12-12T19:05:54.263946+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -70,23 +70,6 @@
    "also": []
   },
   {
-   "title": "Yardi Matrix: Multifamily Market Remains Undaunted After Nov. Rent Drop",
-   "link": "https://www.yardimatrix.com/blog/multifamily-market-remains-undaunted-after-nov-rent-drop/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-09",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
    "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
    "source": "The Urbanist",
@@ -99,6 +82,23 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix: Multifamily Market Remains Undaunted After Nov. Rent Drop",
+   "link": "https://www.yardimatrix.com/blog/multifamily-market-remains-undaunted-after-nov-rent-drop/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-09",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
