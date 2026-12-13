@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:41:18.381845+00:00",
+ "updated": "2026-12-13T21:40:18.440473+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -230,6 +230,23 @@
    "also": []
   },
   {
+   "title": "Landlords Risk Fresh Lawsuits Over Web Accessibility With DOJ Rule Looming",
+   "link": "https://www.bisnow.com/news/national/commercial-real-estate/landlords-could-face-fresh-lawsuits-over-website-accessibility-with-doj-rule-looming",
+   "source": "Bisnow",
+   "date": "2026-12-08",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Faith-based housing development momentum is building in cities, study says",
    "link": "https://www.multifamilydive.com/news/faith-based-housing-development-momentum/876587/",
    "source": "Multifamily Dive",
@@ -241,23 +258,6 @@
    "topics": [
     "Supply",
     "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Landlords Risk Fresh Lawsuits Over Web Accessibility With DOJ Rule Looming",
-   "link": "https://www.bisnow.com/news/national/commercial-real-estate/landlords-could-face-fresh-lawsuits-over-website-accessibility-with-doj-rule-looming",
-   "source": "Bisnow",
-   "date": "2026-12-08",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
    ],
    "geo": [],
    "note": null,
