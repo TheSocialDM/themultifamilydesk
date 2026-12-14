@@ -1,14 +1,14 @@
 {
- "from": "2026-12-07T07:30+00:00",
- "to": "2026-12-14T07:30+00:00",
+ "from": "2026-12-07T08:30+00:00",
+ "to": "2026-12-14T08:30+00:00",
  "refreshes": 183,
  "collected": 196,
  "published": 30,
  "filtered_out": {
-  "too_old": 62,
+  "too_old": 63,
   "off_topic": 94,
   "opinion": 4,
-  "duplicate": 6
+  "duplicate": 5
  },
  "source_issues": {},
  "topics": {
