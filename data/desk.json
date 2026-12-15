@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:04:13.524385+00:00",
+ "updated": "2026-12-15T12:03:27.696553+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -26,6 +26,25 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix Estimates Student Housing Occupancy Trailing 2025 Level",
+   "link": "https://www.yardimatrix.com/blog/student-housing-occupancy-trailing-2025-level/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-15",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing"
+   ],
+   "topics": [
+    "Operations",
+    "Housing"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
