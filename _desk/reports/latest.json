@@ -1,20 +1,20 @@
 {
- "from": "2026-12-08T22:52+00:00",
- "to": "2026-12-15T22:52+00:00",
+ "from": "2026-12-08T23:52+00:00",
+ "to": "2026-12-15T23:52+00:00",
  "refreshes": 182,
- "collected": 193,
- "published": 32,
+ "collected": 197,
+ "published": 34,
  "filtered_out": {
   "too_old": 65,
-  "off_topic": 90,
+  "off_topic": 92,
   "opinion": 3,
   "duplicate": 3
  },
  "source_issues": {},
  "topics": {
-  "Multifamily": 17,
-  "Housing": 11,
-  "Supply": 7,
+  "Multifamily": 18,
+  "Housing": 12,
+  "Supply": 8,
   "Capital Markets": 6,
   "Rates": 5,
   "Operations": 3,
