@@ -1,5 +1,5 @@
 # Market Desk weekly, internal
-Dec 8 to Dec 15, 2026 · 181 refreshes
+Dec 8 to Dec 15, 2026 · 182 refreshes
 
 **Collected:** 200 unique stories  
 **Passed and published:** 33  
