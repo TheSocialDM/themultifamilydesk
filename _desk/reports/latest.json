@@ -1,12 +1,12 @@
 {
- "from": "2026-12-08T01:13+00:00",
- "to": "2026-12-15T01:13+00:00",
+ "from": "2026-12-08T02:12+00:00",
+ "to": "2026-12-15T02:12+00:00",
  "refreshes": 183,
- "collected": 198,
+ "collected": 196,
  "published": 33,
  "filtered_out": {
   "too_old": 64,
-  "off_topic": 93,
+  "off_topic": 91,
   "opinion": 4,
   "duplicate": 4
  },
@@ -19,8 +19,8 @@
   "Rates": 5,
   "Rents": 3,
   "Seattle": 3,
-  "Arizona": 2,
   "Operations": 2,
+  "Arizona": 2,
   "Policy": 2
  },
  "for_melanie": [
