@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:58:37.046597+00:00",
+ "updated": "2026-12-15T17:57:39.904569+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -177,6 +177,23 @@
    "also": []
   },
   {
+   "title": "Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture",
+   "link": "https://www.bisnow.com/news/national/multifamily/los-angeles-boston-investment-firms-enter-750m-multifamily-joint-venture",
+   "source": "Bisnow",
+   "date": "2026-12-11",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Fed Hikes Rates, Members Shift Toward Aggressive Inflation Fight",
    "link": "https://www.bisnow.com/news/national/capital-markets/fed-raises-benchmark-rate-despite-president-s-effort-to-tip-the-vote",
    "source": "Bisnow",
@@ -188,23 +205,6 @@
    "topics": [
     "Rates",
     "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture",
-   "link": "https://www.bisnow.com/news/national/multifamily/los-angeles-boston-investment-firms-enter-750m-multifamily-joint-venture",
-   "source": "Bisnow",
-   "date": "2026-12-11",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
    ],
    "geo": [],
    "note": null,
