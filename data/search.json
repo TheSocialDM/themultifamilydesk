@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T00:51:13+00:00",
+ "updated": "2026-12-16T01:50:23+00:00",
  "items": [
+  {
+   "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically",
+   "link": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-16",
+   "why": "ChatGPT now answers local questions. Communities with clear, consistent details across the web are easier for it to name."
+  },
   {
    "title": "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
    "link": "https://www.seroundtable.com/microsoft-advertising-copilot-ads-broken-out-42755.html",
@@ -28,13 +35,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-14",
    "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
-  },
-  {
-   "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants",
-   "link": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-14",
-   "why": "Worth a look for anyone responsible for how renters find a community."
   },
   {
    "title": "Generative AI performance data and platform properties in the Search Console API",
