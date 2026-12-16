@@ -1,14 +1,14 @@
 {
- "from": "2026-12-09T12:39+00:00",
- "to": "2026-12-16T12:39+00:00",
+ "from": "2026-12-09T13:38+00:00",
+ "to": "2026-12-16T13:38+00:00",
  "refreshes": 182,
- "collected": 194,
+ "collected": 193,
  "published": 32,
  "filtered_out": {
   "too_old": 65,
   "off_topic": 91,
   "opinion": 3,
-  "duplicate": 3
+  "duplicate": 2
  },
  "source_issues": {},
  "topics": {
@@ -18,8 +18,8 @@
   "Capital Markets": 6,
   "Rates": 5,
   "Seattle": 3,
-  "Operations": 2,
   "Arizona": 2,
+  "Operations": 2,
   "Rents": 1,
   "Policy": 1
  },
