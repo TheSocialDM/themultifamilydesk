@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:37:52.381067+00:00",
+ "updated": "2026-12-16T15:37:05.560714+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -63,6 +63,23 @@
     "Multifamily",
     "Rates",
     "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
+   "link": "https://www.yardimatrix.com/blog/solid-year-ahead-for-us-multifamily-market/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-16",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
    ],
    "geo": [],
    "note": null,
