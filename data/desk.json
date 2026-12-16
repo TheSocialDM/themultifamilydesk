@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:31:10.586824+00:00",
+ "updated": "2026-12-16T22:30:23.811416+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -50,19 +50,16 @@
    "also": []
   },
   {
-   "title": "Fed increases pressure on more apartment loans: CRED iQ",
-   "link": "https://www.multifamilydive.com/news/federal-reserve-interest-rate-apartment-distress/877138/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-11",
+   "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
+   "link": "https://www.yardimatrix.com/blog/solid-year-ahead-for-us-multifamily-market/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-16",
    "access": "Free",
    "filters": [
-    "Multifamily",
-    "Capital Markets"
+    "Multifamily"
    ],
    "topics": [
-    "Multifamily",
-    "Rates",
-    "Capital Markets"
+    "Multifamily"
    ],
    "geo": [],
    "note": null,
@@ -70,9 +67,9 @@
    "also": []
   },
   {
-   "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
-   "link": "https://www.yardimatrix.com/blog/solid-year-ahead-for-us-multifamily-market/",
-   "source": "Yardi Matrix",
+   "title": "Stockdale Capital sees rent-growth opportunity with Dallas buy",
+   "link": "https://www.multifamilydive.com/news/stockdale-capital-dallas-apartment-rents/886060/",
+   "source": "Multifamily Dive",
    "date": "2026-12-16",
    "access": "Free",
    "filters": [
@@ -156,23 +153,6 @@
    "also": []
   },
   {
-   "title": "Seamless entry, secure living: the key features of multifamily access control",
-   "link": "https://www.multifamilydive.com/spons/seamless-entry-secure-living-the-key-features-of-multifamily-access-contr/876921/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-14",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -249,23 +229,6 @@
    "link": "https://www.bisnow.com/news/national/affordable-housing/judge-temporarily-blocks-mixed-status-evictions-from-federal-housing",
    "source": "Bisnow",
    "date": "2026-12-14",
-   "access": "Free",
-   "filters": [
-    "Housing"
-   ],
-   "topics": [
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Landmark Housing Law Rollout Kicks Off Years Of Federal Rulemaking",
-   "link": "https://www.bisnow.com/news/national/commercial-real-estate/landmark-housing-law-rollout-kicks-off-years-of-federal-rulemaking",
-   "source": "Bisnow",
-   "date": "2026-12-10",
    "access": "Free",
    "filters": [
     "Housing"
