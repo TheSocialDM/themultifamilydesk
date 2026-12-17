@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:08:40.570737+00:00",
+ "updated": "2026-12-17T22:08:11.971784+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -9,6 +9,29 @@
   "Seattle"
  ],
  "items": [
+  {
+   "title": "3 multifamily projects start in Seattle, Chicago, Tennessee",
+   "link": "https://www.multifamilydive.com/news/3-multifamily-projects-start-in-seattle-chicago-tennessee/876985/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-17",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing",
+    "Seattle"
+   ],
+   "topics": [
+    "Multifamily",
+    "Supply",
+    "Housing"
+   ],
+   "geo": [
+    "Seattle"
+   ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
   {
    "title": "King County Council Advances Jackson Street Housing Deal, with Guardrails",
    "link": "https://www.theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails/",
@@ -215,23 +238,6 @@
    "link": "https://www.yardimatrix.com/blog/washington-dc-multifamily-market-report/",
    "source": "Yardi Matrix",
    "date": "2026-12-04",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture",
-   "link": "https://www.bisnow.com/news/national/multifamily/los-angeles-boston-investment-firms-enter-750m-multifamily-joint-venture",
-   "source": "Bisnow",
-   "date": "2026-12-11",
    "access": "Free",
    "filters": [
     "Multifamily"
