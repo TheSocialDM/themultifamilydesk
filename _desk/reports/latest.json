@@ -1,23 +1,23 @@
 {
- "from": "2026-12-10T17:12+00:00",
- "to": "2026-12-17T17:12+00:00",
+ "from": "2026-12-10T18:11+00:00",
+ "to": "2026-12-17T18:11+00:00",
  "refreshes": 184,
- "collected": 191,
- "published": 34,
+ "collected": 195,
+ "published": 35,
  "filtered_out": {
   "too_old": 65,
-  "off_topic": 88,
+  "off_topic": 91,
   "opinion": 4
  },
  "source_issues": {},
  "topics": {
-  "Multifamily": 18,
-  "Housing": 12,
+  "Multifamily": 19,
+  "Housing": 13,
   "Supply": 7,
   "Rates": 5,
+  "Seattle": 4,
   "Capital Markets": 4,
   "Operations": 3,
-  "Seattle": 3,
   "Arizona": 2,
   "Rents": 1,
   "Policy": 1
@@ -39,17 +39,17 @@
   },
   {
    "why": "Seattle and Washington",
+   "title": "King County Council Advances Jackson Street Housing Deal, with Guardrails",
+   "source": "The Urbanist",
+   "date": "2026-12-17",
+   "link": "https://www.theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails/"
+  },
+  {
+   "why": "Seattle and Washington",
    "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
    "source": "The Urbanist",
    "date": "2026-12-11",
    "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/"
-  },
-  {
-   "why": "Seattle and Washington",
-   "title": "Housing Accelerator Debate Heats Up at the Seattle City Council",
-   "source": "The Urbanist",
-   "date": "2026-12-04",
-   "link": "https://www.theurbanist.org/housing-accelerator-debate-heats-up-at-the-seattle-city-council/"
   },
   {
    "why": "Rents and renewals",

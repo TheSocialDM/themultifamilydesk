@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:12:16.842231+00:00",
+ "updated": "2026-12-17T18:11:30.600432+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -9,6 +9,28 @@
   "Seattle"
  ],
  "items": [
+  {
+   "title": "King County Council Advances Jackson Street Housing Deal, with Guardrails",
+   "link": "https://www.theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails/",
+   "source": "The Urbanist",
+   "date": "2026-12-17",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing",
+    "Seattle"
+   ],
+   "topics": [
+    "Multifamily",
+    "Housing"
+   ],
+   "geo": [
+    "Seattle"
+   ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
   {
    "title": "Student Housing Market Report, December 2026",
    "link": "https://www.yardimatrix.com/blog/student-housing-market-report/",
