@@ -1,24 +1,23 @@
 {
- "from": "2026-12-10T13:16+00:00",
- "to": "2026-12-17T13:16+00:00",
+ "from": "2026-12-10T14:15+00:00",
+ "to": "2026-12-17T14:15+00:00",
  "refreshes": 183,
- "collected": 192,
- "published": 33,
+ "collected": 196,
+ "published": 35,
  "filtered_out": {
-  "too_old": 64,
-  "off_topic": 91,
-  "opinion": 3,
-  "duplicate": 1
+  "too_old": 65,
+  "off_topic": 92,
+  "opinion": 4
  },
  "source_issues": {},
  "topics": {
-  "Multifamily": 18,
-  "Housing": 11,
+  "Multifamily": 19,
+  "Housing": 12,
   "Supply": 7,
   "Capital Markets": 5,
   "Rates": 5,
+  "Operations": 3,
   "Seattle": 3,
-  "Operations": 2,
   "Arizona": 2,
   "Rents": 1,
   "Policy": 1
@@ -58,6 +57,13 @@
    "source": "Yardi Matrix",
    "date": "2026-12-02",
    "link": "https://www.yardimatrix.com/blog/seattle-multifamily-market-report/"
+  },
+  {
+   "why": "Occupancy and concessions",
+   "title": "Student Housing Market Report – December 2026",
+   "source": "Yardi Matrix",
+   "date": "2026-12-17",
+   "link": "https://www.yardimatrix.com/blog/student-housing-market-report/"
   },
   {
    "why": "Occupancy and concessions",
