@@ -1,19 +1,19 @@
 {
- "from": "2026-12-10T20:09+00:00",
- "to": "2026-12-17T20:09+00:00",
+ "from": "2026-12-10T21:08+00:00",
+ "to": "2026-12-17T21:08+00:00",
  "refreshes": 185,
- "collected": 195,
- "published": 35,
+ "collected": 189,
+ "published": 33,
  "filtered_out": {
-  "too_old": 65,
-  "off_topic": 91,
+  "too_old": 64,
+  "off_topic": 88,
   "opinion": 4
  },
  "source_issues": {},
  "topics": {
-  "Multifamily": 19,
-  "Housing": 13,
-  "Supply": 7,
+  "Multifamily": 18,
+  "Housing": 12,
+  "Supply": 6,
   "Rates": 5,
   "Seattle": 4,
   "Capital Markets": 4,
