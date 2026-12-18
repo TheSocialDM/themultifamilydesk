@@ -3,8 +3,8 @@ Dec 11 to Dec 18, 2026 · 187 refreshes
 
 **Collected:** 190 unique stories  
 **Passed and published:** 33  
-- Filtered: 90 off topic for apartment owners
-- Filtered: 63 too old
+- Filtered: 91 off topic for apartment owners
+- Filtered: 62 too old
 - Filtered: 4 opinion or column
 
 **Source problems:** none
