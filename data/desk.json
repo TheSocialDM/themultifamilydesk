@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:51:08.102321+00:00",
+ "updated": "2026-12-18T16:50:42.291185+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -28,6 +28,27 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Multifamily starts ticked up YOY in November",
+   "link": "https://www.multifamilydive.com/news/multifamily-starts-up-yoy-november-hud/886316/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-18",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets",
+    "Housing"
+   ],
+   "topics": [
+    "Multifamily",
+    "Rates",
+    "Supply"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
@@ -67,6 +88,23 @@
    "topics": [
     "Operations",
     "Housing"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "National Multifamily Market Report, November 2026",
+   "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-18",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
    ],
    "geo": [],
    "note": null,
