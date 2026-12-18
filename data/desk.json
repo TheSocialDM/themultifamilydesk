@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:05:39.910000+00:00",
+ "updated": "2026-12-18T01:04:52.366064+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -178,24 +178,6 @@
    "also": []
   },
   {
-   "title": "Single-staircase provisions in ROAD to Housing Act remain intact, for now",
-   "link": "https://www.multifamilydive.com/news/single-staircase-provisions-in-road-to-housing-act-remain-intact-for-now/885950/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-14",
-   "access": "Free",
-   "filters": [
-    "Housing"
-   ],
-   "topics": [
-    "Supply",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -212,6 +194,24 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Single-staircase provisions in ROAD to Housing Act remain intact, for now",
+   "link": "https://www.multifamilydive.com/news/single-staircase-provisions-in-road-to-housing-act-remain-intact-for-now/885950/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-14",
+   "access": "Free",
+   "filters": [
+    "Housing"
+   ],
+   "topics": [
+    "Supply",
+    "Housing"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
