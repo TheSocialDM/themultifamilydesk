@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:47:14.576784+00:00",
+ "updated": "2026-12-18T20:46:38.885410+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -148,6 +148,25 @@
    "also": []
   },
   {
+   "title": "Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite",
+   "link": "https://www.bisnow.com/news/national/capital-markets/brookfield-reit-cuts-property-values-amid-interest-rate-hikes",
+   "source": "Bisnow",
+   "date": "2026-12-18",
+   "access": "Free",
+   "filters": [
+    "REITs",
+    "Capital Markets"
+   ],
+   "topics": [
+    "REITs",
+    "Rates"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
    "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
    "source": "The Urbanist",
@@ -230,24 +249,6 @@
    ],
    "topics": [
     "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Single-staircase provisions in ROAD to Housing Act remain intact, for now",
-   "link": "https://www.multifamilydive.com/news/single-staircase-provisions-in-road-to-housing-act-remain-intact-for-now/885950/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-14",
-   "access": "Free",
-   "filters": [
-    "Housing"
-   ],
-   "topics": [
-    "Supply",
-    "Housing"
    ],
    "geo": [],
    "note": null,
