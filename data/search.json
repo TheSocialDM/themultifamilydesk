@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:50:50+00:00",
+ "updated": "2026-12-18T17:41:43+00:00",
  "items": [
   {
    "title": "Google Business Profiles Reviews API v1 Alpha",
@@ -16,6 +16,13 @@
    "why": "Your Google Business Profile is still the front door. Keep hours, specials, photos and replies current."
   },
   {
+   "title": "Gemini Helium Now On Google AI Mode For Subscribers",
+   "link": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
+   "source": "Search Engine Roundtable",
+   "date": "2026-12-18",
+   "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
+  },
+  {
    "title": "Google AI Mode Tests Time Stamping Queries",
    "link": "https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html",
    "source": "Search Engine Roundtable",
@@ -28,13 +35,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-18",
    "why": "ChatGPT now answers local questions. Communities with clear, consistent details across the web are easier for it to name."
-  },
-  {
-   "title": "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
-   "link": "https://www.seroundtable.com/google-ai-search-schools-42785.html",
-   "source": "Search Engine Roundtable",
-   "date": "2026-12-17",
-   "why": "Worth a look for anyone responsible for how renters find a community."
   },
   {
    "title": "Generative AI performance data and platform properties in the Search Console API",
