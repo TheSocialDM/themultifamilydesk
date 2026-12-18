@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T21:55:24+00:00",
+ "checked": "2026-12-18T22:44:35+00:00",
  "series": [
   {
    "id": "DGS10",
@@ -28,7 +28,8 @@
     4.98
    ],
    "streak_above5": 0,
-   "streak_since": null
+   "streak_since": null,
+   "held": "fetch failed: HTTP Error 403: Forbidden"
   },
   {
    "id": "SOFR",
@@ -55,7 +56,8 @@
     4.2,
     4.18,
     4.17
-   ]
+   ],
+   "held": "fetch failed: HTTP Error 403: Forbidden"
   },
   {
    "id": "MORTGAGE30US",
@@ -82,7 +84,8 @@
     7.21,
     7.23,
     7.15
-   ]
+   ],
+   "held": "fetch failed: HTTP Error 403: Forbidden"
   },
   {
    "id": "RRVRUSQ156N",
@@ -103,7 +106,8 @@
     7.3,
     7.3,
     7.6
-   ]
+   ],
+   "held": "fetch failed: HTTP Error 403: Forbidden"
   },
   {
    "id": "CUSR0000SEHA",
@@ -113,34 +117,21 @@
    "source": "FRED, St. Louis Fed",
    "value": 0.2,
    "display": "+0.2%",
-   "change_text": "month over month"
+   "change_text": "month over month",
+   "held": "fetch failed: HTTP Error 403: Forbidden"
   }
  ],
- "problems": [],
+ "problems": [
+  "DGS10: fetch failed: HTTP Error 403: Forbidden",
+  "SOFR: fetch failed: HTTP Error 403: Forbidden",
+  "MORTGAGE30US: fetch failed: HTTP Error 403: Forbidden",
+  "RRVRUSQ156N: fetch failed: HTTP Error 403: Forbidden",
+  "CUSR0000SEHA: fetch failed: HTTP Error 403: Forbidden"
+ ],
  "read": [
-  {
-   "label": "Debt costs",
-   "text": "The 10 year Treasury was little changed at 4.98%. Permanent loan rates are priced as a spread over this benchmark, and cap rates tend to follow it over time."
-  },
   {
    "label": "Valuations",
    "text": "Apartment cap rates have sat close to the 10 year Treasury for 17 straight quarters, the longest run in IPA data back to 1990 (IPA, Q3 2026). With little spread left, values depend more on rent and income growth than on falling rates."
-  },
-  {
-   "label": "Floating rate loans",
-   "text": "SOFR was little changed at 4.17%, so the base rate on floating rate loans held roughly flat."
-  },
-  {
-   "label": "Renter demand",
-   "text": "The 30 year mortgage rate eased 8 basis points to 7.15%. Rates at this level keep homeownership costly for many renters, which tends to support renewals."
-  },
-  {
-   "label": "Vacancy",
-   "text": "The national rental vacancy rate (Census, all rental housing) rose 0.3 points to 7.6% in Q3. Higher vacancy gives renters more leverage, and concessions are typically most common at properties still leasing up."
-  },
-  {
-   "label": "Rent inflation",
-   "text": "Rent of primary residence rose 0.2% in November. This measure includes existing leases, so it trails changes in asking rents by several months."
   },
   {
    "label": "Phoenix and Seattle",
@@ -148,26 +139,10 @@
   },
   {
    "label": "What to watch",
-   "text": "Whether the 10 year stays below 5%, the next weekly mortgage rate on Thursday, and the next CPI rent reading."
+   "text": "The next weekly mortgage rate on Thursday, and the next CPI rent reading."
   }
  ],
  "read_marketing": [
-  {
-   "label": "Owner budgets",
-   "text": "With the 10 year Treasury at 4.98%, owners are paying more for debt, so marketing budgets get a harder look. The plans that hold up show which leases each dollar produced."
-  },
-  {
-   "label": "Renter demand",
-   "text": "At 7.15%, the 30 year mortgage keeps buying out of reach for many renters. Renewals and referrals carry more weight, so the resident experience is part of the marketing plan."
-  },
-  {
-   "label": "Leasing competition",
-   "text": "National rental vacancy is 7.6%, so renters have options and compare more communities before they tour. The communities that show up first in Google, Maps and AI answers get the first look."
-  },
-  {
-   "label": "Pricing power",
-   "text": "Rent of primary residence rose 0.2% in November, a modest pace. When pricing power is limited, reputation, reviews and presentation carry more of the leasing load."
-  },
   {
    "label": "What to watch",
    "text": "How AI assistants answer apartment questions in your market. Being seen is not the same as being chosen, and that gap can cost tours."
