@@ -1,9 +1,9 @@
 {
- "from": "2026-12-12T15:28+00:00",
- "to": "2026-12-19T15:28+00:00",
+ "from": "2026-12-12T16:27+00:00",
+ "to": "2026-12-19T16:27+00:00",
  "refreshes": 190,
- "collected": 193,
- "published": 36,
+ "collected": 192,
+ "published": 35,
  "filtered_out": {
   "too_old": 61,
   "off_topic": 92,
@@ -13,10 +13,10 @@
  "source_issues": {},
  "topics": {
   "Multifamily": 21,
-  "Housing": 13,
+  "Housing": 12,
   "Supply": 7,
   "Rates": 7,
-  "Seattle": 6,
+  "Seattle": 5,
   "Capital Markets": 4,
   "Operations": 3,
   "Arizona": 2,
