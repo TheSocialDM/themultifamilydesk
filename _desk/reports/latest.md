@@ -1,9 +1,9 @@
 # Market Desk weekly, internal
 Dec 12 to Dec 19, 2026 · 191 refreshes
 
-**Collected:** 192 unique stories  
+**Collected:** 193 unique stories  
 **Passed and published:** 35  
-- Filtered: 92 off topic for apartment owners
+- Filtered: 93 off topic for apartment owners
 - Filtered: 61 too old
 - Filtered: 3 opinion or column
 - Filtered: 1 duplicate
