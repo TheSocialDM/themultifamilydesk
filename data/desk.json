@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:43:46.148312+00:00",
+ "updated": "2026-12-19T00:42:46.398102+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -14,6 +14,29 @@
    "link": "https://www.multifamilydive.com/news/3-multifamily-projects-start-in-seattle-chicago-tennessee/876985/",
    "source": "Multifamily Dive",
    "date": "2026-12-17",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing",
+    "Seattle"
+   ],
+   "topics": [
+    "Multifamily",
+    "Supply",
+    "Housing"
+   ],
+   "geo": [
+    "Seattle"
+   ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Seattle Council Advances 'Housing Accelerator' Temporary Fee Break for Builders",
+   "link": "https://www.theurbanist.org/seattle-council-advances-housing-accelerator-temporary-fee-break-for-builders/",
+   "source": "The Urbanist",
+   "date": "2026-12-18",
    "access": "Free",
    "filters": [
     "Multifamily",

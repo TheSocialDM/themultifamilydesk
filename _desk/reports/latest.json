@@ -1,9 +1,9 @@
 {
- "from": "2026-12-11T23:43+00:00",
- "to": "2026-12-18T23:43+00:00",
+ "from": "2026-12-12T00:42+00:00",
+ "to": "2026-12-19T00:42+00:00",
  "refreshes": 188,
- "collected": 192,
- "published": 35,
+ "collected": 193,
+ "published": 36,
  "filtered_out": {
   "too_old": 61,
   "off_topic": 92,
@@ -12,11 +12,11 @@
  },
  "source_issues": {},
  "topics": {
-  "Multifamily": 20,
-  "Housing": 12,
+  "Multifamily": 21,
+  "Housing": 13,
+  "Supply": 7,
   "Rates": 7,
-  "Supply": 6,
-  "Seattle": 5,
+  "Seattle": 6,
   "Capital Markets": 4,
   "Operations": 3,
   "Arizona": 2,
@@ -40,17 +40,17 @@
   },
   {
    "why": "Seattle and Washington",
+   "title": "Seattle Council Advances 'Housing Accelerator' Temporary Fee Break for Builders",
+   "source": "The Urbanist",
+   "date": "2026-12-18",
+   "link": "https://www.theurbanist.org/seattle-council-advances-housing-accelerator-temporary-fee-break-for-builders/"
+  },
+  {
+   "why": "Seattle and Washington",
    "title": "King County Council Advances Jackson Street Housing Deal, with Guardrails",
    "source": "The Urbanist",
    "date": "2026-12-17",
    "link": "https://www.theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails/"
-  },
-  {
-   "why": "Seattle and Washington",
-   "title": "3 multifamily projects start in Seattle, Chicago, Tennessee",
-   "source": "Multifamily Dive",
-   "date": "2026-12-17",
-   "link": "https://www.multifamilydive.com/news/3-multifamily-projects-start-in-seattle-chicago-tennessee/876985/"
   },
   {
    "why": "Rents and renewals",

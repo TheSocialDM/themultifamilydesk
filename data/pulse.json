@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T23:43:47+00:00",
+ "checked": "2026-12-19T00:42:47+00:00",
  "series": [
   {
    "id": "DGS10",
@@ -28,7 +28,8 @@
     4.98
    ],
    "streak_above5": 0,
-   "streak_since": null
+   "streak_since": null,
+   "held": "fetch failed: HTTP Error 403: Forbidden"
   },
   {
    "id": "SOFR",
@@ -121,16 +122,13 @@
   }
  ],
  "problems": [
+  "DGS10: fetch failed: HTTP Error 403: Forbidden",
   "SOFR: fetch failed: HTTP Error 403: Forbidden",
   "MORTGAGE30US: fetch failed: HTTP Error 403: Forbidden",
   "RRVRUSQ156N: fetch failed: HTTP Error 403: Forbidden",
   "CUSR0000SEHA: fetch failed: HTTP Error 403: Forbidden"
  ],
  "read": [
-  {
-   "label": "Debt costs",
-   "text": "The 10 year Treasury was little changed at 4.98%. Permanent loan rates are priced as a spread over this benchmark, and cap rates tend to follow it over time."
-  },
   {
    "label": "Valuations",
    "text": "Apartment cap rates have sat close to the 10 year Treasury for 17 straight quarters, the longest run in IPA data back to 1990 (IPA, Q3 2026). With little spread left, values depend more on rent and income growth than on falling rates."
@@ -141,14 +139,10 @@
   },
   {
    "label": "What to watch",
-   "text": "Whether the 10 year stays below 5%, the next weekly mortgage rate on Thursday, and the next CPI rent reading."
+   "text": "The next weekly mortgage rate on Thursday, and the next CPI rent reading."
   }
  ],
  "read_marketing": [
-  {
-   "label": "Owner budgets",
-   "text": "With the 10 year Treasury at 4.98%, owners are paying more for debt, so marketing budgets get a harder look. The plans that hold up show which leases each dollar produced."
-  },
   {
    "label": "What to watch",
    "text": "How AI assistants answer apartment questions in your market. Being seen is not the same as being chosen, and that gap can cost tours."
