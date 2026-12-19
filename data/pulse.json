@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T03:39:52+00:00",
+ "checked": "2026-12-19T04:39:05+00:00",
  "series": [
   {
    "id": "DGS10",
@@ -56,7 +56,8 @@
     4.2,
     4.18,
     4.17
-   ]
+   ],
+   "held": "fetch failed: HTTP Error 403: Forbidden"
   },
   {
    "id": "MORTGAGE30US",
@@ -122,6 +123,7 @@
  ],
  "problems": [
   "DGS10: fetch failed: HTTP Error 403: Forbidden",
+  "SOFR: fetch failed: HTTP Error 403: Forbidden",
   "MORTGAGE30US: fetch failed: HTTP Error 403: Forbidden",
   "RRVRUSQ156N: fetch failed: HTTP Error 403: Forbidden",
   "CUSR0000SEHA: fetch failed: HTTP Error 403: Forbidden"
@@ -130,10 +132,6 @@
   {
    "label": "Valuations",
    "text": "Apartment cap rates have sat close to the 10 year Treasury for 17 straight quarters, the longest run in IPA data back to 1990 (IPA, Q3 2026). With little spread left, values depend more on rent and income growth than on falling rates."
-  },
-  {
-   "label": "Floating rate loans",
-   "text": "SOFR was little changed at 4.17%, so the base rate on floating rate loans held roughly flat."
   },
   {
    "label": "Phoenix and Seattle",
