@@ -1,7 +1,7 @@
 {
- "from": "2026-12-13T13:08+00:00",
- "to": "2026-12-20T13:08+00:00",
- "refreshes": 194,
+ "from": "2026-12-13T14:07+00:00",
+ "to": "2026-12-20T14:07+00:00",
+ "refreshes": 193,
  "collected": 193,
  "published": 35,
  "filtered_out": {
@@ -10,7 +10,11 @@
   "opinion": 3,
   "duplicate": 1
  },
- "source_issues": {},
+ "source_issues": {
+  "Yardi Matrix": {
+   "error 403": 1
+  }
+ },
  "topics": {
   "Multifamily": 21,
   "Housing": 12,
