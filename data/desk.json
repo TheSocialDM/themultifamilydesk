@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:53:40.041489+00:00",
+ "updated": "2026-12-20T02:18:31.937441+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -207,23 +207,6 @@
    "also": []
   },
   {
-   "title": "Stockdale Capital sees rent-growth opportunity with Dallas buy",
-   "link": "https://www.multifamilydive.com/news/stockdale-capital-dallas-apartment-rents/886060/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-16",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -240,6 +223,23 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Stockdale Capital sees rent-growth opportunity with Dallas buy",
+   "link": "https://www.multifamilydive.com/news/stockdale-capital-dallas-apartment-rents/886060/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-16",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
