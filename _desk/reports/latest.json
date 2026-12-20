@@ -1,18 +1,18 @@
 {
- "from": "2026-12-13T23:29+00:00",
- "to": "2026-12-20T23:29+00:00",
+ "from": "2026-12-13T23:57+00:00",
+ "to": "2026-12-20T23:57+00:00",
  "refreshes": 196,
- "collected": 194,
+ "collected": 193,
  "published": 35,
  "filtered_out": {
   "too_old": 61,
-  "off_topic": 93,
+  "off_topic": 92,
   "opinion": 4,
   "duplicate": 1
  },
  "source_issues": {
   "Yardi Matrix": {
-   "error 403": 13
+   "error 403": 14
   }
  },
  "topics": {
