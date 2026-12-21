@@ -1,18 +1,18 @@
 {
- "from": "2026-12-14T02:54+00:00",
- "to": "2026-12-21T02:54+00:00",
+ "from": "2026-12-14T03:53+00:00",
+ "to": "2026-12-21T03:53+00:00",
  "refreshes": 196,
- "collected": 195,
- "published": 35,
+ "collected": 193,
+ "published": 34,
  "filtered_out": {
   "too_old": 61,
-  "off_topic": 94,
+  "off_topic": 93,
   "opinion": 4,
   "duplicate": 1
  },
  "source_issues": {
   "Yardi Matrix": {
-   "error 403": 17
+   "error 403": 18
   }
  },
  "topics": {
@@ -21,8 +21,8 @@
   "Supply": 7,
   "Rates": 7,
   "Seattle": 5,
-  "Capital Markets": 4,
   "Operations": 3,
+  "Capital Markets": 3,
   "Arizona": 2,
   "Rents": 1,
   "REITs": 1
