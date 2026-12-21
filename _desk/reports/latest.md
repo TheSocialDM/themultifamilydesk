@@ -1,15 +1,15 @@
 # Market Desk weekly, internal
 Dec 14 to Dec 21, 2026 · 196 refreshes
 
-**Collected:** 193 unique stories  
+**Collected:** 195 unique stories  
 **Passed and published:** 35  
-- Filtered: 92 off topic for apartment owners
+- Filtered: 94 off topic for apartment owners
 - Filtered: 61 too old
 - Filtered: 4 opinion or column
 - Filtered: 1 duplicate
 
 **Source problems:**
-- Yardi Matrix: error 403 in 15 of 196 refreshes
+- Yardi Matrix: error 403 in 16 of 196 refreshes
 
 **Topics this week:** Multifamily 21, Housing 12, Supply 7, Rates 7, Seattle 5, Capital Markets 4, Operations 3, Arizona 2
 
