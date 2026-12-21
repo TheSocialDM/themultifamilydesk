@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:51:03.312779+00:00",
+ "updated": "2026-12-21T07:50:09.757490+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -56,27 +56,6 @@
    "also": []
   },
   {
-   "title": "Multifamily starts ticked up YOY in November",
-   "link": "https://www.multifamilydive.com/news/multifamily-starts-up-yoy-november-hud/886316/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-18",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets",
-    "Housing"
-   ],
-   "topics": [
-    "Multifamily",
-    "Rates",
-    "Supply"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "King County Council Advances Jackson Street Housing Deal, with Guardrails",
    "link": "https://www.theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails/",
    "source": "The Urbanist",
@@ -94,6 +73,27 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Multifamily starts ticked up YOY in November",
+   "link": "https://www.multifamilydive.com/news/multifamily-starts-up-yoy-november-hud/886316/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-18",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets",
+    "Housing"
+   ],
+   "topics": [
+    "Multifamily",
+    "Rates",
+    "Supply"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
