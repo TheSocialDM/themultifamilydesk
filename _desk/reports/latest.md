@@ -9,7 +9,7 @@ Dec 14 to Dec 21, 2026 · 196 refreshes
 - Filtered: 1 duplicate
 
 **Source problems:**
-- Yardi Matrix: error 403 in 27 of 196 refreshes
+- Yardi Matrix: error 403 in 28 of 196 refreshes
 
 **Topics this week:** Multifamily 20, Housing 11, Rates 7, Supply 5, Seattle 5, Operations 3, Capital Markets 3, Arizona 2
 
