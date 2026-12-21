@@ -1,12 +1,12 @@
 {
- "from": "2026-12-14T20:38+00:00",
- "to": "2026-12-21T20:38+00:00",
+ "from": "2026-12-14T21:36+00:00",
+ "to": "2026-12-21T21:36+00:00",
  "refreshes": 197,
  "collected": 192,
  "published": 28,
  "filtered_out": {
-  "too_old": 61,
-  "off_topic": 98,
+  "too_old": 62,
+  "off_topic": 97,
   "opinion": 4,
   "duplicate": 1
  },
