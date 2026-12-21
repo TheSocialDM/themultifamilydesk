@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:41:54+00:00",
+ "updated": "2026-12-21T17:40:57+00:00",
  "items": [
   {
    "title": "Google Business Profiles: Age-Restricted Businesses Require Storefronts",
@@ -37,11 +37,11 @@
    "why": "Worth a look for anyone responsible for how renters find a community."
   },
   {
-   "title": "Gemini Helium Now On Google AI Mode For Subscribers",
-   "link": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
-   "source": "Search Engine Roundtable",
-   "date": "2026-12-18",
-   "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
+   "title": "Generative AI performance data and platform properties in the Search Console API",
+   "link": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+   "source": "Google Search Central",
+   "date": "2026-12-09",
+   "why": "Check your own Search Console numbers before reacting. A reporting issue can make a normal week look bad."
   }
  ],
  "health": [
