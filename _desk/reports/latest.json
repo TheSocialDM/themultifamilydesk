@@ -1,22 +1,22 @@
 {
- "from": "2026-12-14T15:05+00:00",
- "to": "2026-12-21T15:05+00:00",
+ "from": "2026-12-14T15:42+00:00",
+ "to": "2026-12-21T15:42+00:00",
  "refreshes": 197,
- "collected": 191,
- "published": 32,
+ "collected": 186,
+ "published": 31,
  "filtered_out": {
-  "too_old": 61,
-  "off_topic": 93,
+  "too_old": 60,
+  "off_topic": 90,
   "opinion": 4,
   "duplicate": 1
  },
  "source_issues": {
   "Yardi Matrix": {
-   "error 403": 31
+   "error 403": 32
   }
  },
  "topics": {
-  "Multifamily": 20,
+  "Multifamily": 19,
   "Housing": 11,
   "Rates": 7,
   "Supply": 5,

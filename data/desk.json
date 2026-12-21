@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:05:00.073326+00:00",
+ "updated": "2026-12-21T15:42:33.500552+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -99,6 +99,23 @@
    "also": []
   },
   {
+   "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
+   "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
+   "source": "The Urbanist",
+   "date": "2026-12-11",
+   "access": "Free",
+   "filters": [
+    "Seattle"
+   ],
+   "topics": [],
+   "geo": [
+    "Seattle"
+   ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite",
    "link": "https://www.bisnow.com/news/national/capital-markets/brookfield-reit-cuts-property-values-amid-interest-rate-hikes",
    "source": "Bisnow",
@@ -113,23 +130,6 @@
     "Rates"
    ],
    "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
-   "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
-   "source": "The Urbanist",
-   "date": "2026-12-11",
-   "access": "Free",
-   "filters": [
-    "Seattle"
-   ],
-   "topics": [],
-   "geo": [
-    "Seattle"
-   ],
    "note": null,
    "note_status": null,
    "also": []
