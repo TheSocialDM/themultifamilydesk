@@ -1,25 +1,25 @@
 {
- "from": "2026-12-14T10:47+00:00",
- "to": "2026-12-21T10:47+00:00",
+ "from": "2026-12-14T11:46+00:00",
+ "to": "2026-12-21T11:46+00:00",
  "refreshes": 196,
- "collected": 194,
- "published": 34,
+ "collected": 191,
+ "published": 32,
  "filtered_out": {
   "too_old": 61,
-  "off_topic": 94,
+  "off_topic": 93,
   "opinion": 4,
   "duplicate": 1
  },
  "source_issues": {
   "Yardi Matrix": {
-   "error 403": 26
+   "error 403": 27
   }
  },
  "topics": {
-  "Multifamily": 21,
-  "Housing": 12,
-  "Supply": 7,
+  "Multifamily": 20,
+  "Housing": 11,
   "Rates": 7,
+  "Supply": 5,
   "Seattle": 5,
   "Operations": 3,
   "Capital Markets": 3,
