@@ -1,5 +1,5 @@
 # Market Desk weekly, internal
-Dec 15 to Dec 22, 2026 · 199 refreshes
+Dec 15 to Dec 22, 2026 · 198 refreshes
 
 **Collected:** 190 unique stories  
 **Passed and published:** 28  
@@ -9,7 +9,7 @@ Dec 15 to Dec 22, 2026 · 199 refreshes
 - Filtered: 1 duplicate
 
 **Source problems:**
-- Yardi Matrix: error 403 in 32 of 199 refreshes
+- Yardi Matrix: error 403 in 32 of 198 refreshes
 
 **Topics this week:** Multifamily 16, Housing 11, Rates 6, Supply 5, Seattle 5, Operations 3, Capital Markets 3, Arizona 2
 
