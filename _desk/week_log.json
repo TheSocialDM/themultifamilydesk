@@ -1,26 +1,6 @@
 {
 "runs": [
 {
-"time": "2026-12-14T14:24:22.232703+00:00",
-"collected": 129,
-"published": 15,
-"fates": {
-"off_topic": 56,
-"kept": 15,
-"too_old": 53,
-"duplicate": 3,
-"opinion": 2
-},
-"health": {
-"Multifamily Dive": "healthy",
-"Bisnow": "healthy",
-"Bisnow Phoenix": "healthy",
-"Yardi Matrix": "healthy",
-"Nareit": "healthy",
-"The Urbanist": "healthy"
-}
-},
-{
 "time": "2026-12-14T15:23:12.666606+00:00",
 "collected": 129,
 "published": 15,
@@ -4462,6 +4442,26 @@
 "Nareit": "healthy",
 "The Urbanist": "healthy"
 }
+},
+{
+"time": "2026-12-22T15:20:20.344891+00:00",
+"collected": 128,
+"published": 15,
+"fates": {
+"off_topic": 62,
+"duplicate": 1,
+"kept": 15,
+"too_old": 47,
+"opinion": 3
+},
+"health": {
+"Multifamily Dive": "healthy",
+"Bisnow": "healthy",
+"Bisnow Phoenix": "healthy",
+"Yardi Matrix": "healthy",
+"Nareit": "healthy",
+"The Urbanist": "healthy"
+}
 }
 ],
 "stories": {
@@ -4469,14 +4469,14 @@
 "title": "Developers In Talks With TSMC Suppliers For $7B Halo Vista Mixed-Use Project",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/student-housing/phoenix-student-housing-faces-competition-multifamily-oversupply": {
 "title": "Phoenix Apartment Concessions Are Luring Students Away From Campus Housing",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily",
@@ -4498,77 +4498,77 @@
 "title": "Logistics Company Buys Land For 1.2M SF Phoenix Industrial Park",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/data-center/glendale-arizona-recommends-rezoning-for-controversial-data-center-project": {
 "title": "Maricopa County Data Center Project Moves Toward Approval Despite Pushback",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/mixed-use/mesa-city-council-greenlights-3b-mixed-use-project": {
 "title": "Mesa City Council Greenlights $3B Mixed-Use Project",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/data-center-community-relations/arizona-ag-calls-for-data-center-pause-as-backlash-in-phoenix-persists": {
 "title": "Arizona AG Calls For Data Center Pause As Backlash In Phoenix Persists",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/mixed-use/glendale-approved-to-build-sports-and-events-complex-near-cardinals-stadium": {
 "title": "Glendale Approves Rezoning For Sports And Events Complex Near Cardinals' Stadium",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/data-center-community-relations/pinal-county-rejects-controversial-data-center-project": {
 "title": "Pinal County Rejects Controversial Data Center Project",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/office/86m-sale-marks-phoenix-largest-single-building-office-deal-2026": {
 "title": "$86M Sale Marks Phoenix's Largest Single-Building Office Deal Of 2026",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/data-center/phoenix-data-center-projects-face-delays-as-public-backlash-regulations-mount": {
 "title": "Phoenix Data Center Projects Face Delays As Public Backlash, Regulations Mount",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/industrial/halo-vista-developers-in-phoenix-reveal-industrial-plans-to-attract-tsmc-suppliers": {
 "title": "Halo Vista Developers In Phoenix Reveal Plans To Attract TSMC Suppliers",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/office/charles-schwab-files-11-7m-permit-for-scottsdale-office-renovations": {
 "title": "Charles Schwab To Invest $11.7M In Scottsdale Office Renovations",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/finance/lument-closes-on-73m-bridge-loan-for-acquisition-of-phoenix-btr-community-135585": {
 "title": "Developer Lands $73M Bridge Loan For Phoenix Build-To-Rent Community",
 "source": "Bisnow Phoenix",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/office/phoenix-office-market-thrives-vacancy-continues-decline-135517": {
@@ -4589,112 +4589,112 @@
 "title": "LaSalle’s Allan Swaringen Positive on Core Real Estate Amid Continued Higher Rates",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/self-storage-reits-stabilizing-fundamentals-and-strong-total-returns": {
 "title": "Self-Storage REITs: Stabilizing Fundamentals and Strong Total Returns",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/ftse-epra-nareit-global-real-estate-index-series-turns-25-sets-world-class-benchmark": {
 "title": "FTSE EPRA Nareit Global Real Estate Index Series Turns 25, Sets World Class Benchmark",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/podcasts/self-storage-reits-see-housing-challenges-driving-demand-space-green-street": {
 "title": "Self-Storage REITs See Housing Challenges Driving Demand for Space: Green Street",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/names-to-note-october-2026": {
 "title": "Names to Note: October 2026",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/fifth-dimension-reits-should-automate-audited-processes-and-demand-more-than-chatbots-from-vendors": {
 "title": "Fifth Dimension: REITs Should Automate Audited Processes and Demand More Than Chatbots from Vendors",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/video/deloittes-2027-commercial-real-estate-outlook-highlights-increased-strategic-discipline": {
 "title": "Deloitte’s 2027 Commercial Real Estate Outlook Highlights Increased Strategic Discipline",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/podcasts/jlls-jacob-rowden-sees-new-expansionary-phase-us-office-leasing": {
 "title": "JLL’s Jacob Rowden Sees New Expansionary Phase for U.S. Office Leasing",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/sonida-senior-living-puts-its-operating-model-to-the-test-at-scale": {
 "title": "Sonida Senior Living Puts Its Operating Model to the Test at Scale",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/podcasts/jackson-lucas-executives-navigating-succession-reit-c-suite": {
 "title": "Jackson Lucas Executives on Navigating Succession in the REIT C-Suite",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/podcasts/hiffman-nationals-carrie-szarzynski-property-management-profit-center": {
 "title": "Hiffman National’s Carrie Szarzynski on Property Management as a Profit Center",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/video/ftse-nareit-us-real-estate-indexes-review-whats-next-webinar-recap-0": {
 "title": "FTSE Nareit U.S. Real Estate Indexes in Review & What’s Next: Webinar Recap",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/accountabilitys-sunny-misser-on-trends-reshaping-the-sustainability-landscape": {
 "title": "AccountAbility’s Sunny Misser on Trends Reshaping the Sustainability Landscape",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/podcasts/deloittes-brian-ruben-kevin-richards-key-elements-reit-board-effectiveness": {
 "title": "Deloitte’s Brian Ruben & Kevin Richards on Key Elements of REIT Board Effectiveness",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/boardwalk-reit-elevates-multifamily-affordability-into-a-strategic-growth-engine": {
 "title": "Boardwalk REIT Elevates Multifamily Affordability into a Strategic Growth Engine",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/cdt-continues-to-strengthen-affordable-housing-finance-model-across-cycles": {
 "title": "CDT Continues to Strengthen Affordable Housing Finance Model Across Cycles",
 "source": "Nareit",
 "first": "2026-11-14T21:13:04.492102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/podcasts/timberland-reits-offer-attractive-defensive-offensive-blend-da-davidsons-kurt-yinger": {
@@ -4778,14 +4778,14 @@
 "title": "Shopping Center In Metro Phoenix Sells For $116.7M",
 "source": "Bisnow Phoenix",
 "first": "2026-11-16T22:03:17.145502+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing": {
 "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
 "source": "Bisnow Phoenix",
 "first": "2026-11-18T00:37:45.707542+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Housing",
@@ -4805,77 +4805,77 @@
 "title": "Barbie Gets Her Own Hotel In Mattel's Planned Glendale Theme Park",
 "source": "Bisnow Phoenix",
 "first": "2026-11-18T00:37:45.707542+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/podcasts/institutional-real-estate-investors-continue-deploy-capital-reits": {
 "title": "Institutional Real Estate Investors Continue to Deploy Capital into REITs",
 "source": "Nareit",
 "first": "2026-11-19T16:00:04.083937+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/podcasts/measurabl-bxp-see-sustainability-driving-asset-managements-bottom-line": {
 "title": "Measurabl, BXP See Sustainability Driving Asset Management’s Bottom Line",
 "source": "Nareit",
 "first": "2026-11-24T15:05:16.009971+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/video/ah-realty-nears-completion-streamlined-operating-platform": {
 "title": "AH Realty Nears Completion of Streamlined Operating Platform",
 "source": "Nareit",
 "first": "2026-11-24T19:01:26.809694+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/video/ferguson-partners-mike-cordingley-essential-skills-reit-ceo-success": {
 "title": "Ferguson Partners’ Mike Cordingley on Essential Skills for REIT CEO Success",
 "source": "Nareit",
 "first": "2026-11-24T19:01:26.809694+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/video/evercores-steve-sakwa-says-job-growth-strength-economy-key-reits": {
 "title": "Evercore’s Steve Sakwa Says Job Growth, Strength of Economy Key for REITs",
 "source": "Nareit",
 "first": "2026-11-24T19:01:26.809694+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/video/digital-realty-sees-move-toward-larger-facilities-runway-continued-growth": {
 "title": "Digital Realty Sees Move Toward Larger Facilities, Runway for Continued Growth",
 "source": "Nareit",
 "first": "2026-11-24T19:01:26.809694+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/podcasts/israels-listed-real-estate-market-shows-resilience-room-grow": {
 "title": "Israel’s Listed Real Estate Market Shows Resilience, Room to Grow",
 "source": "Nareit",
 "first": "2026-11-26T01:32:04.275642+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/names-to-note-november-2026": {
 "title": "Names to Note: November 2026",
 "source": "Nareit",
 "first": "2026-12-01T20:18:22.917576+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/video/maa-sees-broad-based-recovery-across-sunbelt-markets": {
 "title": "MAA Sees Broad-Based Recovery Across Sunbelt Markets",
 "source": "Nareit",
 "first": "2026-12-02T19:55:42.837345+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/video/brixmor-ceo-says-reit-delivering-growth-less-capex-higher-retention": {
 "title": "Brixmor CEO Says REIT Delivering Growth with Less Capex, Higher Retention",
 "source": "Nareit",
 "first": "2026-12-02T19:55:42.837345+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://yardimatrix.com/blog/seattle-multifamily-market-report": {
@@ -4930,7 +4930,7 @@
 "title": "Tampa Multifamily Market Report – November 2026",
 "source": "Yardi Matrix",
 "first": "2026-12-03T15:36:51.039115+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://yardimatrix.com/blog/us-office-market-outlook": {
@@ -4944,21 +4944,21 @@
 "title": "Nareit Government Relations Experts Assess Congressional Outlook Post-Midterms",
 "source": "Nareit",
 "first": "2026-12-03T15:36:51.039115+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://reit.com/news/articles/telecommunications-reits-offer-steady-income-portfolio-diversification": {
 "title": "Telecommunications REITs Offer Steady Income, Portfolio Diversification",
 "source": "Nareit",
 "first": "2026-12-03T19:33:04.178406+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://yardimatrix.com/blog/washington-dc-multifamily-market-report": {
 "title": "Washington DC Multifamily Market Report – November 2026",
 "source": "Yardi Matrix",
 "first": "2026-12-04T14:45:53.153219+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily"
@@ -4974,14 +4974,14 @@
 "title": "Agree Realty Prioritizes Disciplined Growth, Balance Sheet Strength Amid Market Uncertainty",
 "source": "Nareit",
 "first": "2026-12-04T22:07:37.362700+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://bisnow.com/news/phoenix/healthcare/phoenix-ranked-among-top-medtech-hubs-as-life-sciences-sector-grows": {
 "title": "Phoenix Ranked Among Top Medtech Hubs As Life Sciences Sector Grows",
 "source": "Bisnow Phoenix",
 "first": "2026-12-05T02:03:51.761434+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/after-a-year-trial-run-wilson-retains-angela-brady-as-sdot-director": {
@@ -5016,7 +5016,7 @@
 "title": "U.S. Industrial Market Outlook – November 2026",
 "source": "Yardi Matrix",
 "first": "2026-12-07T11:08:40.978591+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://theurbanist.org/king-county-metro-poo-poos-concepts-for-snoqualmie-ski-shuttle": {
@@ -5030,7 +5030,7 @@
 "title": "Yardi Matrix: Multifamily Market Remains Undaunted After Nov. Rent Drop",
 "source": "Yardi Matrix",
 "first": "2026-12-08T10:46:09.600957+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily"
@@ -5062,14 +5062,14 @@
 "title": "Camden Property Trust Sees Sunbelt Market Boost from Drop in Excess Supply",
 "source": "Nareit",
 "first": "2026-12-08T22:34:45.286571+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/video/vivmark-residential-sees-strong-start-newly-combined-reit": {
 "title": "Vivmark Residential Sees Strong Start for Newly Combined REIT",
 "source": "Nareit",
 "first": "2026-12-08T22:34:45.286571+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://theurbanist.org/making-the-urbanist-an-ai-content-free-space": {
@@ -5134,7 +5134,7 @@
 "title": "Americold CEO Sees More Rational Cold Storage Environment as Excess Capacity Eases",
 "source": "Nareit",
 "first": "2026-12-09T18:16:00.664317+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/seattle-council-grants-orca-appeal-carve-out": {
@@ -5204,14 +5204,14 @@
 "title": "Ryman Hospitality Scales Up Luxury & Group Offerings, Weighs Opry’s Future",
 "source": "Nareit",
 "first": "2026-12-09T22:12:13.241208+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/articles/shielding-noi-how-modern-property-tax-management-improves-noi-drives-asset-protection": {
 "title": "Shielding NOI: How Modern Property Tax Management Improves NOI, Drives Asset Protection",
 "source": "Nareit",
 "first": "2026-12-09T22:12:13.241208+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "too_old"
 },
 "https://theurbanist.org/wilson-looks-for-next-chief-for-troubled-seattle-police-department": {
@@ -5272,7 +5272,7 @@
 "title": "Telecom REITs Poised for Upturn in Leasing Volume & Sentiment in 2027",
 "source": "Nareit",
 "first": "2026-12-10T17:53:24.571146+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/new-data-shows-denny-way-bus-lane-working-swimmingly": {
@@ -5321,14 +5321,14 @@
 "title": "Apple Hospitality CEO Points to Continued Acquisition Opportunity Ahead",
 "source": "Nareit",
 "first": "2026-12-10T21:49:41.971067+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/articles/how-spatial-intelligence-helps-property-teams-turn-exploration-into-better-decisions": {
 "title": "How Spatial Intelligence Helps Property Teams Turn Exploration into Better Decisions",
 "source": "Nareit",
 "first": "2026-12-10T21:49:41.971067+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/hotel/hotel-industry-surprise-rebound-sets-up-test-in-2027": {
@@ -5365,14 +5365,14 @@
 "title": "Water Scarcity Is Making The West's Power Crunch Worse",
 "source": "Bisnow",
 "first": "2026-12-11T05:42:10.315655+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/video/sun-communities-ceo-says-manufactured-housing-delivers-affordable-homes-scale": {
 "title": "Sun Communities CEO Says Manufactured Housing Delivers Affordable Homes at Scale",
 "source": "Nareit",
 "first": "2026-12-11T13:34:30.795861+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Housing"
@@ -5388,7 +5388,7 @@
 "title": "SmartStop Self Storage Eyes U.S., Canadian Expansion to Drive Scale",
 "source": "Nareit",
 "first": "2026-12-11T17:30:48.199682+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/pike-place-market-access-plan-includes-daily-pedestrian-priority-for-most-of-2027": {
@@ -5451,7 +5451,7 @@
 "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
 "source": "The Urbanist",
 "first": "2026-12-11T21:27:04.201304+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Seattle"
@@ -5474,14 +5474,14 @@
 "title": "Five Blue Tsunami Election Takeaways in Washington State",
 "source": "The Urbanist",
 "first": "2026-12-12T17:08:01.123739+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/op-ed-how-washington-democrats-could-use-supermajority-powers": {
 "title": "Op-Ed: How Washington Democrats Could Use Supermajority Powers",
 "source": "The Urbanist",
 "first": "2026-12-14T00:37:32.571413+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "opinion"
 },
 "https://bisnow.com/news/national/capital-markets/commercial-real-estate-2027-refinancing-gap-is-coming-for-healthy-buildings-too": {
@@ -5495,7 +5495,7 @@
 "title": "The Real Estate Risks Lurking Beneath The West's Water Crisis",
 "source": "Bisnow",
 "first": "2026-12-14T04:33:48.106598+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/spons/inside-the-deal-a-cre-podcast-by-berkadia/876361": {
@@ -5539,14 +5539,14 @@
 "title": "Sabra Health Care CEO Sees Increased Exposure to SHOP in 2027",
 "source": "Nareit",
 "first": "2026-12-14T16:22:35.069407+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/chat-with-sdots-next-permanent-head": {
 "title": "'We've Got to Make Some Decisions': A Chat with SDOT's Next Permanent Head",
 "source": "The Urbanist",
 "first": "2026-12-14T16:22:35.069407+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/fed-waller-deleted-trump-email-interest-rate-cut/877245": {
@@ -5608,7 +5608,7 @@
 "title": "Sound Transit Leads U.S. Agencies, Growing Ridership 23% in One Year",
 "source": "The Urbanist",
 "first": "2026-12-15T00:14:55.579937+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/commercial-real-estate/year-in-cre-the-dawn-of-2027": {
@@ -5629,7 +5629,7 @@
 "title": "Yardi Matrix Estimates Student Housing Occupancy Trailing 2025 Level",
 "source": "Yardi Matrix",
 "first": "2026-12-15T12:03:27.696553+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily",
@@ -5647,14 +5647,14 @@
 "title": "Holiday Traffic Gives Retail REITs Insight into 2027 Trends",
 "source": "Nareit",
 "first": "2026-12-15T15:59:54.991534+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/seattle-prepares-for-ranked-choice-voting-in-2027-primary": {
 "title": "Seattle Prepares for Ranked Choice Voting in 2027 Primary",
 "source": "The Urbanist",
 "first": "2026-12-15T15:59:54.991534+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/enterprise-community-partners-winnresidential-warn-notice/885924": {
@@ -5675,14 +5675,14 @@
 "title": "Chuck DiRocco, Chris Lucas Reflect on Nareit Global Index Development",
 "source": "Nareit",
 "first": "2026-12-15T19:56:01.816641+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/apartment-maintenance-teams-holiday-coverage/885936": {
 "title": "Managing holiday time off for apartment maintenance teams",
 "source": "Multifamily Dive",
 "first": "2026-12-15T23:52:14.069876+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily"
@@ -5729,7 +5729,7 @@
 "title": "Vape Stores Could Go Up In Smoke As Ban On Some Hemp Products Takes Effect",
 "source": "Bisnow",
 "first": "2026-12-16T03:48:19.805598+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/affordable-housing/enterprise-community-development-layoffs": {
@@ -5743,7 +5743,7 @@
 "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
 "source": "Yardi Matrix",
 "first": "2026-12-16T15:37:05.560714+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily"
@@ -5759,49 +5759,49 @@
 "title": "Alston & Bird Sees Robust M&A, JV Activity in 2027",
 "source": "Nareit",
 "first": "2026-12-16T15:37:05.560714+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/articles/national-reach-personal-service-delivering-consistent-property-management-across-markets-": {
 "title": "National Reach, Personal Service: Delivering Consistent Property Management Across Markets",
 "source": "Nareit",
 "first": "2026-12-16T15:37:05.560714+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/bellevue-council-cuts-off-path-for-housing-on-strip-mall-site": {
 "title": "Bellevue Council Cuts Off Path for Housing on Strip Mall Site",
 "source": "The Urbanist",
 "first": "2026-12-16T15:37:05.560714+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/data-center/democrats-propose-new-tax-on-data-center-energy-use": {
 "title": "Democrats Propose New Tax On Data Center Energy Use",
 "source": "Bisnow",
 "first": "2026-12-16T18:54:55.364550+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/capital-markets/axonic-capital-raises-over-600m-for-opportunistic-cre-strategy": {
 "title": "Axonic Capital Raises Over $600M For Opportunistic CRE Strategy",
 "source": "Bisnow",
 "first": "2026-12-16T18:54:55.364550+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/madison-communities-hire-chief-investment-officer/886061": {
 "title": "Madison Communities appoints new investment chief",
 "source": "Multifamily Dive",
 "first": "2026-12-16T22:30:23.811416+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/stockdale-capital-dallas-apartment-rents/886060": {
 "title": "Stockdale Capital sees rent-growth opportunity with Dallas buy",
 "source": "Multifamily Dive",
 "first": "2026-12-16T22:30:23.811416+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily"
@@ -5817,28 +5817,28 @@
 "title": "For Morgan Stanley And Goldman Sachs, Data Center Debt Is The New Cash Cow",
 "source": "Bisnow",
 "first": "2026-12-16T22:30:23.811416+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/capital-markets/insider-trading-settlement-sec-apollo-global-management-bridge-investment-deal": {
 "title": "Former Apollo Exec Settles SEC Insider Trading Claims Tied To $1.5B Deal",
 "source": "Bisnow",
 "first": "2026-12-16T22:30:23.811416+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/commercial-real-estate/the-10-deals-and-trends-that-defined-2026": {
 "title": "The 10 Deals And Trends That Defined 2026",
 "source": "Bisnow",
 "first": "2026-12-17T02:26:34.223223+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/phoenix/hotel/hotel-industrial-sales-lead-phoenix-biggest-cre-deals-of-2026": {
 "title": "Hotel, Industrial Sales Lead Phoenix's Biggest CRE Deals Of 2026",
 "source": "Bisnow Phoenix",
 "first": "2026-12-17T02:26:34.223223+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://yardimatrix.com/blog/self-storage-market-outlook": {
@@ -5852,14 +5852,14 @@
 "title": "Yardi Matrix Documents Lower Self Storage Rate Decline in November",
 "source": "Yardi Matrix",
 "first": "2026-12-17T14:15:09.074085+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://yardimatrix.com/blog/student-housing-market-report": {
 "title": "Student Housing Market Report – December 2026",
 "source": "Yardi Matrix",
 "first": "2026-12-17T14:15:09.074085+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily",
@@ -5877,35 +5877,35 @@
 "title": "Op-Ed: Seattle's MHA Accelerator Offers Two-Year Jolt No Other Housing Reform Can",
 "source": "The Urbanist",
 "first": "2026-12-17T14:15:09.074085+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "opinion"
 },
 "https://reit.com/news/podcasts/pwculi-2027-real-estate-outlook-highlights-value-creation-through-noi-growth": {
 "title": "PwC/ULI 2027 Real Estate Outlook Highlights Value Creation Through NOI Growth",
 "source": "Nareit",
 "first": "2026-12-17T18:11:30.600432+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/articles/economists-say-reits-well-positioned-to-navigate-potential-choppy-market-in-2027": {
 "title": "Economists Say REITs Well-Positioned to Navigate Potential Choppy Market in 2027",
 "source": "Nareit",
 "first": "2026-12-17T18:11:30.600432+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/video/sonida-senior-living-doubles-portfolio-through-cnl-acquisition-eyes-further-growth": {
 "title": "Sonida Senior Living Doubles Portfolio Through CNL Acquisition, Eyes Further Growth",
 "source": "Nareit",
 "first": "2026-12-17T18:11:30.600432+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails": {
 "title": "King County Council Advances Jackson Street Housing Deal, with Guardrails",
 "source": "The Urbanist",
 "first": "2026-12-17T18:11:30.600432+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily",
@@ -5926,7 +5926,7 @@
 "title": "3 multifamily projects start in Seattle, Chicago, Tennessee",
 "source": "Multifamily Dive",
 "first": "2026-12-17T22:08:11.971784+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily",
@@ -5948,49 +5948,49 @@
 "title": "Legacy Partners names Rob Calleja new CEO",
 "source": "Multifamily Dive",
 "first": "2026-12-17T22:08:11.971784+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/multifamily/texas-cre-entrepreneur-devin-elder-sentenced-to-20-years-for-ponzi-scheme": {
 "title": "Texas CRE Investor Sentenced To 20 Years For Ponzi Scheme",
 "source": "Bisnow",
 "first": "2026-12-17T22:08:11.971784+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/industrial/volkswagen-board-approves-4b-audi-plant-in-georgia-to-offset-tariffs": {
 "title": "Volkswagen Board Approves $4B Audi Plant In Georgia To Offset Tariffs",
 "source": "Bisnow",
 "first": "2026-12-17T22:08:11.971784+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/capital-markets/jll-s-equity-reit-putting-175m-into-its-new-debt-fund": {
 "title": "JLL's Equity REIT Putting $175M Into Its New Debt Fund",
 "source": "Bisnow",
 "first": "2026-12-17T22:08:11.971784+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/capital-markets/newmark-acquires-canadian-advisory-firm-tenant-focused-brokerage": {
 "title": "Newmark Acquires Canadian Advisory Firm, Tenant-Focused Brokerage",
 "source": "Bisnow",
 "first": "2026-12-17T22:08:11.971784+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://yardimatrix.com/blog/self-storage-market-outlook-november-2026": {
 "title": "Self Storage Market Outlook – November 2026",
 "source": "Yardi Matrix",
 "first": "2026-12-18T12:54:04.191429+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/multifamily-starts-up-yoy-november-hud/886316": {
 "title": "Multifamily starts ticked up YOY in November",
 "source": "Multifamily Dive",
 "first": "2026-12-18T16:50:42.291185+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily",
@@ -6010,7 +6010,7 @@
 "title": "National Multifamily Market Report – November 2026",
 "source": "Yardi Matrix",
 "first": "2026-12-18T16:50:42.291185+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily"
@@ -6026,35 +6026,35 @@
 "title": "Yardi Brings AI Into CRE Operations, Tenant Experience",
 "source": "Nareit",
 "first": "2026-12-18T16:50:42.291185+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/how-the-yakima-valley-was-won-after-a-long-democratic-drought": {
 "title": "How the Yakima Valley Was Won After a Long Democratic Drought",
 "source": "The Urbanist",
 "first": "2026-12-18T16:50:42.291185+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/msci-apartment-sales-cap-rates/886353": {
 "title": "Multifamily transactions nose-dived 47% YOY in November",
 "source": "Multifamily Dive",
 "first": "2026-12-18T20:46:38.885410+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "duplicate"
 },
 "https://bisnow.com/news/national/industrial/sachem-capital-industrial-realty-group-merger-injunction-lawsuit": {
 "title": "Judge Rules Sachem Capital Can Move Forward With Creating New Industrial REIT",
 "source": "Bisnow",
 "first": "2026-12-18T20:46:38.885410+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/capital-markets/brookfield-reit-cuts-property-values-amid-interest-rate-hikes": {
 "title": "Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite",
 "source": "Bisnow",
 "first": "2026-12-18T20:46:38.885410+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "REITs",
@@ -6072,21 +6072,21 @@
 "title": "CRE Sales Volume Dips Again In November, Dragging Down Prices",
 "source": "Bisnow",
 "first": "2026-12-18T20:46:38.885410+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/phoenix/commercial-real-estate/experiential-tenants-drive-expansion-in-phoenix-retail-market": {
 "title": "Experiential Tenants Drive Expansion In Phoenix's Retail Market",
 "source": "Bisnow Phoenix",
 "first": "2026-12-19T00:42:46.398102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/seattle-council-advances-housing-accelerator-temporary-fee-break-for-builders": {
 "title": "Seattle Council Advances 'Housing Accelerator' Temporary Fee Break for Builders",
 "source": "The Urbanist",
 "first": "2026-12-19T00:42:46.398102+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "published",
 "filters": [
 "Multifamily",
@@ -6108,119 +6108,126 @@
 "title": "Community Transit Boosts Route 220 and 271 in Winter 2026 Service Changes",
 "source": "The Urbanist",
 "first": "2026-12-19T19:24:58.525738+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/op-ed-its-time-to-dramatically-increase-the-parking-lot-tax": {
 "title": "Op-Ed: It’s Time to Dramatically Increase the Parking Lot Tax",
 "source": "The Urbanist",
 "first": "2026-12-20T21:59:45.414940+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "opinion"
 },
 "https://bisnow.com/news/national/capital-markets/after-closing-on-2b-of-office-brandon-shorenstein-is-hungry-for-more": {
 "title": "Shorenstein Was An Early Mover With Its $2B Office Spree. Now Comes Act 2",
 "source": "Bisnow",
 "first": "2026-12-21T01:55:52.412931+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/hotel/no-more-wining-and-dining-cre-travel-s-comeback-is-shifting-hotel-priorities": {
 "title": "No More 'Wining And Dining': Business Travel's Comeback Is Shifting Hotel Priorities",
 "source": "Bisnow",
 "first": "2026-12-21T01:55:52.412931+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/commercial-real-estate/best-commercial-real-estate-stories-2026": {
 "title": "Editors' Choice: The 19 Best Bisnow Stories Of 2026",
 "source": "Bisnow",
 "first": "2026-12-21T05:30:38.023014+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/alliance-starts-mixed-use-development-atlanta/886441": {
 "title": "Alliance starts mixed-use development in the Atlanta area",
 "source": "Multifamily Dive",
 "first": "2026-12-21T16:41:47.085504+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/articles/intapp-why-reits-need-a-comprehensive-ai-strategy": {
 "title": "Intapp: Why REITs Need a Comprehensive AI Strategy",
 "source": "Nareit",
 "first": "2026-12-21T16:41:47.085504+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://reit.com/news/video/easterly-government-properties-expands-its-reach-drive-future-earnings-growth": {
 "title": "Easterly Government Properties Expands its Reach to Drive Future Earnings Growth",
 "source": "Nareit",
 "first": "2026-12-21T16:41:47.085504+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://theurbanist.org/new-renderings-show-full-extent-of-ballard-link-light-rail-line": {
 "title": "New Renderings Show Full Extent of Ballard Link Light Rail Line",
 "source": "The Urbanist",
 "first": "2026-12-21T16:41:47.085504+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/senate-confirms-senior-hud-leaders/886483": {
 "title": "Senate confirms 3 senior HUD leaders",
 "source": "Multifamily Dive",
 "first": "2026-12-21T20:38:03.637358+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://multifamilydive.com/news/amonte-orix-clk-apartment-acquisitions/886477": {
 "title": "Amonte Living, ORIX, CLK Properties announce December acquisitions",
 "source": "Multifamily Dive",
 "first": "2026-12-21T20:38:03.637358+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/commercial-real-estate/the-12-stories-readers-loved-best-in-2026": {
 "title": "The 12 Stories Readers Loved Best In 2026",
 "source": "Bisnow",
 "first": "2026-12-21T20:38:03.637358+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/commercial-real-estate/vornado-hit-with-data-breach-offers-customers-credit-monitoring": {
 "title": "Vornado Hit With Data Breach, Offers Customers Credit Monitoring",
 "source": "Bisnow",
 "first": "2026-12-21T20:38:03.637358+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/hospitality-entertainment/ryman-hospitality-calls-off-opry-entertainment-sale": {
 "title": "Ryman Hospitality Calls Off Opry Entertainment Sale",
 "source": "Bisnow",
 "first": "2026-12-21T20:38:03.637358+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/construction-development/lendlease-s-american-megaprojects-up-for-sale-as-developer-exits-the-u-s-": {
 "title": "Lendlease's American Megaprojects Are Up For Sale Amid Takeover Rumors",
 "source": "Bisnow",
 "first": "2026-12-22T00:34:36.983637+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/data-center-development/in-a-whipsaw-year-rising-risk-and-public-anger-rewrote-the-data-center-development-rulebook": {
 "title": "Public Anger, Rising Risk Rewrote The Data Center Rulebook In 2026",
 "source": "Bisnow",
 "first": "2026-12-22T00:34:36.983637+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 },
 "https://bisnow.com/news/national/commercial-real-estate/don-peebles-considering-run-for-president": {
 "title": "Don Peebles Eyes White House Bid, Says He's 'Battle-Tested' By Project Struggles",
 "source": "Bisnow",
 "first": "2026-12-22T03:54:01.686239+00:00",
-"last": "2026-12-22T14:21:28.172056+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
+"fate": "off_topic"
+},
+"https://theurbanist.org/ryan-mello-takes-the-helm-at-the-sound-transit-board": {
+"title": "Ryan Mello Takes the Helm at the Sound Transit Board",
+"source": "The Urbanist",
+"first": "2026-12-22T15:20:20.344891+00:00",
+"last": "2026-12-22T15:20:20.344891+00:00",
 "fate": "off_topic"
 }
 }
