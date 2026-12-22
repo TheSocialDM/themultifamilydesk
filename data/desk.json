@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:34:36.983637+00:00",
+ "updated": "2026-12-22T01:33:12.325255+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -154,23 +154,6 @@
    "also": []
   },
   {
-   "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
-   "link": "https://www.yardimatrix.com/blog/solid-year-ahead-for-us-multifamily-market/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-16",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
    "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
    "source": "The Urbanist",
@@ -183,6 +166,23 @@
    "geo": [
     "Seattle"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
+   "link": "https://www.yardimatrix.com/blog/solid-year-ahead-for-us-multifamily-market/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-16",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
