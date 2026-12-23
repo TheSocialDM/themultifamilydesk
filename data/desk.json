@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:00:35.149439+00:00",
+ "updated": "2026-12-23T12:59:32.071591+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -234,25 +234,6 @@
    "also": []
   },
   {
-   "title": "Yardi Matrix Estimates Student Housing Occupancy Trailing 2025 Level",
-   "link": "https://www.yardimatrix.com/blog/student-housing-occupancy-trailing-2025-level/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-15",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Housing"
-   ],
-   "topics": [
-    "Operations",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite",
    "link": "https://www.bisnow.com/news/national/capital-markets/brookfield-reit-cuts-property-values-amid-interest-rate-hikes",
    "source": "Bisnow",
@@ -265,6 +246,25 @@
    "topics": [
     "REITs",
     "Rates"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix Estimates Student Housing Occupancy Trailing 2025 Level",
+   "link": "https://www.yardimatrix.com/blog/student-housing-occupancy-trailing-2025-level/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-15",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing"
+   ],
+   "topics": [
+    "Operations",
+    "Housing"
    ],
    "geo": [],
    "note": null,
