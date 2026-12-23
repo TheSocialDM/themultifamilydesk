@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:50:53.446525+00:00",
+ "updated": "2026-12-23T00:11:48.116982+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -210,25 +210,6 @@
    "also": []
   },
   {
-   "title": "Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite",
-   "link": "https://www.bisnow.com/news/national/capital-markets/brookfield-reit-cuts-property-values-amid-interest-rate-hikes",
-   "source": "Bisnow",
-   "date": "2026-12-18",
-   "access": "Free",
-   "filters": [
-    "REITs",
-    "Capital Markets"
-   ],
-   "topics": [
-    "REITs",
-    "Rates"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -245,6 +226,25 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite",
+   "link": "https://www.bisnow.com/news/national/capital-markets/brookfield-reit-cuts-property-values-amid-interest-rate-hikes",
+   "source": "Bisnow",
+   "date": "2026-12-18",
+   "access": "Free",
+   "filters": [
+    "REITs",
+    "Capital Markets"
+   ],
+   "topics": [
+    "REITs",
+    "Rates"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
