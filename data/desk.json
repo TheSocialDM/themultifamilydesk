@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:51:23.306322+00:00",
+ "updated": "2026-12-23T22:50:21.566218+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -299,6 +299,23 @@
    ],
    "topics": [
     "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Harrison Street Locks In $300M From Dutch Pension Fund For Student Housing",
+   "link": "https://www.bisnow.com/news/national/student-housing/harrison-street-locks-in-300m-from-dutch-pension-fund-for-student-housing",
+   "source": "Bisnow",
+   "date": "2026-12-23",
+   "access": "Free",
+   "filters": [
+    "Housing"
+   ],
+   "topics": [
+    "Housing"
    ],
    "geo": [],
    "note": null,
