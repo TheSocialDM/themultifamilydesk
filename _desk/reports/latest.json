@@ -1,12 +1,12 @@
 {
- "from": "2026-12-16T02:09+00:00",
- "to": "2026-12-23T02:09+00:00",
+ "from": "2026-12-16T03:09+00:00",
+ "to": "2026-12-23T03:09+00:00",
  "refreshes": 199,
- "collected": 187,
+ "collected": 188,
  "published": 30,
  "filtered_out": {
   "too_old": 60,
-  "off_topic": 93,
+  "off_topic": 94,
   "opinion": 3,
   "duplicate": 1
  },
@@ -16,31 +16,31 @@
   }
  },
  "topics": {
-  "Multifamily": 16,
+  "Multifamily": 17,
   "Housing": 13,
-  "Supply": 6,
+  "Supply": 7,
   "Seattle": 5,
-  "Rates": 5,
-  "Capital Markets": 4,
-  "Operations": 3,
-  "Arizona": 2,
+  "Operations": 4,
+  "Rates": 4,
+  "Arizona": 3,
+  "Capital Markets": 3,
   "REITs": 2,
   "Rents": 1
  },
  "for_melanie": [
   {
    "why": "Phoenix and Arizona",
+   "title": "Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply",
+   "source": "Bisnow Phoenix",
+   "date": "2026-12-22",
+   "link": "https://www.bisnow.com/news/phoenix/multifamily/phoenix-s-multifamily-market-poised-for-rebound-in-2027"
+  },
+  {
+   "why": "Phoenix and Arizona",
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "source": "Bisnow Phoenix",
    "date": "2026-11-17",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing"
-  },
-  {
-   "why": "Phoenix and Arizona",
-   "title": "Phoenix Apartment Concessions Are Luring Students Away From Campus Housing",
-   "source": "Bisnow Phoenix",
-   "date": "2026-10-14",
-   "link": "https://www.bisnow.com/news/phoenix/student-housing/phoenix-student-housing-faces-competition-multifamily-oversupply"
   },
   {
    "why": "Seattle and Washington",

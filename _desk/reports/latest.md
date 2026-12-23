@@ -1,9 +1,9 @@
 # Market Desk weekly, internal
 Dec 16 to Dec 23, 2026 · 199 refreshes
 
-**Collected:** 187 unique stories  
+**Collected:** 188 unique stories  
 **Passed and published:** 30  
-- Filtered: 93 off topic for apartment owners
+- Filtered: 94 off topic for apartment owners
 - Filtered: 60 too old
 - Filtered: 3 opinion or column
 - Filtered: 1 duplicate
@@ -11,11 +11,11 @@ Dec 16 to Dec 23, 2026 · 199 refreshes
 **Source problems:**
 - Yardi Matrix: error 403 in 32 of 199 refreshes
 
-**Topics this week:** Multifamily 16, Housing 13, Supply 6, Seattle 5, Rates 5, Capital Markets 4, Operations 3, Arizona 2
+**Topics this week:** Multifamily 17, Housing 13, Supply 7, Seattle 5, Operations 4, Rates 4, Arizona 3, Capital Markets 3
 
 **Worth Melanie's attention** (headlines only, no commentary):
+- [Phoenix and Arizona] Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply (Bisnow Phoenix, 2026-12-22) https://www.bisnow.com/news/phoenix/multifamily/phoenix-s-multifamily-market-poised-for-rebound-in-2027
 - [Phoenix and Arizona] Phoenix Developers Turn To Vacant Schools For Affordable Housing (Bisnow Phoenix, 2026-11-17) https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing
-- [Phoenix and Arizona] Phoenix Apartment Concessions Are Luring Students Away From Campus Housing (Bisnow Phoenix, 2026-10-14) https://www.bisnow.com/news/phoenix/student-housing/phoenix-student-housing-faces-competition-multifamily-oversupply
 - [Seattle and Washington] Seattle Council Advances 'Housing Accelerator' Temporary Fee Break for Builders (The Urbanist, 2026-12-18) https://www.theurbanist.org/seattle-council-advances-housing-accelerator-temporary-fee-break-for-builders/
 - [Seattle and Washington] King County Council Advances Jackson Street Housing Deal, with Guardrails (The Urbanist, 2026-12-17) https://www.theurbanist.org/king-county-council-advances-jackson-street-housing-deal-with-guardrails/
 - [Rents and renewals] Seattle Multifamily Market Report – November 2026 (Yardi Matrix, 2026-12-02) https://www.yardimatrix.com/blog/seattle-multifamily-market-report/
