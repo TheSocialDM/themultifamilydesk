@@ -1,17 +1,17 @@
 # Market Desk weekly, internal
 Dec 16 to Dec 23, 2026 · 200 refreshes
 
-**Collected:** 182 unique stories  
-**Passed and published:** 30  
-- Filtered: 90 off topic for apartment owners
-- Filtered: 58 too old
+**Collected:** 178 unique stories  
+**Passed and published:** 27  
+- Filtered: 88 off topic for apartment owners
+- Filtered: 59 too old
 - Filtered: 3 opinion or column
 - Filtered: 1 duplicate
 
 **Source problems:**
 - Yardi Matrix: error 403 in 32 of 200 refreshes
 
-**Topics this week:** Multifamily 17, Housing 13, Supply 7, Seattle 5, Operations 4, Rates 4, Arizona 3, Capital Markets 3
+**Topics this week:** Multifamily 15, Housing 12, Supply 7, Seattle 5, Operations 4, Arizona 3, Rates 3, REITs 2
 
 **Worth Melanie's attention** (headlines only, no commentary):
 - [Phoenix and Arizona] Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply (Bisnow Phoenix, 2026-12-22) https://www.bisnow.com/news/phoenix/multifamily/phoenix-s-multifamily-market-poised-for-rebound-in-2027
