@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:09:03.597714+00:00",
+ "updated": "2026-12-23T04:08:07.793827+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -213,25 +213,6 @@
    "also": []
   },
   {
-   "title": "Yardi Matrix Estimates Student Housing Occupancy Trailing 2025 Level",
-   "link": "https://www.yardimatrix.com/blog/student-housing-occupancy-trailing-2025-level/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-15",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Housing"
-   ],
-   "topics": [
-    "Operations",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -248,6 +229,25 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix Estimates Student Housing Occupancy Trailing 2025 Level",
+   "link": "https://www.yardimatrix.com/blog/student-housing-occupancy-trailing-2025-level/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-15",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing"
+   ],
+   "topics": [
+    "Operations",
+    "Housing"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
