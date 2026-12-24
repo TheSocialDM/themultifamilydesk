@@ -1,12 +1,12 @@
 {
- "from": "2026-12-17T20:29+00:00",
- "to": "2026-12-24T20:29+00:00",
+ "from": "2026-12-17T21:29+00:00",
+ "to": "2026-12-24T21:29+00:00",
  "refreshes": 200,
- "collected": 173,
- "published": 27,
+ "collected": 168,
+ "published": 26,
  "filtered_out": {
   "too_old": 56,
-  "off_topic": 86,
+  "off_topic": 82,
   "opinion": 3,
   "duplicate": 1
  },
@@ -16,8 +16,8 @@
   }
  },
  "topics": {
-  "Multifamily": 14,
   "Housing": 13,
+  "Multifamily": 13,
   "Supply": 7,
   "Operations": 4,
   "Seattle": 4,
