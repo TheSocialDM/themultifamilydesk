@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:24:13.127836+00:00",
+ "updated": "2026-12-25T03:23:15.349075+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -160,25 +160,6 @@
    "also": []
   },
   {
-   "title": "Student Housing Market Report, December 2026",
-   "link": "https://www.yardimatrix.com/blog/student-housing-market-report/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-17",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Housing"
-   ],
-   "topics": [
-    "Operations",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -195,6 +176,25 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Student Housing Market Report, December 2026",
+   "link": "https://www.yardimatrix.com/blog/student-housing-market-report/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-17",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Housing"
+   ],
+   "topics": [
+    "Operations",
+    "Housing"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []

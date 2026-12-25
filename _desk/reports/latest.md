@@ -3,15 +3,15 @@ Dec 18 to Dec 25, 2026 · 200 refreshes
 
 **Collected:** 168 unique stories  
 **Passed and published:** 26  
-- Filtered: 82 off topic for apartment owners
-- Filtered: 56 too old
+- Filtered: 81 off topic for apartment owners
+- Filtered: 57 too old
 - Filtered: 3 opinion or column
 - Filtered: 1 duplicate
 
 **Source problems:**
 - Yardi Matrix: error 403 in 32 of 200 refreshes
 
-**Topics this week:** Multifamily 13, Housing 13, Supply 7, Operations 4, Seattle 4, Arizona 3, Rates 3, REITs 2
+**Topics this week:** Housing 13, Multifamily 13, Supply 7, Operations 4, Seattle 4, Arizona 3, Rates 3, REITs 2
 
 **Worth Melanie's attention** (headlines only, no commentary):
 - [Phoenix and Arizona] Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply (Bisnow Phoenix, 2026-12-22) https://www.bisnow.com/news/phoenix/multifamily/phoenix-s-multifamily-market-poised-for-rebound-in-2027
