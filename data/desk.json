@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:18:30.114667+00:00",
+ "updated": "2026-12-25T09:17:43.172577+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -289,23 +289,6 @@
    "also": []
   },
   {
-   "title": "Stockdale Capital sees rent-growth opportunity with Dallas buy",
-   "link": "https://www.multifamilydive.com/news/stockdale-capital-dallas-apartment-rents/886060/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-16",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Harrison Street Locks In $300M From Dutch Pension Fund For Student Housing",
    "link": "https://www.bisnow.com/news/national/student-housing/harrison-street-locks-in-300m-from-dutch-pension-fund-for-student-housing",
    "source": "Bisnow",
@@ -316,6 +299,23 @@
    ],
    "topics": [
     "Housing"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Stockdale Capital sees rent-growth opportunity with Dallas buy",
+   "link": "https://www.multifamilydive.com/news/stockdale-capital-dallas-apartment-rents/886060/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-16",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
    ],
    "geo": [],
    "note": null,
