@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:12:05.011326+00:00",
+ "updated": "2026-12-25T16:11:04.214878+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -181,6 +181,23 @@
    "also": []
   },
   {
+   "title": "National Multifamily Market Report, November 2026",
+   "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-18",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Student Housing Market Report, December 2026",
    "link": "https://www.yardimatrix.com/blog/student-housing-market-report/",
    "source": "Yardi Matrix",
@@ -193,23 +210,6 @@
    "topics": [
     "Operations",
     "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "National Multifamily Market Report, November 2026",
-   "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-18",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
    ],
    "geo": [],
    "note": null,
