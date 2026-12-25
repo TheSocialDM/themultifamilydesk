@@ -1,7 +1,7 @@
 {
- "from": "2026-12-18T17:10+00:00",
- "to": "2026-12-25T17:10+00:00",
- "refreshes": 200,
+ "from": "2026-12-18T18:09+00:00",
+ "to": "2026-12-25T18:09+00:00",
+ "refreshes": 199,
  "collected": 164,
  "published": 26,
  "filtered_out": {
@@ -15,12 +15,12 @@
    "error 403": 32
   },
   "Multifamily Dive": {
-   "stale": 3
+   "stale": 4
   }
  },
  "topics": {
-  "Multifamily": 13,
   "Housing": 13,
+  "Multifamily": 13,
   "Supply": 7,
   "Operations": 4,
   "Seattle": 4,
