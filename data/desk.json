@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:12:50.736489+00:00",
+ "updated": "2026-12-25T15:12:05.011326+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -326,7 +326,7 @@
  "sources": [
   {
    "name": "Multifamily Dive",
-   "state": "healthy",
+   "state": "stale",
    "access": "Free"
   },
   {

@@ -1,6 +1,6 @@
 {
- "from": "2026-12-18T14:12+00:00",
- "to": "2026-12-25T14:12+00:00",
+ "from": "2026-12-18T15:12+00:00",
+ "to": "2026-12-25T15:12+00:00",
  "refreshes": 200,
  "collected": 168,
  "published": 26,
@@ -13,11 +13,14 @@
  "source_issues": {
   "Yardi Matrix": {
    "error 403": 32
+  },
+  "Multifamily Dive": {
+   "stale": 1
   }
  },
  "topics": {
-  "Housing": 13,
   "Multifamily": 13,
+  "Housing": 13,
   "Supply": 7,
   "Operations": 4,
   "Seattle": 4,
