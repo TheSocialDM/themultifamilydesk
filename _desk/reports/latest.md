@@ -10,7 +10,7 @@ Dec 18 to Dec 25, 2026 · 199 refreshes
 
 **Source problems:**
 - Yardi Matrix: error 403 in 32 of 199 refreshes
-- Multifamily Dive: stale in 4 of 199 refreshes
+- Multifamily Dive: stale in 5 of 199 refreshes
 
 **Topics this week:** Housing 13, Multifamily 13, Supply 7, Operations 4, Seattle 4, Arizona 3, Rates 3, REITs 2
 
