@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:26:09.873153+00:00",
+ "updated": "2026-12-25T01:25:23.258974+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -179,23 +179,6 @@
    "also": []
   },
   {
-   "title": "National Multifamily Market Report, November 2026",
-   "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-18",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -212,6 +195,23 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "National Multifamily Market Report, November 2026",
+   "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-18",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
@@ -255,23 +255,6 @@
    "also": []
   },
   {
-   "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
-   "link": "https://www.yardimatrix.com/blog/solid-year-ahead-for-us-multifamily-market/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-16",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "CMBS Mapped: Distress Is Highly Concentrated, But Nowhere Is Spared",
    "link": "https://www.bisnow.com/news/national/capital-markets/cmbs-mapped-distress-is-highly-concentrated-but-nowhere-is-spared",
    "source": "Bisnow",
@@ -282,6 +265,23 @@
    ],
    "topics": [
     "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
+   "link": "https://www.yardimatrix.com/blog/solid-year-ahead-for-us-multifamily-market/",
+   "source": "Yardi Matrix",
+   "date": "2026-12-16",
+   "access": "Free",
+   "filters": [
+    "Multifamily"
+   ],
+   "topics": [
+    "Multifamily"
    ],
    "geo": [],
    "note": null,
