@@ -1,12 +1,12 @@
 {
- "from": "2026-12-18T23:04+00:00",
- "to": "2026-12-25T23:04+00:00",
+ "from": "2026-12-18T23:57+00:00",
+ "to": "2026-12-25T23:57+00:00",
  "refreshes": 199,
- "collected": 163,
+ "collected": 161,
  "published": 25,
  "filtered_out": {
-  "too_old": 56,
-  "off_topic": 78,
+  "too_old": 55,
+  "off_topic": 77,
   "opinion": 3,
   "duplicate": 1
  },
@@ -15,7 +15,7 @@
    "error 403": 32
   },
   "Multifamily Dive": {
-   "stale": 10
+   "stale": 11
   }
  },
  "topics": {
