@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:45:14.939205+00:00",
+ "updated": "2026-12-26T22:41:49.584816+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -331,7 +331,7 @@
   },
   {
    "name": "Bisnow",
-   "state": "healthy",
+   "state": "stale",
    "access": "Free"
   },
   {
