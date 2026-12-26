@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:41:49.584816+00:00",
+ "updated": "2026-12-26T23:40:51.069789+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -141,25 +141,6 @@
    "also": []
   },
   {
-   "title": "Chiron Real Estate Founder Resigns After Senior Housing Expansion, Portfolio Sale",
-   "link": "https://www.bisnow.com/news/national/commercial-real-estate/chiron-real-estate-founder-jeffrey-busch-resigns-after-senior-housing-expansion-portfolio-sale",
-   "source": "Bisnow",
-   "date": "2026-12-22",
-   "access": "Free",
-   "filters": [
-    "REITs",
-    "Housing"
-   ],
-   "topics": [
-    "REITs",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -176,6 +157,25 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Chiron Real Estate Founder Resigns After Senior Housing Expansion, Portfolio Sale",
+   "link": "https://www.bisnow.com/news/national/commercial-real-estate/chiron-real-estate-founder-jeffrey-busch-resigns-after-senior-housing-expansion-portfolio-sale",
+   "source": "Bisnow",
+   "date": "2026-12-22",
+   "access": "Free",
+   "filters": [
+    "REITs",
+    "Housing"
+   ],
+   "topics": [
+    "REITs",
+    "Housing"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
