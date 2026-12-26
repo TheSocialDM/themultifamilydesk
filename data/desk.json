@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:56:55.660270+00:00",
+ "updated": "2026-12-26T07:55:56.840237+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -255,23 +255,6 @@
    "also": []
   },
   {
-   "title": "CMBS Mapped: Distress Is Highly Concentrated, But Nowhere Is Spared",
-   "link": "https://www.bisnow.com/news/national/capital-markets/cmbs-mapped-distress-is-highly-concentrated-but-nowhere-is-spared",
-   "source": "Bisnow",
-   "date": "2026-12-22",
-   "access": "Free",
-   "filters": [
-    "Capital Markets"
-   ],
-   "topics": [
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Yardi Matrix Forecasts a Solid Year Ahead for U.S. Multifamily Market",
    "link": "https://www.yardimatrix.com/blog/solid-year-ahead-for-us-multifamily-market/",
    "source": "Yardi Matrix",
@@ -282,6 +265,23 @@
    ],
    "topics": [
     "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "CMBS Mapped: Distress Is Highly Concentrated, But Nowhere Is Spared",
+   "link": "https://www.bisnow.com/news/national/capital-markets/cmbs-mapped-distress-is-highly-concentrated-but-nowhere-is-spared",
+   "source": "Bisnow",
+   "date": "2026-12-22",
+   "access": "Free",
+   "filters": [
+    "Capital Markets"
+   ],
+   "topics": [
+    "Capital Markets"
    ],
    "geo": [],
    "note": null,
