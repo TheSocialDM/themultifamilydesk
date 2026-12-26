@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:50:15.945303+00:00",
+ "updated": "2026-12-26T14:49:32.011235+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -253,6 +253,23 @@
    "also": []
   },
   {
+   "title": "CMBS Mapped: Distress Is Highly Concentrated, But Nowhere Is Spared",
+   "link": "https://www.bisnow.com/news/national/capital-markets/cmbs-mapped-distress-is-highly-concentrated-but-nowhere-is-spared",
+   "source": "Bisnow",
+   "date": "2026-12-22",
+   "access": "Free",
+   "filters": [
+    "Capital Markets"
+   ],
+   "topics": [
+    "Capital Markets"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
    "title": "Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite",
    "link": "https://www.bisnow.com/news/national/capital-markets/brookfield-reit-cuts-property-values-amid-interest-rate-hikes",
    "source": "Bisnow",
@@ -265,23 +282,6 @@
    "topics": [
     "REITs",
     "Rates"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "CMBS Mapped: Distress Is Highly Concentrated, But Nowhere Is Spared",
-   "link": "https://www.bisnow.com/news/national/capital-markets/cmbs-mapped-distress-is-highly-concentrated-but-nowhere-is-spared",
-   "source": "Bisnow",
-   "date": "2026-12-22",
-   "access": "Free",
-   "filters": [
-    "Capital Markets"
-   ],
-   "topics": [
-    "Capital Markets"
    ],
    "geo": [],
    "note": null,
