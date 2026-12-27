@@ -1,6 +1,6 @@
 {
- "from": "2026-12-20T21:20+00:00",
- "to": "2026-12-27T21:20+00:00",
+ "from": "2026-12-20T22:19+00:00",
+ "to": "2026-12-27T22:19+00:00",
  "refreshes": 198,
  "collected": 160,
  "published": 25,
@@ -12,13 +12,13 @@
  },
  "source_issues": {
   "Yardi Matrix": {
-   "error 403": 22
+   "error 403": 21
   },
   "Multifamily Dive": {
-   "stale": 66
+   "stale": 67
   },
   "Bisnow": {
-   "stale": 28
+   "stale": 29
   }
  },
  "topics": {
