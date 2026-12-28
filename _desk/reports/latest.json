@@ -1,24 +1,24 @@
 {
- "from": "2026-12-21T04:13+00:00",
- "to": "2026-12-28T04:13+00:00",
+ "from": "2026-12-21T05:12+00:00",
+ "to": "2026-12-28T05:12+00:00",
  "refreshes": 198,
- "collected": 159,
+ "collected": 158,
  "published": 24,
  "filtered_out": {
   "too_old": 56,
-  "off_topic": 75,
+  "off_topic": 74,
   "opinion": 3,
   "duplicate": 1
  },
  "source_issues": {
   "Yardi Matrix": {
-   "error 403": 14
+   "error 403": 13
   },
   "Multifamily Dive": {
-   "stale": 74
+   "stale": 75
   },
   "Bisnow": {
-   "stale": 36
+   "stale": 37
   }
  },
  "topics": {
