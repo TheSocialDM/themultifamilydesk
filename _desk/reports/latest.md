@@ -9,8 +9,8 @@ Dec 21 to Dec 28, 2026 · 197 refreshes
 - Filtered: 1 duplicate
 
 **Source problems:**
-- Multifamily Dive: stale in 87 of 197 refreshes
-- Bisnow: stale in 49 of 197 refreshes
+- Multifamily Dive: stale in 88 of 197 refreshes
+- Bisnow: stale in 50 of 197 refreshes
 
 **Topics this week:** Multifamily 13, Housing 11, Supply 6, Operations 4, Seattle 4, Arizona 3, Rates 2, REITs 2
 
