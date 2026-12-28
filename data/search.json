@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:04:26+00:00",
+ "updated": "2026-12-28T15:03:57+00:00",
  "items": [
   {
    "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
@@ -37,11 +37,11 @@
    "why": "Worth a look for anyone responsible for how renters find a community."
   },
   {
-   "title": "Reddit Still Ranks On B2B Buying Terms \u2013 Google\u2019s AI Overviews Cite It Too",
-   "link": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-23",
-   "why": "More searches get answered before a click, so the facts on your Google profile and website need to be complete and current."
+   "title": "Generative AI performance data and platform properties in the Search Console API",
+   "link": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+   "source": "Google Search Central",
+   "date": "2026-12-09",
+   "why": "Check your own Search Console numbers before reacting. A reporting issue can make a normal week look bad."
   }
  ],
  "health": [
