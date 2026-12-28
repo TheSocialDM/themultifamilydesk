@@ -1,24 +1,21 @@
 {
- "from": "2026-12-21T15:03+00:00",
- "to": "2026-12-28T15:03+00:00",
- "refreshes": 198,
- "collected": 159,
- "published": 24,
+ "from": "2026-12-21T16:02+00:00",
+ "to": "2026-12-28T16:02+00:00",
+ "refreshes": 197,
+ "collected": 154,
+ "published": 23,
  "filtered_out": {
-  "too_old": 56,
-  "off_topic": 75,
+  "too_old": 55,
+  "off_topic": 72,
   "opinion": 3,
   "duplicate": 1
  },
  "source_issues": {
-  "Yardi Matrix": {
-   "error 403": 2
-  },
   "Multifamily Dive": {
-   "stale": 86
+   "stale": 87
   },
   "Bisnow": {
-   "stale": 48
+   "stale": 49
   }
  },
  "topics": {
@@ -28,7 +25,7 @@
   "Operations": 4,
   "Seattle": 4,
   "Arizona": 3,
-  "Rates": 3,
+  "Rates": 2,
   "REITs": 2,
   "Capital Markets": 2
  },
