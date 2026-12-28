@@ -1,29 +1,29 @@
 {
- "from": "2026-12-21T00:17+00:00",
- "to": "2026-12-28T00:17+00:00",
+ "from": "2026-12-21T01:01+00:00",
+ "to": "2026-12-28T01:01+00:00",
  "refreshes": 197,
- "collected": 161,
- "published": 25,
+ "collected": 159,
+ "published": 24,
  "filtered_out": {
   "too_old": 55,
-  "off_topic": 77,
+  "off_topic": 76,
   "opinion": 3,
   "duplicate": 1
  },
  "source_issues": {
   "Yardi Matrix": {
-   "error 403": 18
+   "error 403": 17
   },
   "Multifamily Dive": {
-   "stale": 69
+   "stale": 70
   },
   "Bisnow": {
-   "stale": 31
+   "stale": 32
   }
  },
  "topics": {
   "Multifamily": 13,
-  "Housing": 12,
+  "Housing": 11,
   "Supply": 6,
   "Operations": 4,
   "Seattle": 4,
