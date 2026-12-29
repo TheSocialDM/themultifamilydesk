@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:47:38.991269+00:00",
+ "updated": "2026-12-29T08:46:42.013832+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -272,23 +272,6 @@
    "also": []
   },
   {
-   "title": "CMBS Mapped: Distress Is Highly Concentrated, But Nowhere Is Spared",
-   "link": "https://www.bisnow.com/news/national/capital-markets/cmbs-mapped-distress-is-highly-concentrated-but-nowhere-is-spared",
-   "source": "Bisnow",
-   "date": "2026-12-22",
-   "access": "Free",
-   "filters": [
-    "Capital Markets"
-   ],
-   "topics": [
-    "Capital Markets"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Stockdale Capital sees rent-growth opportunity with Dallas buy",
    "link": "https://www.multifamilydive.com/news/stockdale-capital-dallas-apartment-rents/886060/",
    "source": "Multifamily Dive",
@@ -299,6 +282,23 @@
    ],
    "topics": [
     "Multifamily"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "CMBS Mapped: Distress Is Highly Concentrated, But Nowhere Is Spared",
+   "link": "https://www.bisnow.com/news/national/capital-markets/cmbs-mapped-distress-is-highly-concentrated-but-nowhere-is-spared",
+   "source": "Bisnow",
+   "date": "2026-12-22",
+   "access": "Free",
+   "filters": [
+    "Capital Markets"
+   ],
+   "topics": [
+    "Capital Markets"
    ],
    "geo": [],
    "note": null,
