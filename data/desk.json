@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:51:21.033411+00:00",
+ "updated": "2026-12-29T04:50:23.320444+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -162,25 +162,6 @@
    "also": []
   },
   {
-   "title": "Chiron Real Estate Founder Resigns After Senior Housing Expansion, Portfolio Sale",
-   "link": "https://www.bisnow.com/news/national/commercial-real-estate/chiron-real-estate-founder-jeffrey-busch-resigns-after-senior-housing-expansion-portfolio-sale",
-   "source": "Bisnow",
-   "date": "2026-12-22",
-   "access": "Free",
-   "filters": [
-    "REITs",
-    "Housing"
-   ],
-   "topics": [
-    "REITs",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Student Housing Market Report, December 2026",
    "link": "https://www.yardimatrix.com/blog/student-housing-market-report/",
    "source": "Yardi Matrix",
@@ -211,6 +192,25 @@
    ],
    "topics": [
     "Operations",
+    "Housing"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Chiron Real Estate Founder Resigns After Senior Housing Expansion, Portfolio Sale",
+   "link": "https://www.bisnow.com/news/national/commercial-real-estate/chiron-real-estate-founder-jeffrey-busch-resigns-after-senior-housing-expansion-portfolio-sale",
+   "source": "Bisnow",
+   "date": "2026-12-22",
+   "access": "Free",
+   "filters": [
+    "REITs",
+    "Housing"
+   ],
+   "topics": [
+    "REITs",
     "Housing"
    ],
    "geo": [],
