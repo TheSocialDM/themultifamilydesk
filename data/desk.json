@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:43:45.156278+00:00",
+ "updated": "2026-12-29T12:24:56.614161+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -166,25 +166,6 @@
    "link": "https://www.yardimatrix.com/blog/student-housing-market-report/",
    "source": "Yardi Matrix",
    "date": "2026-12-17",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Housing"
-   ],
-   "topics": [
-    "Operations",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Yardi Matrix Estimates Student Housing Occupancy Trailing 2025 Level",
-   "link": "https://www.yardimatrix.com/blog/student-housing-occupancy-trailing-2025-level/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-15",
    "access": "Free",
    "filters": [
     "Multifamily",
