@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:35:33+00:00",
+ "updated": "2026-12-29T21:34:46+00:00",
  "items": [
   {
    "title": "Google AI Mode Tests Location Tags On Product Images",
@@ -7,6 +7,13 @@
    "source": "Search Engine Roundtable",
    "date": "2026-12-29",
    "why": "Google is testing where AI Mode appears. Keep your facts current wherever renters start."
+  },
+  {
+   "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling",
+   "link": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+   "source": "Search Engine Journal",
+   "date": "2026-12-29",
+   "why": "Gemini powers Google's AI answers, so what it reads about your community shapes what renters see first."
   },
   {
    "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
