@@ -1,5 +1,5 @@
 # Market Desk weekly, internal
-Dec 22 to Dec 29, 2026 · 198 refreshes
+Dec 22 to Dec 29, 2026 · 199 refreshes
 
 **Collected:** 145 unique stories  
 **Passed and published:** 22  
@@ -9,8 +9,8 @@ Dec 22 to Dec 29, 2026 · 198 refreshes
 - Filtered: 1 duplicate
 
 **Source problems:**
-- Multifamily Dive: stale in 118 of 198 refreshes
-- Bisnow: stale in 80 of 198 refreshes
+- Multifamily Dive: stale in 119 of 199 refreshes
+- Bisnow: stale in 81 of 199 refreshes
 
 **Topics this week:** Multifamily 12, Housing 11, Supply 6, Operations 4, Seattle 4, Arizona 3, Rates 2, REITs 2
 
