@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T12:43:07+00:00",
+ "updated": "2026-12-29T13:42:20+00:00",
  "items": [
+  {
+   "title": "Google AI Mode Tests Location Tags On Product Images",
+   "link": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
+   "source": "Search Engine Roundtable",
+   "date": "2026-12-29",
+   "why": "Google is testing where AI Mode appears. Keep your facts current wherever renters start."
+  },
   {
    "title": "Google Adds Autocomplete To AI Overviews & AI Mode",
    "link": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html",
@@ -21,13 +28,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-25",
    "why": "ChatGPT now answers local questions. Communities with clear, consistent details across the web are easier for it to name."
-  },
-  {
-   "title": "2027 Local Search: The New KPIs Replacing Rank Tracking",
-   "link": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
-   "source": "Search Engine Journal",
-   "date": "2026-12-23",
-   "why": "Worth a look for anyone responsible for how renters find a community."
   },
   {
    "title": "Generative AI performance data and platform properties in the Search Console API",
