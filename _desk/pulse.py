@@ -17,7 +17,7 @@ SERIES = {
     "DGS10":        {"label": "10 year Treasury", "freq": "Daily", "lo": 0.0, "hi": 10.0, "max_age_d": 7, "max_move": 0.5, "unit": "bp"},
     "SOFR":         {"label": "SOFR", "freq": "Daily", "lo": 0.0, "hi": 10.0, "max_age_d": 7, "max_move": 0.75, "unit": "bp"},
     "MORTGAGE30US": {"label": "30 year mortgage rate", "freq": "Weekly", "lo": 2.0, "hi": 12.0, "max_age_d": 14, "max_move": 0.75, "unit": "bp"},
-    "RRVRUSQ156N":  {"label": "U.S. rental vacancy", "freq": "Quarterly", "lo": 3.0, "hi": 15.0, "max_age_d": 200, "max_move": 2.0, "unit": "pt"},
+    "RRVRUSQ156N":  {"label": "U.S. rental vacancy", "freq": "Quarterly", "lo": 3.0, "hi": 15.0, "max_age_d": 225, "max_move": 2.0, "unit": "pt"},
     "CUSR0000SEHA": {"label": "CPI rent", "freq": "Monthly", "lo": 100.0, "hi": 2000.0, "max_age_d": 75, "max_move": None, "unit": "mom"},
 }
 
@@ -89,6 +89,51 @@ def treasury_10y():
             print(f"treasury ok: {len(got)} closes, newest {max(got)}")
             break
     return sorted(out.items())
+
+
+def _get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8-sig")
+
+
+def nyfed_sofr():
+    d = json.loads(_get("https://markets.newyorkfed.org/api/rates/secured/sofr/last/60.json"))
+    return sorted((x["effectiveDate"], float(x["percentRate"])) for x in d["refRates"] if x.get("type") == "SOFR")
+
+
+def freddie_30y():
+    rd = list(csv.reader(io.StringIO(_get("https://www.freddiemac.com/pmms/docs/PMMS_history.csv"))))
+    i = [h.strip().lower() for h in rd[0]].index("pmms30")
+    out = []
+    for row in rd[1:]:
+        try:
+            m, d, y = row[0].strip().split("/")
+            out.append((f"{int(y):04d}-{int(m):02d}-{int(d):02d}", float(row[i])))
+        except (ValueError, IndexError):
+            continue
+    return sorted(out)
+
+
+def bls_rent():
+    d = json.loads(_get("https://api.bls.gov/publicAPI/v1/timeseries/data/CUSR0000SEHA"))
+    out = []
+    for x in d["Results"]["series"][0]["data"]:
+        try:
+            if x["period"].startswith("M") and x["period"] != "M13":
+                out.append((f"{x['year']}-{x['period'][1:]}-01", float(x["value"])))
+        except ValueError:
+            continue
+    return sorted(out)
+
+
+# When FRED does not answer, read the same series from the agency that publishes it.
+BACKUP = {
+    "DGS10": (lambda: treasury_10y(), "U.S. Treasury, daily close"),
+    "SOFR": (nyfed_sofr, "Federal Reserve Bank of New York"),
+    "MORTGAGE30US": (freddie_30y, "Freddie Mac"),
+    "CUSR0000SEHA": (bls_rent, "U.S. Bureau of Labor Statistics"),
+}
 
 
 def merge_treasury(rows):
@@ -295,14 +340,32 @@ def main():
             old = {}
     out, problems = [], []
     for sid, cfg in SERIES.items():
+        backup_source, from_treasury = None, False
         try:
             rows = fetch(sid)
-            from_treasury = False
             if sid == "DGS10":
                 rows, from_treasury = merge_treasury(rows)
             err = check(sid, cfg, rows)
         except Exception as e:
             rows, err = [], f"fetch failed: {e}"
+        if err and sid in BACKUP:
+            try:
+                b = BACKUP[sid][0]()
+                berr = check(sid, cfg, b)
+                # never step back to an older reading than the one already on the page
+                if not berr and sid in old and b[-1][0] < old[sid]["date"]:
+                    berr = "older than the reading on the page"
+            except Exception as e:
+                b, berr = [], f"fetch failed: {e}"
+            print(f"{sid}: {err}; backup {'ok, ' + b[-1][0] if not berr else berr}")
+            if not berr:
+                rows, err, backup_source = b, None, BACKUP[sid][1]
+        elif err and sid == "RRVRUSQ156N" and not rows and sid in old and not old[sid].get("held"):
+            # Quarterly number: a missed read does not make it late while the last one is still the newest due.
+            if (dt.date.today() - dt.date.fromisoformat(old[sid]["date"])).days <= cfg["max_age_d"]:
+                print(f"{sid}: {err}; keeping {old[sid]['date']}")
+                out.append(old[sid])
+                continue
         if err:
             problems.append(f"{sid}: {err}")
             if sid in old:
@@ -312,6 +375,10 @@ def main():
         item = build(sid, cfg, rows)
         if sid == "DGS10" and from_treasury:
             item["source"] = "U.S. Treasury, daily close"
+        if backup_source:
+            item["source"] = backup_source
+            if sid == "DGS10" and item["streak_above5"] == len(rows):
+                item["streak_above5"], item["streak_since"] = 0, None  # short history, the full count is not known
         out.append(item)
     data = {"checked": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "series": out, "problems": problems,
             "read": desk_read({i["id"]: i for i in out}),

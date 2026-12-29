@@ -1,0 +1,31 @@
+name: Pulse backup source test
+on:
+  push:
+    branches: [claude/project-thread-yv1102]
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Backup sources with FRED switched off
+        run: |
+          cp data/pulse.json /tmp/a.json; cp data/pulse.json /tmp/b.json
+          cat > /tmp/t.py <<'PY'
+          import sys; sys.path.insert(0, "_desk")
+          import pulse
+          if sys.argv[1] == "off":
+              def no(s): raise RuntimeError("FRED switched off for this test")
+              pulse.fetch = no
+          pulse.main()
+          PY
+          PULSE_OUT=/tmp/a.json python3 /tmp/t.py off
+          PULSE_OUT=/tmp/b.json python3 /tmp/t.py on
+          python3 -c "
+          import json
+          for f in 'ab':
+              for i in json.load(open(f'/tmp/{f}.json'))['series']: print(f, i['id'], i['date'], i['display'], i['change_text'], i['source'], i.get('held'), i.get('streak_above5'))"
