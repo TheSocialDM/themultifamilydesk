@@ -1,7 +1,7 @@
 {
- "from": "2026-12-22T23:32+00:00",
- "to": "2026-12-29T23:32+00:00",
- "refreshes": 199,
+ "from": "2026-12-23T00:32+00:00",
+ "to": "2026-12-30T00:32+00:00",
+ "refreshes": 198,
  "collected": 143,
  "published": 21,
  "filtered_out": {
@@ -12,15 +12,15 @@
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 124
+   "stale": 125
   },
   "Bisnow": {
-   "stale": 86
+   "stale": 87
   }
  },
  "topics": {
-  "Multifamily": 11,
   "Housing": 11,
+  "Multifamily": 11,
   "Supply": 6,
   "Operations": 4,
   "Seattle": 4,
