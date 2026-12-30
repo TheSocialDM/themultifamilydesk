@@ -1,21 +1,21 @@
 {
- "from": "2026-12-23T13:19+00:00",
- "to": "2026-12-30T13:19+00:00",
- "refreshes": 199,
- "collected": 141,
- "published": 21,
+ "from": "2026-12-23T14:18+00:00",
+ "to": "2026-12-30T14:18+00:00",
+ "refreshes": 198,
+ "collected": 140,
+ "published": 20,
  "filtered_out": {
-  "too_old": 55,
-  "off_topic": 60,
+  "too_old": 57,
+  "off_topic": 58,
   "opinion": 4,
   "duplicate": 1
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 140
+   "stale": 141
   },
   "Bisnow": {
-   "stale": 102
+   "stale": 103
   }
  },
  "topics": {
@@ -23,8 +23,8 @@
   "Multifamily": 11,
   "Supply": 6,
   "Operations": 4,
-  "Seattle": 4,
   "Arizona": 3,
+  "Seattle": 3,
   "Rates": 2,
   "REITs": 2,
   "Capital Markets": 2
