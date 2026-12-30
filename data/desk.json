@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:20:23.443539+00:00",
+ "updated": "2026-12-30T13:19:31.150865+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -121,26 +121,6 @@
    "also": []
   },
   {
-   "title": "Why affordable housing projects die before construction begins",
-   "link": "https://www.multifamilydive.com/news/why-affordable-housing-projects-die-before-construction-begins/886618/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-22",
-   "access": "Free",
-   "filters": [
-    "Capital Markets",
-    "Housing"
-   ],
-   "topics": [
-    "Capital Markets",
-    "Supply",
-    "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -157,6 +137,26 @@
    "geo": [
     "Arizona"
    ],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Why affordable housing projects die before construction begins",
+   "link": "https://www.multifamilydive.com/news/why-affordable-housing-projects-die-before-construction-begins/886618/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-22",
+   "access": "Free",
+   "filters": [
+    "Capital Markets",
+    "Housing"
+   ],
+   "topics": [
+    "Capital Markets",
+    "Supply",
+    "Housing"
+   ],
+   "geo": [],
    "note": null,
    "note_status": null,
    "also": []
