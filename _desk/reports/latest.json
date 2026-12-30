@@ -1,21 +1,21 @@
 {
- "from": "2026-12-23T01:30+00:00",
- "to": "2026-12-30T01:30+00:00",
+ "from": "2026-12-23T02:29+00:00",
+ "to": "2026-12-30T02:29+00:00",
  "refreshes": 199,
- "collected": 143,
+ "collected": 141,
  "published": 21,
  "filtered_out": {
-  "too_old": 56,
-  "off_topic": 61,
+  "too_old": 55,
+  "off_topic": 60,
   "opinion": 4,
   "duplicate": 1
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 127
+   "stale": 128
   },
   "Bisnow": {
-   "stale": 89
+   "stale": 90
   }
  },
  "topics": {
