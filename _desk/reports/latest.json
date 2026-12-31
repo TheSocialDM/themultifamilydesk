@@ -1,7 +1,7 @@
 {
- "from": "2026-12-24T00:09+00:00",
- "to": "2026-12-31T00:09+00:00",
- "refreshes": 199,
+ "from": "2026-12-24T01:08+00:00",
+ "to": "2026-12-31T01:08+00:00",
+ "refreshes": 198,
  "collected": 137,
  "published": 20,
  "filtered_out": {
@@ -12,15 +12,15 @@
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 153
+   "stale": 154
   },
   "Bisnow": {
-   "stale": 115
+   "stale": 116
   }
  },
  "topics": {
-  "Housing": 11,
   "Multifamily": 11,
+  "Housing": 11,
   "Supply": 6,
   "Operations": 4,
   "Arizona": 3,
