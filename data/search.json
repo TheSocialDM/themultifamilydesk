@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:10:59+00:00",
+ "updated": "2026-12-31T00:09:31+00:00",
  "items": [
   {
    "title": "You Update Your Business Name In ChatGPT Once Every 60 Days",
@@ -28,13 +28,6 @@
    "source": "Search Engine Journal",
    "date": "2026-12-25",
    "why": "ChatGPT now answers local questions. Communities with clear, consistent details across the web are easier for it to name."
-  },
-  {
-   "title": "Generative AI performance data and platform properties in the Search Console API",
-   "link": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
-   "source": "Google Search Central",
-   "date": "2026-12-09",
-   "why": "Check your own Search Console numbers before reacting. A reporting issue can make a normal week look bad."
   }
  ],
  "health": [
