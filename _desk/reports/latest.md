@@ -3,14 +3,14 @@ Dec 24 to Dec 31, 2026 · 199 refreshes
 
 **Collected:** 137 unique stories  
 **Passed and published:** 20  
-- Filtered: 58 too old
-- Filtered: 54 off topic for apartment owners
+- Filtered: 59 too old
+- Filtered: 53 off topic for apartment owners
 - Filtered: 4 opinion or column
 - Filtered: 1 duplicate
 
 **Source problems:**
-- Multifamily Dive: stale in 167 of 199 refreshes
-- Bisnow: stale in 129 of 199 refreshes
+- Multifamily Dive: stale in 168 of 199 refreshes
+- Bisnow: stale in 130 of 199 refreshes
 
 **Topics this week:** Multifamily 11, Housing 11, Supply 6, Operations 4, Arizona 3, Seattle 3, Rates 2, REITs 2
 
