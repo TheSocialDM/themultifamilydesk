@@ -1,26 +1,26 @@
 {
- "from": "2026-12-24T20:49+00:00",
- "to": "2026-12-31T20:49+00:00",
+ "from": "2026-12-24T21:48+00:00",
+ "to": "2026-12-31T21:48+00:00",
  "refreshes": 198,
- "collected": 136,
+ "collected": 137,
  "published": 20,
  "filtered_out": {
   "too_old": 67,
-  "off_topic": 45,
+  "off_topic": 46,
   "opinion": 3,
   "duplicate": 1
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 177
+   "stale": 178
   },
   "Bisnow": {
-   "stale": 139
+   "stale": 140
   }
  },
  "topics": {
-  "Multifamily": 11,
   "Housing": 11,
+  "Multifamily": 11,
   "Supply": 6,
   "Operations": 4,
   "Arizona": 3,
