@@ -1,6 +1,6 @@
 {
- "from": "2026-12-24T10:58+00:00",
- "to": "2026-12-31T10:58+00:00",
+ "from": "2026-12-24T11:57+00:00",
+ "to": "2026-12-31T11:57+00:00",
  "refreshes": 199,
  "collected": 137,
  "published": 20,
@@ -12,10 +12,10 @@
  },
  "source_issues": {
   "Multifamily Dive": {
-   "stale": 166
+   "stale": 167
   },
   "Bisnow": {
-   "stale": 128
+   "stale": 129
   }
  },
  "topics": {
