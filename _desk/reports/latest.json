@@ -1,6 +1,6 @@
 {
- "from": "2026-12-25T14:32+00:00",
- "to": "2027-01-01T14:32+00:00",
+ "from": "2026-12-25T15:31+00:00",
+ "to": "2027-01-01T15:31+00:00",
  "refreshes": 197,
  "collected": 137,
  "published": 20,
@@ -15,12 +15,12 @@
    "stale": 197
   },
   "Bisnow": {
-   "stale": 159
+   "stale": 160
   }
  },
  "topics": {
-  "Multifamily": 11,
   "Housing": 11,
+  "Multifamily": 11,
   "Supply": 6,
   "Operations": 4,
   "Arizona": 3,
