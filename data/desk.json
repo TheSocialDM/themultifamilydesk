@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:33:49.848169+00:00",
+ "updated": "2027-01-01T14:32:25.477421+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -133,23 +133,6 @@
     "Capital Markets",
     "Supply",
     "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "National Multifamily Market Report, November 2026",
-   "link": "https://www.yardimatrix.com/blog/national-multifamily-market-report/",
-   "source": "Yardi Matrix",
-   "date": "2026-12-18",
-   "access": "Free",
-   "filters": [
-    "Multifamily"
-   ],
-   "topics": [
-    "Multifamily"
    ],
    "geo": [],
    "note": null,
