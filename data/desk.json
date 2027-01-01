@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:26:55.174485+00:00",
+ "updated": "2027-01-01T21:26:06.225749+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -89,25 +89,6 @@
     "Capital Markets",
     "Supply",
     "Housing"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
-   "title": "Multifamily transactions nose-dived 47% YOY in November",
-   "link": "https://www.multifamilydive.com/news/msci-apartment-sales-cap-rates/886353/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-18",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets"
-   ],
-   "topics": [
-    "Multifamily",
-    "Rates"
    ],
    "geo": [],
    "note": null,
