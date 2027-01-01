@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:39:02.543163+00:00",
+ "updated": "2027-01-01T17:29:30.938159+00:00",
  "filters": [
   "Multifamily",
   "REITs",
@@ -55,27 +55,6 @@
    "also": []
   },
   {
-   "title": "Multifamily starts ticked up YOY in November",
-   "link": "https://www.multifamilydive.com/news/multifamily-starts-up-yoy-november-hud/886316/",
-   "source": "Multifamily Dive",
-   "date": "2026-12-18",
-   "access": "Free",
-   "filters": [
-    "Multifamily",
-    "Capital Markets",
-    "Housing"
-   ],
-   "topics": [
-    "Multifamily",
-    "Rates",
-    "Supply"
-   ],
-   "geo": [],
-   "note": null,
-   "note_status": null,
-   "also": []
-  },
-  {
    "title": "Phoenix Developers Turn To Vacant Schools For Affordable Housing",
    "link": "https://www.bisnow.com/news/phoenix/affordable-housing/phoenix-developers-turn-to-vacant-schools-for-affordable-housing",
    "source": "Bisnow",
@@ -110,6 +89,25 @@
     "Capital Markets",
     "Supply",
     "Housing"
+   ],
+   "geo": [],
+   "note": null,
+   "note_status": null,
+   "also": []
+  },
+  {
+   "title": "Multifamily transactions nose-dived 47% YOY in November",
+   "link": "https://www.multifamilydive.com/news/msci-apartment-sales-cap-rates/886353/",
+   "source": "Multifamily Dive",
+   "date": "2026-12-18",
+   "access": "Free",
+   "filters": [
+    "Multifamily",
+    "Capital Markets"
+   ],
+   "topics": [
+    "Multifamily",
+    "Rates"
    ],
    "geo": [],
    "note": null,

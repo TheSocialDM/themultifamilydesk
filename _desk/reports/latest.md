@@ -2,17 +2,16 @@
 Dec 25 to Jan 1, 2027 · 198 refreshes
 
 **Collected:** 138 unique stories  
-**Passed and published:** 20  
+**Passed and published:** 21  
 - Filtered: 68 too old
 - Filtered: 46 off topic for apartment owners
 - Filtered: 3 opinion or column
-- Filtered: 1 duplicate
 
 **Source problems:**
 - Multifamily Dive: stale in 198 of 198 refreshes
-- Bisnow: stale in 162 of 198 refreshes
+- Bisnow: stale in 163 of 198 refreshes
 
-**Topics this week:** Housing 11, Multifamily 11, Supply 6, Operations 4, Arizona 3, Seattle 3, Rates 2, REITs 2
+**Topics this week:** Multifamily 12, Housing 11, Supply 6, Operations 4, Arizona 3, Seattle 3, Rates 3, REITs 2
 
 **Worth Melanie's attention** (headlines only, no commentary):
 - [Phoenix and Arizona] Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply (Bisnow Phoenix, 2026-12-22) https://www.bisnow.com/news/phoenix/multifamily/phoenix-s-multifamily-market-poised-for-rebound-in-2027
