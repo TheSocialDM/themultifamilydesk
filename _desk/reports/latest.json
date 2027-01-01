@@ -1,12 +1,12 @@
 {
- "from": "2026-12-25T17:29+00:00",
- "to": "2027-01-01T17:29+00:00",
+ "from": "2026-12-25T18:28+00:00",
+ "to": "2027-01-01T18:28+00:00",
  "refreshes": 198,
  "collected": 138,
  "published": 21,
  "filtered_out": {
-  "too_old": 68,
-  "off_topic": 46,
+  "too_old": 69,
+  "off_topic": 45,
   "opinion": 3
  },
  "source_issues": {
@@ -14,7 +14,7 @@
    "stale": 198
   },
   "Bisnow": {
-   "stale": 163
+   "stale": 164
   }
  },
  "topics": {
