@@ -1,15 +1,15 @@
 # Market Desk weekly, internal
 Dec 26 to Jan 2, 2027 · 197 refreshes
 
-**Collected:** 137 unique stories  
+**Collected:** 136 unique stories  
 **Passed and published:** 21  
 - Filtered: 71 too old
-- Filtered: 42 off topic for apartment owners
+- Filtered: 41 off topic for apartment owners
 - Filtered: 3 opinion or column
 
 **Source problems:**
 - Multifamily Dive: stale in 197 of 197 refreshes
-- Bisnow: stale in 188 of 197 refreshes
+- Bisnow: stale in 189 of 197 refreshes
 
 **Topics this week:** Multifamily 12, Housing 11, Supply 6, Operations 4, Arizona 3, Seattle 3, Rates 3, REITs 2
 
